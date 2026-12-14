@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2118290975416291507",
+    "created_at": "2026-11-05T10:34:59.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T11:34:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118290975416291507"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2029908828125548546",
+          "start": 3,
+          "username": "expcat1010"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118290975416291507",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2038195001130385778",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @expcat1010: 这是药圈最出名的几位神明，如果你面无表情看完会到第五高原\n晚安与割蛋之神——鸡哥\n月尘与铁肺之神——沐雨\n死藤水与剧烈变形之神——spring风\n普瑞巴林与1161之神——爱德华"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2118290975416291507",
+        "created_at": "2026-11-05T10:34:59.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T11:34:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118290975416291507"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2029908828125548546",
+              "start": 3,
+              "username": "expcat1010"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118290975416291507",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2038195001130385778",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @expcat1010: 这是药圈最出名的几位神明，如果你面无表情看完会到第五高原\n晚安与割蛋之神——鸡哥\n月尘与铁肺之神——沐雨\n死藤水与剧烈变形之神——spring风\n普瑞巴林与1161之神——爱德华"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029908828125548546",
+        "conversation_id": "2038195001130385778",
+        "created_at": "2026-03-29T10:02:10.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-03-29T11:02:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2038195001130385778"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2038195001130385778",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 32696,
+          "like_count": 314,
+          "quote_count": 2,
+          "reply_count": 20,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "这是药圈最出名的几位神明，如果你面无表情看完会到第五高原\n晚安与割蛋之神——鸡哥\n月尘与铁肺之神——沐雨\n死藤水与剧烈变形之神——spring风\n普瑞巴林与1161之神——爱德华"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118290975416291507",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 167,
+          "like_count": 1979,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1407
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-06T13:16:07.000Z",
+        "description": "OD警告⚠|情绪阴晴不定|看情况回fo\n有时产出视频 妈妈 @yelai431420",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 30,
+                "username": "yelai431420"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+gYZzt0V9qtA5N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+gYZzt0V9qtA5NzBh",
+                "start": 0,
+                "url": "https://t.co/AGjSXP1Xx7"
+              }
+            ]
+          }
+        },
+        "id": "2029908828125548546",
+        "is_identity_verified": false,
+        "location": "硫磺岛",
+        "most_recent_tweet_id": "2118286949572313555",
+        "name": "Exp cat",
+        "pinned_tweet_id": "2100942513586794811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029908828125548546/1789611876",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078736394483294208/1-oskrGy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 504,
+          "following_count": 399,
+          "like_count": 583,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1497
+        },
+        "url": "https://t.co/AGjSXP1Xx7",
+        "username": "expcat1010",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

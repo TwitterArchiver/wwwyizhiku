@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120169730749423616"
+      ],
+      "media_source_tweet_id": [
+        "2120169751234367968"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2120218466317971880",
+    "created_at": "2026-11-10T18:14:08.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T19:14:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120218466317971880"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1805978078914723840",
+          "start": 3,
+          "username": "DogDie_three"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rxIFStYfRO",
+          "end": 132,
+          "expanded_url": "https://x.com/DogDie_three/status/2120169751234367968/photo/1",
+          "media_key": "3_2120169730749423616",
+          "start": 109,
+          "url": "https://t.co/rxIFStYfRO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120218466317971880",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120169730749423616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 44
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120169751234367968",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DogDie_three: 就是你們懂得！我們來玩抽獎吧～\n一等獎：橙色普瑞兩板\n二等獎：愈美片一盒\n三等獎：蜜雪冰冰檸檬水（折現5.2米米）✖️3\n參與條件：關注➕轉推➕評論\n10.13 12:00開獎😲😲 https://t.co/rxIFStYfRO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1041,
+        "media_key": "3_2120169730749423616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWxbIxDa4AAA7ru.jpg",
+        "width": 988
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120169730749423616"
+          ],
+          "media_source_tweet_id": [
+            "2120169751234367968"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2120218466317971880",
+        "created_at": "2026-11-10T18:14:08.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:14:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120218466317971880"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1805978078914723840",
+              "start": 3,
+              "username": "DogDie_three"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rxIFStYfRO",
+              "end": 132,
+              "expanded_url": "https://x.com/DogDie_three/status/2120169751234367968/photo/1",
+              "media_key": "3_2120169730749423616",
+              "start": 109,
+              "url": "https://t.co/rxIFStYfRO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120218466317971880",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120169730749423616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120169751234367968",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DogDie_three: 就是你們懂得！我們來玩抽獎吧～\n一等獎：橙色普瑞兩板\n二等獎：愈美片一盒\n三等獎：蜜雪冰冰檸檬水（折現5.2米米）✖️3\n參與條件：關注➕轉推➕評論\n10.13 12:00開獎😲😲 https://t.co/rxIFStYfRO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120169730749423616"
+          ]
+        },
+        "author_id": "1805978078914723840",
+        "conversation_id": "2120169751234367968",
+        "created_at": "2026-11-10T15:00:34.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T16:00:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120169751234367968"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rxIFStYfRO",
+              "end": 114,
+              "expanded_url": "https://x.com/DogDie_three/status/2120169751234367968/photo/1",
+              "media_key": "3_2120169730749423616",
+              "start": 91,
+              "url": "https://t.co/rxIFStYfRO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120169751234367968",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120169730749423616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 876,
+          "like_count": 48,
+          "quote_count": 0,
+          "reply_count": 43,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "就是你們懂得！我們來玩抽獎吧～\n一等獎：橙色普瑞兩板\n二等獎：愈美片一盒\n三等獎：蜜雪冰冰檸檬水（折現5.2米米）✖️3\n參與條件：關注➕轉推➕評論\n10.13 12:00開獎😲😲 https://t.co/rxIFStYfRO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2120218466317971880",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 169,
+          "like_count": 2368,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1549
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T14:55:14.000Z",
+        "description": "給我煙，給我藥\n💊 🩸 🎨｜同類互fo",
+        "id": "1805978078914723840",
+        "is_identity_verified": false,
+        "location": "天國",
+        "most_recent_tweet_id": "2120200230910197766",
+        "name": "咽下我的衣冠冢",
+        "pinned_tweet_id": "2117867318332322165",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1805978078914723840/1719413972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118592382145093632/6PsjrbB5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 649,
+          "following_count": 409,
+          "like_count": 4288,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 1674
+        },
+        "url": "",
+        "username": "DogDie_three",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

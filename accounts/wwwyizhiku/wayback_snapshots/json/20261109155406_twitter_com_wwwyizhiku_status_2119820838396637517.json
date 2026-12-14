@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2119820838396637517",
+    "created_at": "2026-11-09T15:54:06.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T16:54:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119820838396637517"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/cutestevervora…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/cutestevervora/status/2119671312369254788",
+          "start": 10,
+          "url": "https://t.co/UCRlzPqvZx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119820838396637517",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119671312369254788",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不要这样…看着我… https://t.co/UCRlzPqvZx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3970,
+        "media_key": "3_2119671286171611136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqVzeTasAA5nAK.jpg",
+        "width": 2499
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2119671293561929728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqVz51aAAAKMua.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1163,
+        "media_key": "3_2119671299010375680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqV0OIasAAzTFC.jpg",
+        "width": 859
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2119671304366514176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqV0iFa4AAGJ36.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2119820838396637517",
+        "created_at": "2026-11-09T15:54:06.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T16:54:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119820838396637517"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cutestevervora…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/cutestevervora/status/2119671312369254788",
+              "start": 10,
+              "url": "https://t.co/UCRlzPqvZx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119820838396637517",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119671312369254788",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不要这样…看着我… https://t.co/UCRlzPqvZx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119671286171611136",
+            "3_2119671293561929728",
+            "3_2119671299010375680",
+            "3_2119671304366514176"
+          ]
+        },
+        "author_id": "2109921687949262848",
+        "conversation_id": "2119671312369254788",
+        "created_at": "2026-11-09T05:59:57.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:59:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119671312369254788"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 21,
+              "tag": "보라"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VzUvRrREXQ",
+              "end": 48,
+              "expanded_url": "https://x.com/cutestevervora/status/2119671312369254788/photo/1",
+              "media_key": "3_2119671286171611136",
+              "start": 25,
+              "url": "https://t.co/VzUvRrREXQ"
+            },
+            {
+              "display_url": "pic.x.com/VzUvRrREXQ",
+              "end": 48,
+              "expanded_url": "https://x.com/cutestevervora/status/2119671312369254788/photo/1",
+              "media_key": "3_2119671293561929728",
+              "start": 25,
+              "url": "https://t.co/VzUvRrREXQ"
+            },
+            {
+              "display_url": "pic.x.com/VzUvRrREXQ",
+              "end": 48,
+              "expanded_url": "https://x.com/cutestevervora/status/2119671312369254788/photo/1",
+              "media_key": "3_2119671299010375680",
+              "start": 25,
+              "url": "https://t.co/VzUvRrREXQ"
+            },
+            {
+              "display_url": "pic.x.com/VzUvRrREXQ",
+              "end": 48,
+              "expanded_url": "https://x.com/cutestevervora/status/2119671312369254788/photo/1",
+              "media_key": "3_2119671304366514176",
+              "start": 25,
+              "url": "https://t.co/VzUvRrREXQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119671312369254788",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2119671286171611136"
+          },
+          {
+            "media_key": "3_2119671293561929728"
+          },
+          {
+            "media_key": "3_2119671299010375680"
+          },
+          {
+            "media_key": "3_2119671304366514176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 3582,
+          "like_count": 274,
+          "quote_count": 4,
+          "reply_count": 1,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "빤히..🥹빤히..🐧빤히..😠빤히..😼 #보라 https://t.co/VzUvRrREXQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2119820838396637517",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 168,
+          "like_count": 2316,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1527
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T08:21:24.000Z",
+        "description": "#A2OLITE #VORA 👾💪💜",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 8,
+                "start": 0,
+                "tag": "A2OLITE"
+              },
+              {
+                "end": 14,
+                "start": 9,
+                "tag": "VORA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/cutestevervora…",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/cutestevervora?v=1792152587521",
+                "start": 0,
+                "url": "https://t.co/E0vYlGnNMM"
+              }
+            ]
+          }
+        },
+        "id": "2109921687949262848",
+        "is_identity_verified": false,
+        "location": "세(젤귀)(보)라",
+        "most_recent_tweet_id": "2119671312369254788",
+        "name": "세라",
+        "pinned_tweet_id": "2113817110409601238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109921687949262848/1792834334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116341609784852480/hJfnJaNb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 439,
+          "following_count": 58,
+          "like_count": 473,
+          "listed_count": 2,
+          "media_count": 332,
+          "tweet_count": 558
+        },
+        "url": "https://t.co/E0vYlGnNMM",
+        "username": "cutestevervora",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

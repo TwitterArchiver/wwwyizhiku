@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2121246534025330861",
+    "created_at": "2026-11-13T16:56:51.000Z",
+    "display_text_range": [
+      11,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:56:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121286178318201021"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1901685825076973568",
+          "start": 0,
+          "username": "rczong666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121286178318201021",
+    "in_reply_to_user_id": "1901685825076973568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121246534025330861",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rczong666 我操这也太贵了我吓哭了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2276,
+        "media_key": "3_2121246150217060352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAuIoDaUAA16iP.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2121246534025330861",
+        "created_at": "2026-11-13T16:56:51.000Z",
+        "display_text_range": [
+          11,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:56:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121286178318201021"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1901685825076973568",
+              "start": 0,
+              "username": "rczong666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121286178318201021",
+        "in_reply_to_user_id": "1901685825076973568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121246534025330861",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rczong666 我操这也太贵了我吓哭了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121246150217060352"
+          ]
+        },
+        "author_id": "1901685825076973568",
+        "conversation_id": "2121246534025330861",
+        "created_at": "2026-11-13T14:19:19.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:19:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121246534025330861"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "3.jd.hk/-104khhl",
+              "end": 38,
+              "expanded_url": "https://3.jd.hk/-104khhl",
+              "start": 15,
+              "unwound_url": "https://3.jd.hk/-104khhl",
+              "url": "https://t.co/oyBVhmfhOJ"
+            },
+            {
+              "display_url": "pic.x.com/rsQcXG7atw",
+              "end": 90,
+              "expanded_url": "https://x.com/rczong666/status/2121246534025330861/photo/1",
+              "media_key": "3_2121246150217060352",
+              "start": 67,
+              "url": "https://t.co/rsQcXG7atw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121246534025330861",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121246150217060352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 436,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "白兔：孩子们我回来了\n【京东】https://t.co/oyBVhmfhOJ 「现货秒发 原装进口 100%好评」\n点击链接直接打开 https://t.co/rsQcXG7atw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2121286178318201021",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 261,
+          "following_count": 178,
+          "like_count": 2478,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 1619
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-17T17:24:39.000Z",
+        "description": "药物图文官网：https://t.co/WZqhpNIgCx\n本网站持续更新药物信息，药物报告等，欢迎投稿\n自介：大二本科在读｜人工智能专业｜非mtf｜双相，爱好是od（尤其ym），玩mc及各种剧情向游戏，不擅长fps，让我在药效中沉沦吧，\n总有一天我会成为药圈大手子",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "drugraph.com",
+                "end": 30,
+                "expanded_url": "http://drugraph.com",
+                "start": 7,
+                "url": "https://t.co/WZqhpNIgCx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "drugraph.com",
+                "end": 23,
+                "expanded_url": "http://drugraph.com",
+                "start": 0,
+                "url": "https://t.co/WZqhpNHIMZ"
+              }
+            ]
+          }
+        },
+        "id": "1901685825076973568",
+        "is_identity_verified": false,
+        "location": "逐渐清醒",
+        "most_recent_tweet_id": "2121246534025330861",
+        "name": "Fσrgεt-Mε-Nσt",
+        "pinned_tweet_id": "2037219160271589538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1901685825076973568/1789024736",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996278257709395968/3WbiD3Fl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 512,
+          "following_count": 704,
+          "like_count": 319,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 410
+        },
+        "url": "https://t.co/WZqhpNHIMZ",
+        "username": "rczong666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,673 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120041540055875584",
+        "3_2120041540110491648",
+        "3_2120041540047503360",
+        "3_2120041540051763200"
+      ],
+      "media_source_tweet_id": [
+        "2120041555855818816",
+        "2120041555855818816",
+        "2120041555855818816",
+        "2120041555855818816"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Arashi (嵐)",
+          "id": "1022861941851582465",
+          "name": "Arashi"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "description": "Arashi (嵐)",
+          "id": "1022861941851582465",
+          "name": "Arashi"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "J-POP",
+          "id": "810938095772123136",
+          "name": "J-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Arashi (嵐)",
+          "id": "1022861941851582465",
+          "name": "Arashi"
+        }
+      }
+    ],
+    "conversation_id": "2120316493519053021",
+    "created_at": "2026-11-11T00:43:40.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T01:43:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120316493519053021"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "718166447952932865",
+          "start": 3,
+          "username": "Arashi_8964"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/r5cSftm9vG",
+          "end": 112,
+          "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+          "media_key": "3_2120041540055875584",
+          "start": 89,
+          "url": "https://t.co/r5cSftm9vG"
+        },
+        {
+          "display_url": "pic.x.com/r5cSftm9vG",
+          "end": 112,
+          "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+          "media_key": "3_2120041540110491648",
+          "start": 89,
+          "url": "https://t.co/r5cSftm9vG"
+        },
+        {
+          "display_url": "pic.x.com/r5cSftm9vG",
+          "end": 112,
+          "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+          "media_key": "3_2120041540047503360",
+          "start": 89,
+          "url": "https://t.co/r5cSftm9vG"
+        },
+        {
+          "display_url": "pic.x.com/r5cSftm9vG",
+          "end": 112,
+          "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+          "media_key": "3_2120041540051763200",
+          "start": 89,
+          "url": "https://t.co/r5cSftm9vG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120316493519053021",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120041540055875584"
+      },
+      {
+        "media_key": "3_2120041540110491648"
+      },
+      {
+        "media_key": "3_2120041540047503360"
+      },
+      {
+        "media_key": "3_2120041540051763200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120041555855818816",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Arashi_8964: 你们好我是Arashi/小岚呀！重生8.0了，，我的互关爸爸妈妈看到求求你们帮我转一下找回前世互关😭😭\n      点赞关注转帖抽5个52🎁🎁 https://t.co/r5cSftm9vG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1757,
+        "media_key": "3_2120041540055875584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvmjFgaQAAzNA0.jpg",
+        "width": 1319
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120041540110491648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvmjFtboAARmVq.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120041540047503360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvmjFeagAAAnqO.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2120041540051763200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvmjFfbgAA1L7P.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120041540055875584",
+            "3_2120041540110491648",
+            "3_2120041540047503360",
+            "3_2120041540051763200"
+          ],
+          "media_source_tweet_id": [
+            "2120041555855818816",
+            "2120041555855818816",
+            "2120041555855818816",
+            "2120041555855818816"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Arashi (嵐)",
+              "id": "1022861941851582465",
+              "name": "Arashi"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Arashi (嵐)",
+              "id": "1022861941851582465",
+              "name": "Arashi"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "J-POP",
+              "id": "810938095772123136",
+              "name": "J-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Arashi (嵐)",
+              "id": "1022861941851582465",
+              "name": "Arashi"
+            }
+          }
+        ],
+        "conversation_id": "2120316493519053021",
+        "created_at": "2026-11-11T00:43:40.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T01:43:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120316493519053021"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "718166447952932865",
+              "start": 3,
+              "username": "Arashi_8964"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/r5cSftm9vG",
+              "end": 112,
+              "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+              "media_key": "3_2120041540055875584",
+              "start": 89,
+              "url": "https://t.co/r5cSftm9vG"
+            },
+            {
+              "display_url": "pic.x.com/r5cSftm9vG",
+              "end": 112,
+              "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+              "media_key": "3_2120041540110491648",
+              "start": 89,
+              "url": "https://t.co/r5cSftm9vG"
+            },
+            {
+              "display_url": "pic.x.com/r5cSftm9vG",
+              "end": 112,
+              "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+              "media_key": "3_2120041540047503360",
+              "start": 89,
+              "url": "https://t.co/r5cSftm9vG"
+            },
+            {
+              "display_url": "pic.x.com/r5cSftm9vG",
+              "end": 112,
+              "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+              "media_key": "3_2120041540051763200",
+              "start": 89,
+              "url": "https://t.co/r5cSftm9vG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120316493519053021",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120041540055875584"
+          },
+          {
+            "media_key": "3_2120041540110491648"
+          },
+          {
+            "media_key": "3_2120041540047503360"
+          },
+          {
+            "media_key": "3_2120041540051763200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120041555855818816",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Arashi_8964: 你们好我是Arashi/小岚呀！重生8.0了，，我的互关爸爸妈妈看到求求你们帮我转一下找回前世互关😭😭\n      点赞关注转帖抽5个52🎁🎁 https://t.co/r5cSftm9vG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120041540055875584",
+            "3_2120041540110491648",
+            "3_2120041540047503360",
+            "3_2120041540051763200"
+          ]
+        },
+        "author_id": "718166447952932865",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Arashi (嵐)",
+              "id": "1022861941851582465",
+              "name": "Arashi"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Arashi (嵐)",
+              "id": "1022861941851582465",
+              "name": "Arashi"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "J-POP",
+              "id": "810938095772123136",
+              "name": "J-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Arashi (嵐)",
+              "id": "1022861941851582465",
+              "name": "Arashi"
+            }
+          }
+        ],
+        "conversation_id": "2120041555855818816",
+        "created_at": "2026-11-10T06:31:10.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T07:31:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120041555855818816"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r5cSftm9vG",
+              "end": 95,
+              "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+              "media_key": "3_2120041540055875584",
+              "start": 72,
+              "url": "https://t.co/r5cSftm9vG"
+            },
+            {
+              "display_url": "pic.x.com/r5cSftm9vG",
+              "end": 95,
+              "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+              "media_key": "3_2120041540110491648",
+              "start": 72,
+              "url": "https://t.co/r5cSftm9vG"
+            },
+            {
+              "display_url": "pic.x.com/r5cSftm9vG",
+              "end": 95,
+              "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+              "media_key": "3_2120041540047503360",
+              "start": 72,
+              "url": "https://t.co/r5cSftm9vG"
+            },
+            {
+              "display_url": "pic.x.com/r5cSftm9vG",
+              "end": 95,
+              "expanded_url": "https://x.com/Arashi_8964/status/2120041555855818816/photo/1",
+              "media_key": "3_2120041540051763200",
+              "start": 72,
+              "url": "https://t.co/r5cSftm9vG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120041555855818816",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120041540055875584"
+          },
+          {
+            "media_key": "3_2120041540110491648"
+          },
+          {
+            "media_key": "3_2120041540047503360"
+          },
+          {
+            "media_key": "3_2120041540051763200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 615,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "你们好我是Arashi/小岚呀！重生8.0了，，我的互关爸爸妈妈看到求求你们帮我转一下找回前世互关😭😭\n      点赞关注转帖抽5个52🎁🎁 https://t.co/r5cSftm9vG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2120316493519053021",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 170,
+          "like_count": 2378,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1559
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-07T19:59:58.000Z",
+        "description": "🚪88\n我是Arashi/小岚/電波系女子/双相1型/asd/焦虑障碍/cptsd/intj/血腥黄色猎奇键政请避雷/#drugtwt/互fo互转欢迎/LGBTQ友好🏳️‍⚧️友好/真心话碎碎念\n*有asd说话奇怪不是故意的",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 67,
+                "start": 59,
+                "tag": "drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Arashi0224",
+                "end": 23,
+                "expanded_url": "http://t.me/Arashi0224",
+                "start": 0,
+                "url": "https://t.co/oBGai166Yf"
+              }
+            ]
+          }
+        },
+        "id": "718166447952932865",
+        "is_identity_verified": false,
+        "location": "未來電波基地",
+        "most_recent_tweet_id": "2120161379571417505",
+        "name": "少女は側脳室にて微笑む",
+        "pinned_tweet_id": "2120041555855818816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/718166447952932865/1794293084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118307288197062656/SlosU-JR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 41,
+          "like_count": 6,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 2
+        },
+        "url": "https://t.co/oBGai166Yf",
+        "username": "Arashi_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

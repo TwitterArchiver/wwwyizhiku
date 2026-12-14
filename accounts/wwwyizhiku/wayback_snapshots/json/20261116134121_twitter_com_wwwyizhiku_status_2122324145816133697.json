@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2121980305284469087",
+    "created_at": "2026-11-16T13:41:21.000Z",
+    "display_text_range": [
+      13,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T14:41:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122324145816133697"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2091140388606390272",
+          "start": 0,
+          "username": "shixiangtwo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122324145816133697",
+    "in_reply_to_user_id": "2091140388606390272",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121980305284469087",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shixiangtwo 全力思考这段话🫪🫪🫪"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2121980305284469087",
+        "created_at": "2026-11-16T13:41:21.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:41:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122324145816133697"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2091140388606390272",
+              "start": 0,
+              "username": "shixiangtwo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122324145816133697",
+        "in_reply_to_user_id": "2091140388606390272",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121980305284469087",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shixiangtwo 全力思考这段话🫪🫪🫪"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2091140388606390272",
+        "conversation_id": "2121980305284469087",
+        "created_at": "2026-11-15T14:55:03.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:55:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121980305284469087"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121980305284469087",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 186,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我说实话我实话说 我如果说了实话的话那我大概是说了实话 但是我说实话的话我又不太可能说了实话"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2122324145816133697",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 267,
+          "following_count": 184,
+          "like_count": 2581,
+          "listed_count": 0,
+          "media_count": 117,
+          "tweet_count": 1709
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T12:29:27.000Z",
+        "description": "07小辈子，可以叫我夜游，男生，性取向正常，互fo私聊和我说，只想碎碎念和闲聊，重度负能量，微信QQ都不加人，除非相处到很熟👇\n这是匿名问答https://t.co/KE2SE7v3Vb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shixiangtwo",
+                "end": 93,
+                "expanded_url": "https://ngl.link/shixiangtwo",
+                "start": 70,
+                "url": "https://t.co/KE2SE7v3Vb"
+              }
+            ]
+          }
+        },
+        "id": "2091140388606390272",
+        "is_identity_verified": false,
+        "location": "白日梦里",
+        "most_recent_tweet_id": "2122315942265028704",
+        "name": "在梦际夜游",
+        "pinned_tweet_id": "2115430208719536448",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091140388606390272/1791401898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119012101109002240/wCLtnftz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 110,
+          "like_count": 14974,
+          "listed_count": 0,
+          "media_count": 214,
+          "tweet_count": 1756
+        },
+        "url": "",
+        "username": "shixiangtwo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

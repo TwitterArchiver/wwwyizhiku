@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117473102095650817",
+    "created_at": "2026-11-03T04:25:02.000Z",
+    "display_text_range": [
+      0,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T05:25:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117473102095650817"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1637449329886793728",
+          "start": 3,
+          "username": "Wv__Enzian__vW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117473102095650817",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1032
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117119816049795132",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Wv__Enzian__vW: 자살실패라는거 너무 쪽팔리는것같음\n인생이 실패해서 자살했는데 그것도 실패하면 대체 뭘 해야함?\n실패의 끝판왕 ㅅㅂ\n그냥 카페처럼 쿠폰찍어서 실패 10번할시 무료 안락사시켜주면안돼?"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117473102095650817",
+        "created_at": "2026-11-03T04:25:02.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T05:25:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117473102095650817"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1637449329886793728",
+              "start": 3,
+              "username": "Wv__Enzian__vW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117473102095650817",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1032
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117119816049795132",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Wv__Enzian__vW: 자살실패라는거 너무 쪽팔리는것같음\n인생이 실패해서 자살했는데 그것도 실패하면 대체 뭘 해야함?\n실패의 끝판왕 ㅅㅂ\n그냥 카페처럼 쿠폰찍어서 실패 10번할시 무료 안락사시켜주면안돼?"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1637449329886793728",
+        "conversation_id": "2117119816049795132",
+        "created_at": "2026-11-02T05:01:12.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:01:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117119816049795132"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117119816049795132",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 237,
+          "impression_count": 76021,
+          "like_count": 4387,
+          "quote_count": 165,
+          "reply_count": 9,
+          "retweet_count": 1032
+        },
+        "reply_settings": "everyone",
+        "text": "자살실패라는거 너무 쪽팔리는것같음\n인생이 실패해서 자살했는데 그것도 실패하면 대체 뭘 해야함?\n실패의 끝판왕 ㅅㅂ\n그냥 카페처럼 쿠폰찍어서 실패 10번할시 무료 안락사시켜주면안돼?"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117473102095650817",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 250,
+          "following_count": 160,
+          "like_count": 1774,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 1314
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-19T13:42:19.000Z",
+        "description": "🏳️‍🌈🏳️‍⚧️ 잡탕계/성인/KOF/게닛루갈•아델하이•이그제로•테리김",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "wvenzianvw.straw.page",
+                "end": 23,
+                "expanded_url": "https://wvenzianvw.straw.page",
+                "start": 0,
+                "url": "https://t.co/srAgZLDTxa"
+              }
+            ]
+          }
+        },
+        "id": "1637449329886793728",
+        "is_identity_verified": false,
+        "location": "결핍의 결과는 왜 사랑과 직결되고?",
+        "most_recent_tweet_id": "2117299190531600747",
+        "name": "엔치안 Enzian",
+        "pinned_tweet_id": "2068368014941266225",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1637449329886793728/1791178598",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106024805426401280/BpdgBZJn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 228,
+          "following_count": 177,
+          "like_count": 12362,
+          "listed_count": 2,
+          "media_count": 2642,
+          "tweet_count": 11415
+        },
+        "url": "https://t.co/srAgZLDTxa",
+        "username": "Wv__Enzian__vW",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

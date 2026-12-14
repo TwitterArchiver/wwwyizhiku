@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2118256305030959488",
+    "created_at": "2026-11-05T08:17:13.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T09:17:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118256305030959488"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2049270848968953856",
+          "start": 3,
+          "username": "gutcigahakitai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118256305030959488",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 186
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117951570503713177",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gutcigahakitai: 死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死に…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2118256305030959488",
+        "created_at": "2026-11-05T08:17:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:17:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118256305030959488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2049270848968953856",
+              "start": 3,
+              "username": "gutcigahakitai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118256305030959488",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 186
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117951570503713177",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gutcigahakitai: 死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死に…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2049270848968953856",
+        "conversation_id": "2117951570503713177",
+        "created_at": "2026-11-04T12:06:18.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:06:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117951570503713177"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117951570503713177",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 40065,
+          "like_count": 486,
+          "quote_count": 8,
+          "reply_count": 18,
+          "retweet_count": 186
+        },
+        "reply_settings": "everyone",
+        "text": "死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118256305030959488",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 167,
+          "like_count": 1975,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1403
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-28T23:36:12.000Z",
+        "description": "統合失調感情障害です\nこの垢はメモです。",
+        "id": "2049270848968953856",
+        "is_identity_verified": false,
+        "location": "なんかどっか",
+        "most_recent_tweet_id": "2117967499564392624",
+        "name": "(/ _ ; )",
+        "pinned_tweet_id": "2067903757397241914",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2049270848968953856/1782638176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049272914500059136/tdiNaRnM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697,
+          "following_count": 57,
+          "like_count": 9116,
+          "listed_count": 1,
+          "media_count": 22,
+          "tweet_count": 2137
+        },
+        "url": "",
+        "username": "gutcigahakitai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

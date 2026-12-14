@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117837583434797436",
+    "created_at": "2026-11-04T04:33:22.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T05:33:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117837583434797436"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ranhuauu/statu…",
+          "end": 49,
+          "expanded_url": "https://twitter.com/ranhuauu/status/2117323834294731211",
+          "start": 26,
+          "url": "https://t.co/pmXMiSJYLg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117837583434797436",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117323834294731211",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "发明dxm的简直是个天才，禁掉dxm的简直是个蠢材 https://t.co/pmXMiSJYLg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117837583434797436",
+        "created_at": "2026-11-04T04:33:22.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:33:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117837583434797436"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ranhuauu/statu…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/ranhuauu/status/2117323834294731211",
+              "start": 26,
+              "url": "https://t.co/pmXMiSJYLg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117837583434797436",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117323834294731211",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "发明dxm的简直是个天才，禁掉dxm的简直是个蠢材 https://t.co/pmXMiSJYLg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1601798366714908672",
+        "conversation_id": "2117323834294731211",
+        "created_at": "2026-11-02T18:31:54.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T19:31:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117323834294731211"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/8yellowmika8/s…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/8yellowmika8/status/2117302733057482853",
+              "start": 26,
+              "url": "https://t.co/X2kziDLgHe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117323834294731211",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 239,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117302733057482853",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "发明dxm的简直是个天才，禁掉dxm的简直是个蠢材 https://t.co/X2kziDLgHe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117837583434797436",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 163,
+          "like_count": 1835,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 1341
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-11T04:39:16.000Z",
+        "description": "人活著就是為了 犯病 崩潰 孤獨 自卑 自殘 自戀 自慰 ｜歡迎光臨｜中焦重抑 雙向 PTSD  成分複雜｜ 歡迎和我互fo 就讓我們化學極樂 逃離痛苦的世界",
+        "id": "1601798366714908672",
+        "is_identity_verified": false,
+        "location": "極樂世界",
+        "most_recent_tweet_id": "2117823155033247801",
+        "name": "蚺華",
+        "pinned_tweet_id": "2117059818322268486",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1601798366714908672/1778087052",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052071943541817344/7iKMlWNi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 130,
+          "following_count": 229,
+          "like_count": 15513,
+          "listed_count": 1,
+          "media_count": 261,
+          "tweet_count": 2755
+        },
+        "url": "",
+        "username": "ranhuauu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

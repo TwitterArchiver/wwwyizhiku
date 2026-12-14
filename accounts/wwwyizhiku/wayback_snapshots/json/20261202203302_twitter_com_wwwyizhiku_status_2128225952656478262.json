@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2128222058844999706",
+    "created_at": "2026-12-02T20:33:02.000Z",
+    "display_text_range": [
+      8,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T21:33:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128225952656478262"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1734920570406658048",
+          "start": 0,
+          "username": "rreyue"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128225952656478262",
+    "in_reply_to_user_id": "1734920570406658048",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128225738411172107",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rreyue 真滴？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2128222058844999706",
+        "created_at": "2026-12-02T20:33:02.000Z",
+        "display_text_range": [
+          8,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:33:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128225952656478262"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1734920570406658048",
+              "start": 0,
+              "username": "rreyue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128225952656478262",
+        "in_reply_to_user_id": "1734920570406658048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128225738411172107",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rreyue 真滴？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1734920570406658048",
+        "conversation_id": "2128222058844999706",
+        "created_at": "2026-12-02T20:32:11.000Z",
+        "display_text_range": [
+          12,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:32:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128225738411172107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2077000098836545536",
+              "start": 0,
+              "username": "wwwyizhiku"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128225738411172107",
+        "in_reply_to_user_id": "2077000098836545536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128222058844999706",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wwwyizhiku 这个好便宜的拼多多随便买一个就行"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2128225952656478262",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 215,
+          "like_count": 2873,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 1949
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-13T12:58:00.000Z",
+        "description": "死が出口なら自殺は非常口",
+        "id": "1734920570406658048",
+        "is_identity_verified": false,
+        "location": "Kildare, Ireland",
+        "most_recent_tweet_id": "2128225738411172107",
+        "name": "光明心",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1734920570406658048/1795966786",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070960697325113344/-WGNM489_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 117,
+          "following_count": 103,
+          "like_count": 7170,
+          "listed_count": 1,
+          "media_count": 817,
+          "tweet_count": 2886
+        },
+        "url": "",
+        "username": "rreyue",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2128494760759603642",
+    "created_at": "2026-12-03T16:03:33.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:03:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128520522912924119"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2062547180779606016",
+          "start": 0,
+          "username": "sonwbrokenovo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128520522912924119",
+    "in_reply_to_user_id": "2062547180779606016",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128494760759603642",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sonwbrokenovo 小睦——"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10800,
+        "height": 1280,
+        "media_key": "13_2128494730371825664",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128494730371825664/img/XzyxyBXpFF6WWfvu.jpg",
+        "public_metrics": {
+          "view_count": 96
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128494730371825664/vid/avc1/320x568/Em8psQ2Nz8fCUeGA.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128494730371825664/vid/avc1/480x852/RXnKrhIF1SGbz2ae.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128494730371825664/vid/avc1/720x1280/knr48x2CHUvXWtih.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128494730371825664/pl/gH_U6uX5fNryAdSX.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2128494760759603642",
+        "created_at": "2026-12-03T16:03:33.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:03:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128520522912924119"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2062547180779606016",
+              "start": 0,
+              "username": "sonwbrokenovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128520522912924119",
+        "in_reply_to_user_id": "2062547180779606016",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128494760759603642",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sonwbrokenovo 小睦——"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128494730371825664"
+          ]
+        },
+        "author_id": "2062547180779606016",
+        "conversation_id": "2128494760759603642",
+        "created_at": "2026-12-03T14:21:11.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T15:21:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128494760759603642"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UnIBVA12ok",
+              "end": 23,
+              "expanded_url": "https://x.com/sonwbrokenovo/status/2128494760759603642/video/1",
+              "media_key": "13_2128494730371825664",
+              "start": 0,
+              "url": "https://t.co/UnIBVA12ok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128494760759603642",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2128494730371825664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 366,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/UnIBVA12ok"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2128520522912924119",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 214,
+          "like_count": 2888,
+          "listed_count": 0,
+          "media_count": 137,
+          "tweet_count": 1962
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-04T14:50:39.000Z",
+        "description": "前世@Meowbandage",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 2,
+                "username": "Meowbandage"
+              }
+            ]
+          }
+        },
+        "id": "2062547180779606016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128502951320997902",
+        "name": "snowbroken",
+        "pinned_tweet_id": "2121905227901374534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062547180779606016/1793777866",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095032500179615744/S1g7kli2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 461,
+          "following_count": 52,
+          "like_count": 5496,
+          "listed_count": 1,
+          "media_count": 171,
+          "tweet_count": 1009
+        },
+        "url": "",
+        "username": "sonwbrokenovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

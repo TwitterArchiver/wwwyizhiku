@@ -1,0 +1,534 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1138142402802143232",
+          "name": "Jang Wonyoung"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "id": "1138142402802143232",
+          "name": "Jang Wonyoung"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1138142402802143232",
+          "name": "Jang Wonyoung"
+        }
+      }
+    ],
+    "conversation_id": "2118636295123808738",
+    "created_at": "2026-11-06T09:27:09.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T10:27:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118636295123808738"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/luvwy04/status…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/luvwy04/status/2118570047006527904",
+          "start": 14,
+          "url": "https://t.co/E2fg8Nmck5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118636295123808738",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118570047006527904",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我真滴好喜欢这个新发型呀… https://t.co/E2fg8Nmck5"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12888,
+        "height": 2560,
+        "media_key": "13_2118569947261718528",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118569947261718528/img/aOBcSBBSZNDCeLL8.jpg",
+        "public_metrics": {
+          "view_count": 12007
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118569947261718528/pl/IiGgKrSVZCmaPxpi.m3u8?v=80a"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118569947261718528/vid/avc1/480x852/zcHfSKV2-mLOWMpi.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118569947261718528/vid/avc1/320x568/LQ48KoYtSoSqb_cc.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118569947261718528/vid/avc1/1440x2560/xIcmY5AQFX5E6wGT.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118569947261718528/vid/avc1/720x1280/LfWv_h49m6JZ7hse.mp4"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          }
+        ],
+        "conversation_id": "2118636295123808738",
+        "created_at": "2026-11-06T09:27:09.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T10:27:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118636295123808738"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/luvwy04/status…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/luvwy04/status/2118570047006527904",
+              "start": 14,
+              "url": "https://t.co/E2fg8Nmck5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118636295123808738",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118570047006527904",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真滴好喜欢这个新发型呀… https://t.co/E2fg8Nmck5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118569947261718528"
+          ]
+        },
+        "author_id": "1466352258694942720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          }
+        ],
+        "conversation_id": "2118570047006527904",
+        "created_at": "2026-11-06T05:03:54.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:03:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118570047006527904"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 8,
+              "start": 4,
+              "tag": "장원영"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cPKJUmYdOl",
+              "end": 49,
+              "expanded_url": "https://x.com/luvwy04/status/2118570047006527904/video/1",
+              "media_key": "13_2118569947261718528",
+              "start": 26,
+              "url": "https://t.co/cPKJUmYdOl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118570047006527904",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2118569947261718528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 228,
+          "impression_count": 36799,
+          "like_count": 1685,
+          "quote_count": 100,
+          "reply_count": 0,
+          "retweet_count": 471
+        },
+        "reply_settings": "following",
+        "text": "데패뉴 #장원영\n\n장원영과 비밀연애한다면••• https://t.co/cPKJUmYdOl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118636295123808738",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 170,
+          "like_count": 2033,
+          "listed_count": 0,
+          "media_count": 99,
+          "tweet_count": 1432
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-02T10:23:24.000Z",
+        "description": "그러니까 저, 우주 끝까지 닿고 싶어요!",
+        "id": "1466352258694942720",
+        "is_identity_verified": false,
+        "location": "장원영",
+        "most_recent_tweet_id": "2118614984129462600",
+        "name": "공",
+        "pinned_tweet_id": "2118505398781296723",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1466352258694942720/1737155918",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1840579356185473024/CNFVCAWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48294,
+          "following_count": 238,
+          "like_count": 2836,
+          "listed_count": 203,
+          "media_count": 33813,
+          "tweet_count": 75185
+        },
+        "url": "",
+        "username": "luvwy04",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

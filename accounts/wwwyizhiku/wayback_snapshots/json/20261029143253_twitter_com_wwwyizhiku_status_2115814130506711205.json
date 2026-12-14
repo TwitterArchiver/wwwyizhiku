@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2115814130506711205",
+    "created_at": "2026-10-29T14:32:53.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T15:32:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115814130506711205"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1938921175918485504",
+          "start": 3,
+          "username": "DUBIANCHEOVO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115814130506711205",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115773872624771208",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DUBIANCHEOVO: 宝宝不要放过任何一个rh过的IP：三丽鸥火影忍者ive 耐克 阿迪达斯 杜嘉班纳 优衣库 纪梵希\nzara 宜家 龐马 匡威 范思哲 CK纪梵 希施华 洛世奇丽维他奶 迪奥 斐乐 安德玛 D&amp;G迪士尼 麦当劳星巴克 必胜客 香奈儿LV谷歌 雀…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2115814130506711205",
+        "created_at": "2026-10-29T14:32:53.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T15:32:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115814130506711205"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1938921175918485504",
+              "start": 3,
+              "username": "DUBIANCHEOVO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115814130506711205",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115773872624771208",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DUBIANCHEOVO: 宝宝不要放过任何一个rh过的IP：三丽鸥火影忍者ive 耐克 阿迪达斯 杜嘉班纳 优衣库 纪梵希\nzara 宜家 龐马 匡威 范思哲 CK纪梵 希施华 洛世奇丽维他奶 迪奥 斐乐 安德玛 D&amp;G迪士尼 麦当劳星巴克 必胜客 香奈儿LV谷歌 雀…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1938921175918485504",
+        "conversation_id": "2115773872624771208",
+        "created_at": "2026-10-29T11:52:55.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T12:52:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115773872624771208"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115773872624771208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 5684,
+          "like_count": 109,
+          "quote_count": 1,
+          "reply_count": 12,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "宝宝不要放过任何一个rh过的IP：三丽鸥火影忍者ive 耐克 阿迪达斯 杜嘉班纳 优衣库 纪梵希\nzara 宜家 龐马 匡威 范思哲 CK纪梵 希施华 洛世奇丽维他奶 迪奥 斐乐 安德玛 D&amp;G迪士尼 麦当劳星巴克 必胜客 香奈儿LV谷歌 雀巢士力架乐事可口可乐 百事可乐 士力架一定不要用 不然太不尊重祖国了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115814130506711205",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 219,
+          "following_count": 147,
+          "like_count": 1473,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 1186
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-28T11:23:38.000Z",
+        "description": "05艺术生 crypto  现象分析 深度思考 润学",
+        "id": "1938921175918485504",
+        "is_identity_verified": false,
+        "location": "Norway",
+        "most_recent_tweet_id": "2115811585721872852",
+        "name": "我需要一张绿卡",
+        "pinned_tweet_id": "2111730272811262042",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938921175918485504/1776778645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1938921272978624512/kd5q0-B6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9494,
+          "following_count": 786,
+          "like_count": 3430,
+          "listed_count": 15,
+          "media_count": 273,
+          "tweet_count": 4110
+        },
+        "url": "",
+        "username": "DUBIANCHEOVO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

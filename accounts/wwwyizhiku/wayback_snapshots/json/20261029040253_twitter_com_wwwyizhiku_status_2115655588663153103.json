@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2115655588663153103",
+    "created_at": "2026-10-29T04:02:53.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T05:02:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115655588663153103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1479082118",
+          "start": 3,
+          "username": "3y4y7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115655588663153103",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115631174970425379",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @3y4y7: ⚠️由于一个人忙不过来了，💗招收代理💗（需交代理费）目前利润在四位数左右 想要赚个买衣服钱买手机钱的可以私信我 代理费：4️⃣0️⃣0️⃣⚠️\n-转发此帖并评论随机抽取一位送Dxm-"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2115655588663153103",
+        "created_at": "2026-10-29T04:02:53.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T05:02:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115655588663153103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1479082118",
+              "start": 3,
+              "username": "3y4y7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115655588663153103",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115631174970425379",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @3y4y7: ⚠️由于一个人忙不过来了，💗招收代理💗（需交代理费）目前利润在四位数左右 想要赚个买衣服钱买手机钱的可以私信我 代理费：4️⃣0️⃣0️⃣⚠️\n-转发此帖并评论随机抽取一位送Dxm-"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1479082118",
+        "conversation_id": "2115631174970425379",
+        "created_at": "2026-10-29T02:25:53.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:25:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115631174970425379"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115631174970425379",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 117,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "⚠️由于一个人忙不过来了，💗招收代理💗（需交代理费）目前利润在四位数左右 想要赚个买衣服钱买手机钱的可以私信我 代理费：4️⃣0️⃣0️⃣⚠️\n-转发此帖并评论随机抽取一位送Dxm-"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115655588663153103",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 145,
+          "like_count": 1426,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1172
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-06-03T07:20:10.000Z",
+        "description": "药物重度依赖💊/Dxm/普瑞/Bron在售/\n无特殊情况三天内发货/禁止使用任何含有化学物质添加剂进行虚假售货/-双相-重度抑郁-重焦-\n下单私信 价格公道telegram：@L4y87_qwe1频道下",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 87,
+                "username": "L4y87_qwe1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+OkpyfQRbKMcyN…",
+                "end": 23,
+                "expanded_url": "https://t.me/+OkpyfQRbKMcyNTY1",
+                "start": 0,
+                "url": "https://t.co/mT9XV2BLAJ"
+              }
+            ]
+          }
+        },
+        "id": "1479082118",
+        "is_identity_verified": false,
+        "location": "我在地狱的尽头等着你",
+        "most_recent_tweet_id": "2115631174970425379",
+        "name": "下坠坠（普瑞在售）",
+        "pinned_tweet_id": "2115518646894436635",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479082118/1793075429",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114937694560440321/ZVIzgasz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 350,
+          "following_count": 154,
+          "like_count": 74,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 144
+        },
+        "url": "https://t.co/mT9XV2BLAJ",
+        "username": "3y4y7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

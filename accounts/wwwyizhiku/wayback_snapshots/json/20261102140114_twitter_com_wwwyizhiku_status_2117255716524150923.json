@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117255702825549825"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117255716524150923",
+    "created_at": "2026-11-02T14:01:14.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:01:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117255716524150923"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/woORIJAhBk",
+          "end": 36,
+          "expanded_url": "https://x.com/wwwyizhiku/status/2117255716524150923/photo/1",
+          "media_key": "3_2117255702825549825",
+          "start": 13,
+          "url": "https://t.co/woORIJAhBk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117255716524150923",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117255702825549825"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我老公我相公我爸爸🫪🫪🫪 https://t.co/woORIJAhBk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117255702825549825",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIA2BGWQAEpseF.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117255702825549825"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117255716524150923",
+        "created_at": "2026-11-02T14:01:14.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:01:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117255716524150923"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/woORIJAhBk",
+              "end": 36,
+              "expanded_url": "https://x.com/wwwyizhiku/status/2117255716524150923/photo/1",
+              "media_key": "3_2117255702825549825",
+              "start": 13,
+              "url": "https://t.co/woORIJAhBk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117255716524150923",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117255702825549825"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我老公我相公我爸爸🫪🫪🫪 https://t.co/woORIJAhBk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117255716524150923",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 157,
+          "like_count": 1743,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 1305
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117259049913716754",
+    "created_at": "2026-11-02T14:14:28.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:14:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117259049913716754"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/L_tama/status/…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/L_tama/status/2117214983851528609",
+          "start": 15,
+          "url": "https://t.co/NbvstnOCSv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117259049913716754",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117214983851528609",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "无法想象整个团都要叫我欧尼… https://t.co/NbvstnOCSv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1808,
+        "media_key": "3_2117214974816964608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHbzVcaUAAAxMx.jpg",
+        "width": 1640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117259049913716754",
+        "created_at": "2026-11-02T14:14:28.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:14:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117259049913716754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/L_tama/status/…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/L_tama/status/2117214983851528609",
+              "start": 15,
+              "url": "https://t.co/NbvstnOCSv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117259049913716754",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117214983851528609",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "无法想象整个团都要叫我欧尼… https://t.co/NbvstnOCSv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117214974816964608"
+          ]
+        },
+        "author_id": "157948000",
+        "conversation_id": "2117214983851528609",
+        "created_at": "2026-11-02T11:19:22.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T12:19:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117214983851528609"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IOYawPIvur",
+              "end": 64,
+              "expanded_url": "https://x.com/L_tama/status/2117214983851528609/photo/1",
+              "media_key": "3_2117214974816964608",
+              "start": 41,
+              "url": "https://t.co/IOYawPIvur"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117214983851528609",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117214974816964608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 256,
+          "impression_count": 77161,
+          "like_count": 2549,
+          "quote_count": 47,
+          "reply_count": 4,
+          "retweet_count": 287
+        },
+        "reply_settings": "everyone",
+        "text": "A2O LITEが気になってしまい覚えるために描きました！！みんなで覚えよう！！ https://t.co/IOYawPIvur"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117259049913716754",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 157,
+          "like_count": 1747,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 1307
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-21T09:47:27.000Z",
+        "description": "漫画イラスト似顔絵ドルオタ✍️推し活中。📕書籍☞ちゃお「エルピーと推しの生活。」全4巻📗カドカワ「推しを拝みたい！～気づけばアイドルATMやってます～ 」 🐧",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Ltama",
+                "end": 23,
+                "expanded_url": "https://lit.link/Ltama",
+                "start": 0,
+                "url": "https://t.co/l7XCLijRsb"
+              }
+            ]
+          }
+        },
+        "id": "157948000",
+        "is_identity_verified": true,
+        "location": "Japan",
+        "most_recent_tweet_id": "2117250925203239015",
+        "name": "えるたま",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/157948000/1572649441",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1740819716464373760/L2IbeBxI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15970,
+          "following_count": 2252,
+          "like_count": 5632,
+          "listed_count": 138,
+          "media_count": 5833,
+          "tweet_count": 45807
+        },
+        "url": "https://t.co/l7XCLijRsb",
+        "username": "L_tama",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

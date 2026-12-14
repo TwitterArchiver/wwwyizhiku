@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112150570265952256"
+      ],
+      "media_source_tweet_id": [
+        "2112151689306554874"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2114613203711787492",
+    "created_at": "2026-10-26T07:00:50.000Z",
+    "display_text_range": [
+      0,
+      124
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T08:00:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114613203711787492"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 83,
+          "start": 80,
+          "tag": "纸烟"
+        },
+        {
+          "end": 87,
+          "start": 84,
+          "tag": "香烟"
+        },
+        {
+          "end": 92,
+          "start": 88,
+          "tag": "电子烟"
+        },
+        {
+          "end": 96,
+          "start": 93,
+          "tag": "烟代"
+        },
+        {
+          "end": 100,
+          "start": 97,
+          "tag": "水烟"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1442350932977610752",
+          "start": 3,
+          "username": "a23937117"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0Dga7AhzHR",
+          "end": 124,
+          "expanded_url": "https://x.com/a23937117/status/2112151689306554874/photo/1",
+          "media_key": "3_2112150570265952256",
+          "start": 101,
+          "url": "https://t.co/0Dga7AhzHR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114613203711787492",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112150570265952256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 55
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112151689306554874",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @a23937117: 抽奖 两包百乐铁塔猫阿里山爱喜蓝星任意选 可折现\n要求：转发 关注\n\n开奖11/20\n转发数不超过三十自动作废\n最后解释权归我\n\n#纸烟 #香烟 #电子烟 #烟代 #水烟 https://t.co/0Dga7AhzHR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1123,
+        "media_key": "3_2112150570265952256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_dwMTXQAAhk-R.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112150570265952256"
+          ],
+          "media_source_tweet_id": [
+            "2112151689306554874"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2114613203711787492",
+        "created_at": "2026-10-26T07:00:50.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T08:00:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114613203711787492"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 83,
+              "start": 80,
+              "tag": "纸烟"
+            },
+            {
+              "end": 87,
+              "start": 84,
+              "tag": "香烟"
+            },
+            {
+              "end": 92,
+              "start": 88,
+              "tag": "电子烟"
+            },
+            {
+              "end": 96,
+              "start": 93,
+              "tag": "烟代"
+            },
+            {
+              "end": 100,
+              "start": 97,
+              "tag": "水烟"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1442350932977610752",
+              "start": 3,
+              "username": "a23937117"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0Dga7AhzHR",
+              "end": 124,
+              "expanded_url": "https://x.com/a23937117/status/2112151689306554874/photo/1",
+              "media_key": "3_2112150570265952256",
+              "start": 101,
+              "url": "https://t.co/0Dga7AhzHR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114613203711787492",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112150570265952256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 55
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112151689306554874",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @a23937117: 抽奖 两包百乐铁塔猫阿里山爱喜蓝星任意选 可折现\n要求：转发 关注\n\n开奖11/20\n转发数不超过三十自动作废\n最后解释权归我\n\n#纸烟 #香烟 #电子烟 #烟代 #水烟 https://t.co/0Dga7AhzHR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112150570265952256"
+          ]
+        },
+        "author_id": "1442350932977610752",
+        "conversation_id": "2112151689306554874",
+        "created_at": "2026-10-19T11:59:39.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:55:14.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112150578889441462",
+          "2112151689306554874"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 68,
+              "start": 65,
+              "tag": "纸烟"
+            },
+            {
+              "end": 72,
+              "start": 69,
+              "tag": "香烟"
+            },
+            {
+              "end": 77,
+              "start": 73,
+              "tag": "电子烟"
+            },
+            {
+              "end": 81,
+              "start": 78,
+              "tag": "烟代"
+            },
+            {
+              "end": 85,
+              "start": 82,
+              "tag": "水烟"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0Dga7AhzHR",
+              "end": 109,
+              "expanded_url": "https://x.com/a23937117/status/2112151689306554874/photo/1",
+              "media_key": "3_2112150570265952256",
+              "start": 86,
+              "url": "https://t.co/0Dga7AhzHR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112151689306554874",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112150570265952256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1970,
+          "like_count": 54,
+          "quote_count": 0,
+          "reply_count": 21,
+          "retweet_count": 55
+        },
+        "reply_settings": "everyone",
+        "text": "抽奖 两包百乐铁塔猫阿里山爱喜蓝星任意选 可折现\n要求：转发 关注\n\n开奖11/20\n转发数不超过三十自动作废\n最后解释权归我\n\n#纸烟 #香烟 #电子烟 #烟代 #水烟 https://t.co/0Dga7AhzHR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2114613203711787492",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 208,
+          "following_count": 139,
+          "like_count": 1210,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 1086
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2113682372373713056",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 912,
+          "following_count": 180,
+          "like_count": 1462,
+          "listed_count": 2,
+          "media_count": 251,
+          "tweet_count": 827
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

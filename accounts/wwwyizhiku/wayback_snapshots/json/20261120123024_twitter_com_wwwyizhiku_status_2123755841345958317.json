@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2123755841345958317",
+    "created_at": "2026-11-20T12:30:24.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T13:30:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123755841345958317"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1315936774321922049",
+          "start": 3,
+          "username": "RipplesLove1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123755841345958317",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123519327148319039",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RipplesLove1: 3000fo抽取一些神秘大礼 关注点赞评论转帖可参与。\n特等奖：神秘大礼，还没编出来\n一等奖：主播爱吃的某烤肉品牌团购券一张（不可折现因为是我忘记吃了） *1\n二等奖：可以免费和主播玩任意时长的游戏（指上号之后咱俩玩到死，你啥时候玩不动就结束…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2123755841345958317",
+        "created_at": "2026-11-20T12:30:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:30:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123755841345958317"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1315936774321922049",
+              "start": 3,
+              "username": "RipplesLove1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123755841345958317",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123519327148319039",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RipplesLove1: 3000fo抽取一些神秘大礼 关注点赞评论转帖可参与。\n特等奖：神秘大礼，还没编出来\n一等奖：主播爱吃的某烤肉品牌团购券一张（不可折现因为是我忘记吃了） *1\n二等奖：可以免费和主播玩任意时长的游戏（指上号之后咱俩玩到死，你啥时候玩不动就结束…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1315936774321922049",
+        "conversation_id": "2123519327148319039",
+        "created_at": "2026-11-19T20:50:35.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T21:49:11.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123518976450052099",
+          "2123519327148319039"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123519327148319039",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "3000fo抽取一些神秘大礼 关注点赞评论转帖可参与。\n特等奖：神秘大礼，还没编出来\n一等奖：主播爱吃的某烤肉品牌团购券一张（不可折现因为是我忘记吃了） *1\n二等奖：可以免费和主播玩任意时长的游戏（指上号之后咱俩玩到死，你啥时候玩不动就结束了）*3\n三等奖：给我家猫梳毛梳下来的毛攒成的毛球一个。*1\n四等奖：主播同款帅气外套购买链接。*5\n五等奖：主播教画画*5\n六等奖：获得主播的城市的旅游攻略*5\n七等奖：磁玉轴pro1颗（包邮）*1\n八等奖：可以告诉你主播爱喝什么奶茶。\n九等奖：可以获得主播的邮箱。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2199,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "3000fo抽取一些神秘大礼 关注点赞评论转帖可参与。\n特等奖：神秘大礼，还没编出来\n一等奖：主播爱吃的某烤肉品牌团购券一张（不可折现因为是我忘记吃了） *1\n二等奖：可以免费和主播玩任意时长的游戏（指上号之后咱俩玩到死，你啥时候玩不动就结束了）*3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2123755841345958317",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 274,
+          "following_count": 199,
+          "like_count": 2685,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 1793
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-13T08:46:01.000Z",
+        "description": "我想做的更好，但似乎没有能力\n瞎喘两声and喘圈大画家 （接英雄联盟陪玩35/h瓦陪玩0/h）\nhttps://t.co/Ivs9cpkPYy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ripples2",
+                "end": 71,
+                "expanded_url": "https://ngl.link/ripples2",
+                "start": 48,
+                "url": "https://t.co/Ivs9cpkPYy"
+              }
+            ]
+          }
+        },
+        "id": "1315936774321922049",
+        "is_identity_verified": false,
+        "location": "提瓦特大陆",
+        "most_recent_tweet_id": "2123675226064253294",
+        "name": "一只笨笨的猪",
+        "pinned_tweet_id": "2092113388793123326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1315936774321922049/1634454010",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014619121531682816/_8TK--BA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2979,
+          "following_count": 34,
+          "like_count": 2193,
+          "listed_count": 12,
+          "media_count": 240,
+          "tweet_count": 3635
+        },
+        "url": "",
+        "username": "RipplesLove1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

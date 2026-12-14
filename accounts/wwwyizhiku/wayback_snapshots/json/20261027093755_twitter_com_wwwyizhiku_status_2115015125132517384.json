@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114930925838671872"
+      ],
+      "media_source_tweet_id": [
+        "2114930938769822023"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2115015125132517384",
+    "created_at": "2026-10-27T09:37:55.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T10:37:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115015125132517384"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 39,
+          "start": 34,
+          "tag": "蕾米埃尔"
+        },
+        {
+          "end": 42,
+          "start": 40,
+          "tag": "铃"
+        },
+        {
+          "end": 48,
+          "start": 43,
+          "tag": "yuri"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2091055188597518336",
+          "start": 3,
+          "username": "Koikoai13"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zw9hvy1fKi",
+          "end": 72,
+          "expanded_url": "https://x.com/Koikoai13/status/2114930938769822023/photo/1",
+          "media_key": "3_2114930925838671872",
+          "start": 49,
+          "url": "https://t.co/zw9hvy1fKi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115015125132517384",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "3_2114930925838671872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 54
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114930938769822023",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Koikoai13: Remielle&amp;Belle\n#蕾米埃尔 #铃 #yuri https://t.co/zw9hvy1fKi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1464,
+        "media_key": "3_2114930925838671872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVm-eL8aIAA5wTk.jpg",
+        "width": 2144
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114930925838671872"
+          ],
+          "media_source_tweet_id": [
+            "2114930938769822023"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2115015125132517384",
+        "created_at": "2026-10-27T09:37:55.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T10:37:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115015125132517384"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 34,
+              "tag": "蕾米埃尔"
+            },
+            {
+              "end": 42,
+              "start": 40,
+              "tag": "铃"
+            },
+            {
+              "end": 48,
+              "start": 43,
+              "tag": "yuri"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2091055188597518336",
+              "start": 3,
+              "username": "Koikoai13"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zw9hvy1fKi",
+              "end": 72,
+              "expanded_url": "https://x.com/Koikoai13/status/2114930938769822023/photo/1",
+              "media_key": "3_2114930925838671872",
+              "start": 49,
+              "url": "https://t.co/zw9hvy1fKi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115015125132517384",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2114930925838671872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 54
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114930938769822023",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Koikoai13: Remielle&amp;Belle\n#蕾米埃尔 #铃 #yuri https://t.co/zw9hvy1fKi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114930925838671872"
+          ]
+        },
+        "author_id": "2091055188597518336",
+        "conversation_id": "2114930938769822023",
+        "created_at": "2026-10-27T04:03:23.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T05:03:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114930938769822023"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 19,
+              "tag": "蕾米埃尔"
+            },
+            {
+              "end": 27,
+              "start": 25,
+              "tag": "铃"
+            },
+            {
+              "end": 33,
+              "start": 28,
+              "tag": "yuri"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zw9hvy1fKi",
+              "end": 57,
+              "expanded_url": "https://x.com/Koikoai13/status/2114930938769822023/photo/1",
+              "media_key": "3_2114930925838671872",
+              "start": 34,
+              "url": "https://t.co/zw9hvy1fKi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114930938769822023",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2114930925838671872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 104,
+          "impression_count": 4564,
+          "like_count": 688,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 54
+        },
+        "reply_settings": "everyone",
+        "text": "Remielle&amp;Belle\n#蕾米埃尔 #铃 #yuri https://t.co/zw9hvy1fKi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115015139577786546",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212,
+          "following_count": 141,
+          "like_count": 1285,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1121
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T06:53:19.000Z",
+        "description": "可愛い女の子が大好き！好きなイラストをメインに発信中。\nAI×Photoshop✦Anime illustration\nもっとポーズ/R18はPixivで♪\npixiv：https://t.co/YAOAlrCD19\nフォロー&RT大歓迎！\nよろしくお願いします。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/126882441",
+                "end": 108,
+                "expanded_url": "http://pixiv.net/users/126882441",
+                "start": 85,
+                "url": "https://t.co/YAOAlrCD19"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/126882441",
+                "end": 23,
+                "expanded_url": "http://pixiv.net/users/126882441",
+                "start": 0,
+                "url": "https://t.co/YAOAlrCD19"
+              }
+            ]
+          }
+        },
+        "id": "2091055188597518336",
+        "is_identity_verified": false,
+        "location": "Kanagawa-ken, Japan",
+        "most_recent_tweet_id": "2114968383276065088",
+        "name": "Koiko",
+        "pinned_tweet_id": "2093330917276196978",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091055188597518336/1792231954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095547668487602180/W5U2k2yr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9760,
+          "following_count": 53,
+          "like_count": 625,
+          "listed_count": 36,
+          "media_count": 143,
+          "tweet_count": 282
+        },
+        "url": "https://t.co/YAOAlrCD19",
+        "username": "Koikoai13",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

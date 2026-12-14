@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2115413832533201085",
+    "created_at": "2026-10-28T14:17:09.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T15:17:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115447782974836889"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "714526440218304512",
+          "start": 0,
+          "username": "servernaya_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115447782974836889",
+    "in_reply_to_user_id": "714526440218304512",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115441240057790533",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@servernaya_ 鸡？！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2115413832533201085",
+        "created_at": "2026-10-28T14:17:09.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T15:17:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115447782974836889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "714526440218304512",
+              "start": 0,
+              "username": "servernaya_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115447782974836889",
+        "in_reply_to_user_id": "714526440218304512",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115441240057790533",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@servernaya_ 鸡？！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "714526440218304512",
+        "conversation_id": "2115413832533201085",
+        "created_at": "2026-10-28T13:51:09.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:51:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115441240057790533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2077000098836545536",
+              "start": 0,
+              "username": "wwwyizhiku"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115441240057790533",
+        "in_reply_to_user_id": "2077000098836545536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115413832533201085",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wwwyizhiku 美..鸡，刚？！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115447782974836889",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 217,
+          "following_count": 144,
+          "like_count": 1390,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1156
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-03-28T18:55:53.000Z",
+        "description": "⬆️诗人，剑客，哲学家，空气力学的先驱者\n💊改性辣椒素，致幻剂爱好者",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/anna3141",
+                "end": 23,
+                "expanded_url": "https://ngl.link/anna3141",
+                "start": 0,
+                "url": "https://t.co/uwdWt8mqHV"
+              }
+            ]
+          }
+        },
+        "id": "714526440218304512",
+        "is_identity_verified": false,
+        "location": "北京精神卫生所",
+        "most_recent_tweet_id": "2115443325495070972",
+        "name": "Anna Berglund",
+        "pinned_tweet_id": "2085411742293852191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/714526440218304512/1793056182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114101138673012736/JgQsXCeu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 252,
+          "following_count": 178,
+          "like_count": 5231,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 1035
+        },
+        "url": "https://t.co/uwdWt8mqHV",
+        "username": "servernaya_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

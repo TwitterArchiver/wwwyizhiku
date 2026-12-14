@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2114214132438438163",
+    "created_at": "2026-10-25T04:35:04.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T05:35:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114214132438438163"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/woshijunji2778…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/woshijunji2778/status/2114076926457647170",
+          "start": 7,
+          "url": "https://t.co/9Rzo2TPpa8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114214132438438163",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114076926457647170",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我肚肚好难受 https://t.co/9Rzo2TPpa8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1438,
+        "media_key": "3_2114076907243483136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVa1vwwasAAPplU.jpg",
+        "width": 1915
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2114214132438438163",
+        "created_at": "2026-10-25T04:35:04.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:35:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114214132438438163"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/woshijunji2778…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/woshijunji2778/status/2114076926457647170",
+              "start": 7,
+              "url": "https://t.co/9Rzo2TPpa8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114214132438438163",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114076926457647170",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我肚肚好难受 https://t.co/9Rzo2TPpa8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114076907243483136"
+          ]
+        },
+        "author_id": "2109375899070304256",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Tea",
+              "id": "850450940213592064",
+              "name": "Tea"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1792595821940113408",
+              "name": "Matcha"
+            }
+          }
+        ],
+        "conversation_id": "2114076926457647170",
+        "created_at": "2026-10-24T19:29:51.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:29:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114076926457647170"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aQ0m1bcL5B",
+              "end": 23,
+              "expanded_url": "https://x.com/woshijunji2778/status/2114076926457647170/photo/1",
+              "media_key": "3_2114076907243483136",
+              "start": 0,
+              "url": "https://t.co/aQ0m1bcL5B"
+            },
+            {
+              "display_url": "x.com/LyuIsabell1858…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/LyuIsabell18581/status/2114009370065531087",
+              "start": 24,
+              "url": "https://t.co/1seIS8WmFw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114076926457647170",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2114076907243483136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 990,
+          "like_count": 35,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114009370065531087",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/aQ0m1bcL5B https://t.co/1seIS8WmFw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2114214132438438163",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 133,
+          "like_count": 1069,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 978
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-11T20:21:19.000Z",
+        "description": "Libertarian Socialism（自由意志社会主义者）\n友LGBTQIA+🏳️‍🌈🏳️‍⚧️ 也欢迎各位ally！",
+        "id": "2109375899070304256",
+        "is_identity_verified": false,
+        "location": "不存在的乌托邦",
+        "most_recent_tweet_id": "2114210236282368398",
+        "name": "全家都爱搞中表🏳️‍🌈",
+        "pinned_tweet_id": "2110181569910669671",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110165904155877376/p8XIrvLo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 386,
+          "following_count": 134,
+          "like_count": 41,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 205
+        },
+        "url": "",
+        "username": "woshijunji2778",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118315441915359232",
+        "3_2118315442003378176",
+        "3_2118315441915400192"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118315457879138663",
+    "created_at": "2026-11-05T12:12:16.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T13:12:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118315457879138663"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/LhQICw3aKA",
+          "end": 32,
+          "expanded_url": "https://x.com/wwwyizhiku/status/2118315457879138663/photo/1",
+          "media_key": "3_2118315441915359232",
+          "start": 9,
+          "url": "https://t.co/LhQICw3aKA"
+        },
+        {
+          "display_url": "pic.x.com/LhQICw3aKA",
+          "end": 32,
+          "expanded_url": "https://x.com/wwwyizhiku/status/2118315457879138663/photo/1",
+          "media_key": "3_2118315442003378176",
+          "start": 9,
+          "url": "https://t.co/LhQICw3aKA"
+        },
+        {
+          "display_url": "pic.x.com/LhQICw3aKA",
+          "end": 32,
+          "expanded_url": "https://x.com/wwwyizhiku/status/2118315457879138663/photo/1",
+          "media_key": "3_2118315441915400192",
+          "start": 9,
+          "url": "https://t.co/LhQICw3aKA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118315457879138663",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118315441915359232"
+      },
+      {
+        "media_key": "3_2118315442003378176"
+      },
+      {
+        "media_key": "3_2118315441915400192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "诶 嗯 好好笑啊 https://t.co/LhQICw3aKA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1978,
+        "media_key": "3_2118315441915359232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXEq82W8AA60Ja.jpg",
+        "width": 839
+      },
+      {
+        "height": 1969,
+        "media_key": "3_2118315442003378176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXEq9LWAAAre3_.jpg",
+        "width": 854
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118315441915400192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXEq82XkAAsKTI.jpg",
+        "width": 836
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118315441915359232",
+            "3_2118315442003378176",
+            "3_2118315441915400192"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118315457879138663",
+        "created_at": "2026-11-05T12:12:16.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:12:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118315457879138663"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LhQICw3aKA",
+              "end": 32,
+              "expanded_url": "https://x.com/wwwyizhiku/status/2118315457879138663/photo/1",
+              "media_key": "3_2118315441915359232",
+              "start": 9,
+              "url": "https://t.co/LhQICw3aKA"
+            },
+            {
+              "display_url": "pic.x.com/LhQICw3aKA",
+              "end": 32,
+              "expanded_url": "https://x.com/wwwyizhiku/status/2118315457879138663/photo/1",
+              "media_key": "3_2118315442003378176",
+              "start": 9,
+              "url": "https://t.co/LhQICw3aKA"
+            },
+            {
+              "display_url": "pic.x.com/LhQICw3aKA",
+              "end": 32,
+              "expanded_url": "https://x.com/wwwyizhiku/status/2118315457879138663/photo/1",
+              "media_key": "3_2118315441915400192",
+              "start": 9,
+              "url": "https://t.co/LhQICw3aKA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118315457879138663",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118315441915359232"
+          },
+          {
+            "media_key": "3_2118315442003378176"
+          },
+          {
+            "media_key": "3_2118315441915400192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "诶 嗯 好好笑啊 https://t.co/LhQICw3aKA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118315457879138663",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 167,
+          "like_count": 1992,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 1416
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

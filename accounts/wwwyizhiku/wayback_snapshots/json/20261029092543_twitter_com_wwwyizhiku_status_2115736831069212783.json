@@ -1,0 +1,655 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2109491805800521728",
+        "3_2109491822720327680",
+        "3_2109491835773100032"
+      ],
+      "media_source_tweet_id": [
+        "2109491848397905978",
+        "2109491848397905978",
+        "2109491848397905978"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+          "id": "1557697078762958848",
+          "name": "Pet Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Pets",
+          "id": "852262932607926273",
+          "name": "Pets"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Cats",
+          "id": "852263859209478144",
+          "name": "Cats"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543325212319744",
+          "name": "Animals"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Pets",
+          "id": "852262932607926273",
+          "name": "Pets"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cats",
+          "id": "852263859209478144",
+          "name": "Cats"
+        }
+      }
+    ],
+    "conversation_id": "2115736831069212783",
+    "created_at": "2026-10-29T09:25:43.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T10:25:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115736831069212783"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 21,
+          "tag": "Nekojiru"
+        },
+        {
+          "end": 42,
+          "start": 31,
+          "tag": "CatsLovers"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2019924507238993920",
+          "start": 3,
+          "username": "CorderoAst48095"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pSpKvXKFvd",
+          "end": 66,
+          "expanded_url": "https://x.com/CorderoAst48095/status/2109491848397905978/video/1",
+          "media_key": "13_2109491805800521728",
+          "start": 43,
+          "url": "https://t.co/pSpKvXKFvd"
+        },
+        {
+          "display_url": "pic.x.com/pSpKvXKFvd",
+          "end": 66,
+          "expanded_url": "https://x.com/CorderoAst48095/status/2109491848397905978/video/1",
+          "media_key": "3_2109491822720327680",
+          "start": 43,
+          "url": "https://t.co/pSpKvXKFvd"
+        },
+        {
+          "display_url": "pic.x.com/pSpKvXKFvd",
+          "end": 66,
+          "expanded_url": "https://x.com/CorderoAst48095/status/2109491848397905978/video/1",
+          "media_key": "3_2109491835773100032",
+          "start": 43,
+          "url": "https://t.co/pSpKvXKFvd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115736831069212783",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2109491805800521728"
+      },
+      {
+        "media_key": "3_2109491822720327680"
+      },
+      {
+        "media_key": "3_2109491835773100032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109491848397905978",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CorderoAst48095: #Nekojiru #CatsLovers https://t.co/pSpKvXKFvd"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 480,
+        "height": 450,
+        "media_key": "13_2109491805800521728",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109491805800521728/img/uu6vscziThvtuc8Z.jpg",
+        "public_metrics": {
+          "view_count": 43
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109491805800521728/vid/avc1/360x270/PXTIRwyzuuQvh_gb.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109491805800521728/vid/avc1/600x450/9Cyf9HASe2d4OZH6.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109491805800521728/pl/5vOMPXmOT2aDEtTG.m3u8"
+          }
+        ],
+        "width": 600
+      },
+      {
+        "height": 2238,
+        "media_key": "3_2109491822720327680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUZrot3WIAARpb8.jpg",
+        "width": 2236
+      },
+      {
+        "height": 2934,
+        "media_key": "3_2109491835773100032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUZrpefXoAALf3b.jpg",
+        "width": 2304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109491805800521728",
+            "3_2109491822720327680",
+            "3_2109491835773100032"
+          ],
+          "media_source_tweet_id": [
+            "2109491848397905978",
+            "2109491848397905978",
+            "2109491848397905978"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+              "id": "1557697078762958848",
+              "name": "Pet Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Cats",
+              "id": "852263859209478144",
+              "name": "Cats"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543325212319744",
+              "name": "Animals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cats",
+              "id": "852263859209478144",
+              "name": "Cats"
+            }
+          }
+        ],
+        "conversation_id": "2115736831069212783",
+        "created_at": "2026-10-29T09:25:43.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T10:25:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115736831069212783"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 21,
+              "tag": "Nekojiru"
+            },
+            {
+              "end": 42,
+              "start": 31,
+              "tag": "CatsLovers"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2019924507238993920",
+              "start": 3,
+              "username": "CorderoAst48095"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pSpKvXKFvd",
+              "end": 66,
+              "expanded_url": "https://x.com/CorderoAst48095/status/2109491848397905978/video/1",
+              "media_key": "13_2109491805800521728",
+              "start": 43,
+              "url": "https://t.co/pSpKvXKFvd"
+            },
+            {
+              "display_url": "pic.x.com/pSpKvXKFvd",
+              "end": 66,
+              "expanded_url": "https://x.com/CorderoAst48095/status/2109491848397905978/video/1",
+              "media_key": "3_2109491822720327680",
+              "start": 43,
+              "url": "https://t.co/pSpKvXKFvd"
+            },
+            {
+              "display_url": "pic.x.com/pSpKvXKFvd",
+              "end": 66,
+              "expanded_url": "https://x.com/CorderoAst48095/status/2109491848397905978/video/1",
+              "media_key": "3_2109491835773100032",
+              "start": 43,
+              "url": "https://t.co/pSpKvXKFvd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115736831069212783",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2109491805800521728"
+          },
+          {
+            "media_key": "3_2109491822720327680"
+          },
+          {
+            "media_key": "3_2109491835773100032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109491848397905978",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CorderoAst48095: #Nekojiru #CatsLovers https://t.co/pSpKvXKFvd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109491805800521728",
+            "3_2109491822720327680",
+            "3_2109491835773100032"
+          ]
+        },
+        "author_id": "2019924507238993920",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+              "id": "1557697078762958848",
+              "name": "Pet Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Cats",
+              "id": "852263859209478144",
+              "name": "Cats"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543325212319744",
+              "name": "Animals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cats",
+              "id": "852263859209478144",
+              "name": "Cats"
+            }
+          }
+        ],
+        "conversation_id": "2109491848397905978",
+        "created_at": "2026-10-12T03:50:23.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T04:50:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109491848397905978"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 0,
+              "tag": "Nekojiru"
+            },
+            {
+              "end": 21,
+              "start": 10,
+              "tag": "CatsLovers"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pSpKvXKFvd",
+              "end": 45,
+              "expanded_url": "https://x.com/CorderoAst48095/status/2109491848397905978/video/1",
+              "media_key": "13_2109491805800521728",
+              "start": 22,
+              "url": "https://t.co/pSpKvXKFvd"
+            },
+            {
+              "display_url": "pic.x.com/pSpKvXKFvd",
+              "end": 45,
+              "expanded_url": "https://x.com/CorderoAst48095/status/2109491848397905978/video/1",
+              "media_key": "3_2109491822720327680",
+              "start": 22,
+              "url": "https://t.co/pSpKvXKFvd"
+            },
+            {
+              "display_url": "pic.x.com/pSpKvXKFvd",
+              "end": 45,
+              "expanded_url": "https://x.com/CorderoAst48095/status/2109491848397905978/video/1",
+              "media_key": "3_2109491835773100032",
+              "start": 22,
+              "url": "https://t.co/pSpKvXKFvd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109491848397905978",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2109491805800521728"
+          },
+          {
+            "media_key": "3_2109491822720327680"
+          },
+          {
+            "media_key": "3_2109491835773100032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 452,
+          "like_count": 40,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "#Nekojiru #CatsLovers https://t.co/pSpKvXKFvd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115736831069212783",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 218,
+          "following_count": 147,
+          "like_count": 1455,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 1181
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-07T00:02:06.000Z",
+        "description": "ヘ⁠（⁠。⁠□⁠°⁠）⁠ヘ",
+        "id": "2019924507238993920",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115547644978196505",
+        "name": "Inu｡⁠.ﾟ⁠+⁠ (⁠｡⁠･⁠ω⁠･⁠)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019924507238993920/1791776820",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111987892880822272/c4u_HxnD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 71,
+          "like_count": 4203,
+          "listed_count": 0,
+          "media_count": 270,
+          "tweet_count": 2961
+        },
+        "url": "",
+        "username": "CorderoAst48095",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

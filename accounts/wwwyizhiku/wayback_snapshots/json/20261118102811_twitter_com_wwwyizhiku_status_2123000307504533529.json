@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122621916515315712"
+      ],
+      "media_source_tweet_id": [
+        "2122621953718865988"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2123000307504533529",
+    "created_at": "2026-11-18T10:28:11.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T11:28:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123000307504533529"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1744727190321975296",
+          "start": 3,
+          "username": "babyuloomy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/J7uZrZxVkf",
+          "end": 56,
+          "expanded_url": "https://x.com/babyuloomy/status/2122621953718865988/video/1",
+          "media_key": "13_2122621916515315712",
+          "start": 33,
+          "url": "https://t.co/J7uZrZxVkf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123000307504533529",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "13_2122621916515315712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 546
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122621953718865988",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @babyuloomy: ❤︎ 🅖🅛🅞🅞🅜🅨🅑🅔🅐🅡 ❤︎ https://t.co/J7uZrZxVkf"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12596,
+        "height": 720,
+        "media_key": "13_2122621916515315712",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122621916515315712/img/JENea8k8C3oeOoFi.jpg",
+        "public_metrics": {
+          "view_count": 21952
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122621916515315712/vid/avc1/480x270/OsOk8zjyMIUVvGYl.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122621916515315712/vid/avc1/640x360/FfMVCce91ShC_uej.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122621916515315712/vid/avc1/1280x720/CJgapbOfe2ZPF--Z.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122621916515315712/pl/GXvVRyAz4ckgLRUd.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122621916515315712"
+          ],
+          "media_source_tweet_id": [
+            "2122621953718865988"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2123000307504533529",
+        "created_at": "2026-11-18T10:28:11.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:28:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123000307504533529"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1744727190321975296",
+              "start": 3,
+              "username": "babyuloomy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/J7uZrZxVkf",
+              "end": 56,
+              "expanded_url": "https://x.com/babyuloomy/status/2122621953718865988/video/1",
+              "media_key": "13_2122621916515315712",
+              "start": 33,
+              "url": "https://t.co/J7uZrZxVkf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123000307504533529",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2122621916515315712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 546
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122621953718865988",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @babyuloomy: ❤︎ 🅖🅛🅞🅞🅜🅨🅑🅔🅐🅡 ❤︎ https://t.co/J7uZrZxVkf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122621916515315712"
+          ]
+        },
+        "author_id": "1744727190321975296",
+        "conversation_id": "2122621953718865988",
+        "created_at": "2026-11-17T09:24:44.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:24:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122621953718865988"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J7uZrZxVkf",
+              "end": 40,
+              "expanded_url": "https://x.com/babyuloomy/status/2122621953718865988/video/1",
+              "media_key": "13_2122621916515315712",
+              "start": 17,
+              "url": "https://t.co/J7uZrZxVkf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122621953718865988",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2122621916515315712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 249,
+          "impression_count": 59481,
+          "like_count": 2912,
+          "quote_count": 45,
+          "reply_count": 3,
+          "retweet_count": 546
+        },
+        "reply_settings": "everyone",
+        "text": "❤︎ 🅖🅛🅞🅞🅜🅨🅑🅔🅐🅡 ❤︎ https://t.co/J7uZrZxVkf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2123000307504533529",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 272,
+          "following_count": 194,
+          "like_count": 2646,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 1766
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-09T14:25:59.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "spinspin.net/babygloomy",
+                "end": 23,
+                "expanded_url": "http://spinspin.net/babygloomy",
+                "start": 0,
+                "url": "https://t.co/JwTpP3WleG"
+              }
+            ]
+          }
+        },
+        "id": "1744727190321975296",
+        "is_identity_verified": false,
+        "location": "愛.com ",
+        "most_recent_tweet_id": "2122621953718865988",
+        "name": "우땨땨!!",
+        "pinned_tweet_id": "1934232134761468344",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1744727190321975296/1766752082",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004530006941409280/iWgH8PSt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2105,
+          "following_count": 85,
+          "like_count": 2606,
+          "listed_count": 10,
+          "media_count": 178,
+          "tweet_count": 966
+        },
+        "url": "https://t.co/JwTpP3WleG",
+        "username": "babyuloomy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

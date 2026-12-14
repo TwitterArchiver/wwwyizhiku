@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2123652059643707516",
+    "created_at": "2026-11-20T05:38:01.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T06:38:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123652059643707516"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1947259806009659392",
+          "start": 3,
+          "username": "imat3pain_9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123652059643707516",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123405463966605741",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @imat3pain_9: 是社会里的小透明，家庭中的吸血鬼，游戏里的拖油瓶，是一个忧郁痛苦的青少年"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2123652059643707516",
+        "created_at": "2026-11-20T05:38:01.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T06:38:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123652059643707516"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1947259806009659392",
+              "start": 3,
+              "username": "imat3pain_9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123652059643707516",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123405463966605741",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @imat3pain_9: 是社会里的小透明，家庭中的吸血鬼，游戏里的拖油瓶，是一个忧郁痛苦的青少年"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1947259806009659392",
+        "conversation_id": "2123405463966605741",
+        "created_at": "2026-11-19T13:18:08.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:18:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123405463966605741"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123405463966605741",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 5910,
+          "like_count": 164,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "是社会里的小透明，家庭中的吸血鬼，游戏里的拖油瓶，是一个忧郁痛苦的青少年"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2123652059643707516",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 274,
+          "following_count": 198,
+          "like_count": 2679,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 1787
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-21T11:38:25.000Z",
+        "description": "精力低不闲聊 喜欢发牢骚 素质低智商低但是个好人\n我是一个网蛆，我没人陪，我是一个网蛆，我没人倾诉，我是一个网蛆，我没人关心，我是一个网蛆，我没人在乎",
+        "id": "1947259806009659392",
+        "is_identity_verified": false,
+        "location": "熊喵喵",
+        "most_recent_tweet_id": "2123622628393140714",
+        "name": "4evertoyou_8964",
+        "pinned_tweet_id": "2113318479705071663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947259806009659392/1792044180",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112239273596325888/X2AZcQ-t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 768,
+          "following_count": 24,
+          "like_count": 3682,
+          "listed_count": 1,
+          "media_count": 201,
+          "tweet_count": 1779
+        },
+        "url": "",
+        "username": "imat3pain_9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

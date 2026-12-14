@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2114076230198985127",
+    "created_at": "2026-10-25T02:21:42.000Z",
+    "display_text_range": [
+      16,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T03:21:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114180570771263926"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2109375899070304256",
+          "start": 0,
+          "username": "woshijunji2778"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114180570771263926",
+    "in_reply_to_user_id": "2109375899070304256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114076230198985127",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@woshijunji2778 我真的好想转发但是不知道应该发给谁太搞笑了"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 179281,
+        "height": 720,
+        "media_key": "13_2114076025420423168",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114076025420423168/img/A7hqwbyOZeMF-2HH.jpg",
+        "public_metrics": {
+          "view_count": 3634
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114076025420423168/vid/avc1/360x270/A3QFJ1o77cqhLHgy.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114076025420423168/vid/avc1/480x360/Nod-70BHTpjtglxX.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114076025420423168/vid/avc1/960x720/vwN42-gDZYX69_Lv.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114076025420423168/pl/PvF5347cp51G_zXl.m3u8?v=76c"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2114076230198985127",
+        "created_at": "2026-10-25T02:21:42.000Z",
+        "display_text_range": [
+          16,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T03:21:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114180570771263926"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2109375899070304256",
+              "start": 0,
+              "username": "woshijunji2778"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114180570771263926",
+        "in_reply_to_user_id": "2109375899070304256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114076230198985127",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@woshijunji2778 我真的好想转发但是不知道应该发给谁太搞笑了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114076025420423168"
+          ]
+        },
+        "author_id": "2109375899070304256",
+        "conversation_id": "2114076230198985127",
+        "created_at": "2026-10-24T19:27:05.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:27:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114076230198985127"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/31Y8HuYlqh",
+              "end": 31,
+              "expanded_url": "https://x.com/woshijunji2778/status/2114076230198985127/video/1",
+              "media_key": "13_2114076025420423168",
+              "start": 8,
+              "url": "https://t.co/31Y8HuYlqh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114076230198985127",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114076025420423168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 5206,
+          "like_count": 187,
+          "quote_count": 2,
+          "reply_count": 22,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "宁好像又涉政了 https://t.co/31Y8HuYlqh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2114180570771263926",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 133,
+          "like_count": 1058,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 969
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-11T20:21:19.000Z",
+        "description": "Libertarian Socialism（自由意志社会主义者）\n友LGBTQIA+🏳️‍🌈🏳️‍⚧️ 也欢迎各位ally！",
+        "id": "2109375899070304256",
+        "is_identity_verified": false,
+        "location": "不存在的乌托邦",
+        "most_recent_tweet_id": "2114109553176703092",
+        "name": "全家都爱搞中表🏳️‍🌈",
+        "pinned_tweet_id": "2110181569910669671",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110165904155877376/p8XIrvLo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 364,
+          "following_count": 131,
+          "like_count": 38,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 200
+        },
+        "url": "",
+        "username": "woshijunji2778",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

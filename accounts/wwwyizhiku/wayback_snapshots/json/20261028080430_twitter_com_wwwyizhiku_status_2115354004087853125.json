@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2115354004087853125",
+    "created_at": "2026-10-28T08:04:30.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T09:04:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115354004087853125"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2086525825101520896",
+          "start": 3,
+          "username": "2rabbitOvO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115354004087853125",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115240597959377247",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @2rabbitOvO: 什么碎碎念推主啊 我一直以为我在写我伟大的个人传记 没人在意你的零分男爱关注爱看什么 滚"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2115354004087853125",
+        "created_at": "2026-10-28T08:04:30.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T09:04:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115354004087853125"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2086525825101520896",
+              "start": 3,
+              "username": "2rabbitOvO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115354004087853125",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115240597959377247",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @2rabbitOvO: 什么碎碎念推主啊 我一直以为我在写我伟大的个人传记 没人在意你的零分男爱关注爱看什么 滚"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086525825101520896",
+        "conversation_id": "2115240597959377247",
+        "created_at": "2026-10-28T00:33:52.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T01:33:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115240597959377247"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115240597959377247",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6075,
+          "like_count": 269,
+          "quote_count": 6,
+          "reply_count": 23,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "什么碎碎念推主啊 我一直以为我在写我伟大的个人传记 没人在意你的零分男爱关注爱看什么 滚"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115354004087853125",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 215,
+          "following_count": 143,
+          "like_count": 1358,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1143
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T18:52:29.000Z",
+        "description": "梦到什么说什么\nhttps://t.co/BvAivZuAZM",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/0209ovo",
+                "end": 31,
+                "expanded_url": "https://ngl.link/0209ovo",
+                "start": 8,
+                "url": "https://t.co/BvAivZuAZM"
+              }
+            ]
+          }
+        },
+        "id": "2086525825101520896",
+        "is_identity_verified": false,
+        "location": "土鸡蛋孵化中心",
+        "most_recent_tweet_id": "2115341201096487239",
+        "name": "土鸡蛋",
+        "pinned_tweet_id": "2114745504886325556",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086525825101520896/1788177933",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102741088863993856/E3uGTWJS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 67,
+          "like_count": 4365,
+          "listed_count": 2,
+          "media_count": 61,
+          "tweet_count": 665
+        },
+        "url": "",
+        "username": "2rabbitOvO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

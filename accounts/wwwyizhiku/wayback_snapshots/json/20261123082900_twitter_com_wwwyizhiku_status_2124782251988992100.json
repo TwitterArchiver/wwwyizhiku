@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2124479228007645654",
+    "created_at": "2026-11-23T08:29:00.000Z",
+    "display_text_range": [
+      11,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T09:29:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124782251988992100"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1908485213325582337",
+          "start": 0,
+          "username": "jiu061900"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124782251988992100",
+    "in_reply_to_user_id": "1908485213325582337",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124479228007645654",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jiu061900 可以问问渠道吗🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2124479228007645654",
+        "created_at": "2026-11-23T08:29:00.000Z",
+        "display_text_range": [
+          11,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T09:29:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124782251988992100"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1908485213325582337",
+              "start": 0,
+              "username": "jiu061900"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124782251988992100",
+        "in_reply_to_user_id": "1908485213325582337",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124479228007645654",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jiu061900 可以问问渠道吗🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908485213325582337",
+        "conversation_id": "2124479228007645654",
+        "created_at": "2026-11-22T12:24:53.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T13:24:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124479228007645654"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124479228007645654",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 600,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的白兔bron发货了😋😋😋😋😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2124782251988992100",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 276,
+          "following_count": 201,
+          "like_count": 2729,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 1852
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T11:41:57.000Z",
+        "description": "查成分互fo喵 只回同类\n非健全 💊🩸infp-t  bsd太宰爱情向梦女、超天酱亲情向梦女 不拒一切  合法用药 遵医嘱 不卖药 没有渠道  TG: https://t.co/jmb8UOcow1 偶尔发梦向♡主页均是稿件",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/jiu0619w",
+                "end": 99,
+                "expanded_url": "http://t.me/jiu0619w",
+                "start": 76,
+                "url": "https://t.co/jmb8UOcow1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiu061900",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiu061900",
+                "start": 0,
+                "url": "https://t.co/7G8XTrbvFX"
+              }
+            ]
+          }
+        },
+        "id": "1908485213325582337",
+        "is_identity_verified": false,
+        "location": "普瑞巴林星球",
+        "most_recent_tweet_id": "2124755535220367794",
+        "name": "鸠",
+        "pinned_tweet_id": "2123841240991224312",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908485213325582337/1793423334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122571373142790144/eVOIMamN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 507,
+          "following_count": 453,
+          "like_count": 2524,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 584
+        },
+        "url": "https://t.co/7G8XTrbvFX",
+        "username": "jiu061900",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

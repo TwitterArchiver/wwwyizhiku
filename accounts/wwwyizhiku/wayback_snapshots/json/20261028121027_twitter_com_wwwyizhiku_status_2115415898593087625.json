@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2115415898593087625",
+    "created_at": "2026-10-28T12:10:27.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T13:10:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115415898593087625"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2059625402986082304",
+          "start": 3,
+          "username": "Kioo_39"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115415898593087625",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115371197391102149",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kioo_39: 有时候什么也没有发生 就突然想站起来像lex一样大叫太痛苦了 太痛苦了..."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2115415898593087625",
+        "created_at": "2026-10-28T12:10:27.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T13:10:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115415898593087625"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2059625402986082304",
+              "start": 3,
+              "username": "Kioo_39"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115415898593087625",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115371197391102149",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kioo_39: 有时候什么也没有发生 就突然想站起来像lex一样大叫太痛苦了 太痛苦了..."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059625402986082304",
+        "conversation_id": "2115371197391102149",
+        "created_at": "2026-10-28T09:12:49.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T10:12:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115371197391102149"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115371197391102149",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 790,
+          "like_count": 38,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "有时候什么也没有发生 就突然想站起来像lex一样大叫太痛苦了 太痛苦了..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115415898593087625",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 143,
+          "like_count": 1376,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1151
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T13:20:10.000Z",
+        "description": "不要为难我 我是个小可怜 森么都不知道呀\nINFP-A｜精神富足独立｜边界感强｜随和\n偏好老庄道家思想｜情绪去得快｜低社交需求\n互fo欢迎",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kioo_39/clo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kioo_39/clo",
+                "start": 0,
+                "url": "https://t.co/jyQso4CCBk"
+              }
+            ]
+          }
+        },
+        "id": "2059625402986082304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115372966003240969",
+        "name": "Kioo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059625402986082304/1784480758",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110661385952636928/64lBYgEZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 155,
+          "like_count": 5148,
+          "listed_count": 1,
+          "media_count": 22,
+          "tweet_count": 778
+        },
+        "url": "https://t.co/jyQso4CCBk",
+        "username": "Kioo_39",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

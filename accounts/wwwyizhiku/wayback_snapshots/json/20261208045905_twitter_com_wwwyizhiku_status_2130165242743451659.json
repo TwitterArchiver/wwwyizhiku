@@ -1,0 +1,414 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2130119020624121954",
+    "created_at": "2026-12-08T04:59:05.000Z",
+    "display_text_range": [
+      36,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T05:59:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130165242743451659"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2125891211542294528",
+          "start": 0,
+          "username": "LindllHalcv"
+        },
+        {
+          "end": 22,
+          "id": "2047425753227333632",
+          "start": 13,
+          "username": "YuganQwQ"
+        },
+        {
+          "end": 35,
+          "id": "2108201065019789312",
+          "start": 23,
+          "username": "hujisheng05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130165242743451659",
+    "in_reply_to_user_id": "2125891211542294528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130119020624121954",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LindllHalcv @YuganQwQ @hujisheng05 什么情况这个msk太坏了吧"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [hujisheng05].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "hujisheng05",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "hujisheng05"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 41024,
+        "height": 720,
+        "media_key": "13_2130118963027922944",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130118963027922944/img/iVKnX_yPKY5uP4pp.jpg",
+        "public_metrics": {
+          "view_count": 373
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130118963027922944/vid/avc1/480x270/Dx3GfuBuigtsLVSW.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130118963027922944/vid/avc1/640x360/7JsVvfAgf6bBKQSF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130118963027922944/vid/avc1/1280x720/GT5HYWrjZFk3_O8i.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130118963027922944/pl/LxFb7TupBZ4WSTxz.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2130118992539070464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-z8BeasAAdLeD.jpg",
+        "width": 2304
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2130119004060815360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-z8sZakAARUW4.jpg",
+        "width": 1500
+      },
+      {
+        "height": 917,
+        "media_key": "3_2130119013544120320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-z9PuaUAARLb1.jpg",
+        "width": 1023
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2130119020624121954",
+        "created_at": "2026-12-08T04:59:05.000Z",
+        "display_text_range": [
+          36,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T05:59:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130165242743451659"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2125891211542294528",
+              "start": 0,
+              "username": "LindllHalcv"
+            },
+            {
+              "end": 22,
+              "id": "2047425753227333632",
+              "start": 13,
+              "username": "YuganQwQ"
+            },
+            {
+              "end": 35,
+              "id": "2108201065019789312",
+              "start": 23,
+              "username": "hujisheng05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130165242743451659",
+        "in_reply_to_user_id": "2125891211542294528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130119020624121954",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LindllHalcv @YuganQwQ @hujisheng05 什么情况这个msk太坏了吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130118963027922944",
+            "3_2130118992539070464",
+            "3_2130119004060815360",
+            "3_2130119013544120320"
+          ]
+        },
+        "author_id": "2125891211542294528",
+        "conversation_id": "2130119020624121954",
+        "created_at": "2026-12-08T01:55:24.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T02:55:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130119020624121954"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 32,
+              "id": "2108201065019789312",
+              "start": 20,
+              "username": "hujisheng05"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zRmsQZIMmA",
+              "end": 160,
+              "expanded_url": "https://x.com/LindllHalcv/status/2130119020624121954/video/1",
+              "media_key": "13_2130118963027922944",
+              "start": 137,
+              "url": "https://t.co/zRmsQZIMmA"
+            },
+            {
+              "display_url": "pic.x.com/zRmsQZIMmA",
+              "end": 160,
+              "expanded_url": "https://x.com/LindllHalcv/status/2130119020624121954/photo/2",
+              "media_key": "3_2130118992539070464",
+              "start": 137,
+              "url": "https://t.co/zRmsQZIMmA"
+            },
+            {
+              "display_url": "pic.x.com/zRmsQZIMmA",
+              "end": 160,
+              "expanded_url": "https://x.com/LindllHalcv/status/2130119020624121954/photo/3",
+              "media_key": "3_2130119004060815360",
+              "start": 137,
+              "url": "https://t.co/zRmsQZIMmA"
+            },
+            {
+              "display_url": "pic.x.com/zRmsQZIMmA",
+              "end": 160,
+              "expanded_url": "https://x.com/LindllHalcv/status/2130119020624121954/photo/4",
+              "media_key": "3_2130119013544120320",
+              "start": 137,
+              "url": "https://t.co/zRmsQZIMmA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130119020624121954",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130118963027922944"
+          },
+          {
+            "media_key": "3_2130118992539070464"
+          },
+          {
+            "media_key": "3_2130119004060815360"
+          },
+          {
+            "media_key": "3_2130119013544120320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 829,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "大家好我是菜菜，我又又又坠机了，我的大号@hujisheng05 被恶意冻结 请帮我转转寻回互关 以及我在申诉💖🥹🥹🤲💖\n\n感谢槲寄生老师提供的账号 我依旧夺舍！\n这条转抽两个13.14🧧，一个价值30r的大头（画风见p4），谢谢！！\n请助我寻回互关！请祝我申诉成功！！！ https://t.co/zRmsQZIMmA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2130165242743451659",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 223,
+          "like_count": 2986,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 2016
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-26T09:57:35.000Z",
+        "description": "claude免费用户\n已有gpt plus、gemini pro订阅",
+        "id": "2125891211542294528",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2130138677351522619",
+        "name": "Lindell Hale🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125891211542294528/1795687364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125892058636570624/8-ZjFDrW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 577,
+          "following_count": 394,
+          "like_count": 28,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 104
+        },
+        "url": "",
+        "username": "LindllHalcv",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T21:23:13.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuganqwq",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuganqwq",
+                "start": 0,
+                "url": "https://t.co/19gBB152pa"
+              }
+            ]
+          }
+        },
+        "id": "2047425753227333632",
+        "is_identity_verified": false,
+        "location": "距离你4.5km",
+        "most_recent_tweet_id": "2130148792330789237",
+        "name": "为何人生如此悲惨2.0",
+        "pinned_tweet_id": "2105458187768131727",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047425753227333632/1786741767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109788942400892928/zH3CWPi0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 960,
+          "following_count": 768,
+          "like_count": 9604,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 2547
+        },
+        "url": "https://t.co/19gBB152pa",
+        "username": "YuganQwQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

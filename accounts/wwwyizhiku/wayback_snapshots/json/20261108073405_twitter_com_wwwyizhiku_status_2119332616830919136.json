@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2119332616830919136",
+    "created_at": "2026-11-08T07:34:05.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T08:34:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119332616830919136"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1866086968188116992",
+          "start": 3,
+          "username": "toAatousa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119332616830919136",
+    "lang": "fa",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1411
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119005957594247602",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @toAatousa: هوا خیلی خوبه، آدم می‌مونه سیگار بکشه یا ماشه"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2119332616830919136",
+        "created_at": "2026-11-08T07:34:05.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T08:34:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119332616830919136"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1866086968188116992",
+              "start": 3,
+              "username": "toAatousa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119332616830919136",
+        "lang": "fa",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1411
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119005957594247602",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @toAatousa: هوا خیلی خوبه، آدم می‌مونه سیگار بکشه یا ماشه"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866086968188116992",
+        "conversation_id": "2119005957594247602",
+        "created_at": "2026-11-07T09:56:04.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T10:56:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119005957594247602"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119005957594247602",
+        "lang": "fa",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 309,
+          "impression_count": 106565,
+          "like_count": 10880,
+          "quote_count": 13,
+          "reply_count": 29,
+          "retweet_count": 1411
+        },
+        "reply_settings": "everyone",
+        "text": "هوا خیلی خوبه، آدم می‌مونه سیگار بکشه یا ماشه"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2119332616830919136",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 255,
+          "following_count": 168,
+          "like_count": 2259,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1499
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-09T11:47:38.000Z",
+        "description": "گسست",
+        "id": "1866086968188116992",
+        "is_identity_verified": false,
+        "location": "Tehran",
+        "most_recent_tweet_id": "2119147174617395437",
+        "name": "aatousa",
+        "pinned_tweet_id": "1937437226323062949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866086968188116992/1733833117",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111765780610113536/bDvyg9sY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 162,
+          "following_count": 127,
+          "like_count": 9156,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 194
+        },
+        "url": "",
+        "username": "toAatousa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

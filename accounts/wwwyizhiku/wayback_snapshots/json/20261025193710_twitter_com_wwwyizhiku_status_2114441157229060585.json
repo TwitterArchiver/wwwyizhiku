@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2114441157229060585",
+    "created_at": "2026-10-25T19:37:10.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T20:37:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114441157229060585"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1908485213325582337",
+          "start": 3,
+          "username": "qi06190610"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114441157229060585",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114384136114999555",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qi06190610: 医生，给我开点普瑞巴林，我神经不痛，单纯就想嗑药，你不开我就吊死在你家门口"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2114441157229060585",
+        "created_at": "2026-10-25T19:37:10.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T20:37:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114441157229060585"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1908485213325582337",
+              "start": 3,
+              "username": "qi06190610"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114441157229060585",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114384136114999555",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qi06190610: 医生，给我开点普瑞巴林，我神经不痛，单纯就想嗑药，你不开我就吊死在你家门口"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908485213325582337",
+        "conversation_id": "2114384136114999555",
+        "created_at": "2026-10-25T15:50:36.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:50:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114384136114999555"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114384136114999555",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 863,
+          "like_count": 35,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "医生，给我开点普瑞巴林，我神经不痛，单纯就想嗑药，你不开我就吊死在你家门口"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2114441157229060585",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 206,
+          "following_count": 138,
+          "like_count": 1166,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 1068
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T11:41:57.000Z",
+        "description": "欢迎互fo喵w 只回同类会查成分喵\ninfp｜抑郁｜焦虑｜💊🩸｜bsd太宰爱情向梦女、超天酱亲情向梦女 不拒一切 偶尔会发一些梦向 没有同理心的傻逼来狗吠全家死光",
+        "id": "1908485213325582337",
+        "is_identity_verified": false,
+        "location": "距离你500m",
+        "most_recent_tweet_id": "2114428701396099291",
+        "name": "鸠",
+        "pinned_tweet_id": "2104964852179685532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908485213325582337/1792953350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109962218640998400/5XqV7oBQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 168,
+          "like_count": 1445,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 256
+        },
+        "url": "",
+        "username": "qi06190610",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

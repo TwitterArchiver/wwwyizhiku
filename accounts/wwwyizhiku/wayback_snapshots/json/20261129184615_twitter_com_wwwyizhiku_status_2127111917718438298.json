@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2127111917718438298",
+    "created_at": "2026-11-29T18:46:15.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T19:46:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127111917718438298"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1171358492046675968",
+          "start": 3,
+          "username": "XiaoMiDaWang77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127111917718438298",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 59
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126970826406932644",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XiaoMiDaWang77: 盘点那些要么饿死自己要么把胃撑到爆的女孩"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2127111917718438298",
+        "created_at": "2026-11-29T18:46:15.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T19:46:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127111917718438298"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1171358492046675968",
+              "start": 3,
+              "username": "XiaoMiDaWang77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127111917718438298",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 59
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126970826406932644",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XiaoMiDaWang77: 盘点那些要么饿死自己要么把胃撑到爆的女孩"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1171358492046675968",
+        "conversation_id": "2126970826406932644",
+        "created_at": "2026-11-29T09:25:36.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:25:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126970826406932644"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126970826406932644",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 12179,
+          "like_count": 530,
+          "quote_count": 5,
+          "reply_count": 9,
+          "retweet_count": 59
+        },
+        "reply_settings": "everyone",
+        "text": "盘点那些要么饿死自己要么把胃撑到爆的女孩"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2127111917718438298",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 210,
+          "like_count": 2828,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 1899
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-10T09:43:38.000Z",
+        "description": "小米大王💫不接置顶\n永念：@mili07190\n垃圾话：@QuQ168",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 13,
+                "username": "mili07190"
+              },
+              {
+                "end": 35,
+                "start": 28,
+                "username": "QuQ168"
+              }
+            ]
+          }
+        },
+        "id": "1171358492046675968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127081847645725071",
+        "name": "小米",
+        "pinned_tweet_id": "2100916450391203975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1171358492046675968/1789647774",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100561081370284033/nQHOwUmr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3902,
+          "following_count": 182,
+          "like_count": 7257,
+          "listed_count": 2,
+          "media_count": 82,
+          "tweet_count": 5013
+        },
+        "url": "",
+        "username": "XiaoMiDaWang77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2125544191661097344",
+    "created_at": "2026-11-25T10:56:40.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T11:56:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125544191661097344"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1747704021341683712",
+          "start": 3,
+          "username": "LinerFunction"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125544191661097344",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125304163278201091",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LinerFunction: 免费开源视觉小说游戏《Overdose Wiki》v1.0正式版正式发布！\n相较于demo，我们在主线四章中插入了很多小玩法，推荐玩过demo的重玩一遍，以及增加了DLC《在漫长岁月之后》，并增加新导航栏页面“番外”。\n(English t…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 901,
+        "media_key": "3_2125304125470498816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6Y135XYAAg6dh.jpg",
+        "width": 1550
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2125544191661097344",
+        "created_at": "2026-11-25T10:56:40.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:56:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125544191661097344"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1747704021341683712",
+              "start": 3,
+              "username": "LinerFunction"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125544191661097344",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125304163278201091",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LinerFunction: 免费开源视觉小说游戏《Overdose Wiki》v1.0正式版正式发布！\n相较于demo，我们在主线四章中插入了很多小玩法，推荐玩过demo的重玩一遍，以及增加了DLC《在漫长岁月之后》，并增加新导航栏页面“番外”。\n(English t…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125304125470498816"
+          ]
+        },
+        "author_id": "1747704021341683712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1447598669843156992",
+              "name": "Translation"
+            }
+          }
+        ],
+        "conversation_id": "2125304163278201091",
+        "created_at": "2026-11-24T19:02:53.000Z",
+        "display_text_range": [
+          0,
+          179
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T20:02:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125304163278201091"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "inline-function.github.io/Overdose-Wiki",
+              "end": 179,
+              "expanded_url": "https://inline-function.github.io/Overdose-Wiki",
+              "start": 156,
+              "status": 200,
+              "title": "ODW // Overdose Wiki",
+              "unwound_url": "https://inline-function.github.io/Overdose-Wiki",
+              "url": "https://t.co/FwdTjLZN7z"
+            },
+            {
+              "display_url": "pic.x.com/6k5iMf6FgY",
+              "end": 203,
+              "expanded_url": "https://x.com/LinerFunction/status/2125304163278201091/photo/1",
+              "media_key": "3_2125304125470498816",
+              "start": 180,
+              "url": "https://t.co/6k5iMf6FgY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125304163278201091",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125304125470498816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 2816,
+          "like_count": 45,
+          "quote_count": 5,
+          "reply_count": 2,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "免费开源视觉小说游戏《Overdose Wiki》v1.0正式版正式发布！\n相较于demo，我们在主线四章中插入了很多小玩法，推荐玩过demo的重玩一遍，以及增加了DLC《在漫长岁月之后》，并增加新导航栏页面“番外”。\n(English translation is in progress)\n点击网页链接即玩：https://t.co/FwdTjLZN7z https://t.co/6k5iMf6FgY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2125544191661097344",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 204,
+          "like_count": 2737,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 1858
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-17T19:34:55.000Z",
+        "description": "生产日期09.10.29🎂可以叫我函子/芳沈☕170cm50kg✨研究药理学以指导他人减害与恢复🍀只承认精神障碍基于生理基础且仅带来躯体症状🎀没有政治立场🍻自杀三次耐杀王💊性压抑走开🎉创伤后应激障碍|伴精神病性症状的重度抑郁症|广泛性焦虑障碍|囤积障碍|惊恐障碍|解离性失忆障碍|回避性厌食障碍|嗜睡障碍",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/inline-function",
+                "end": 23,
+                "expanded_url": "https://github.com/inline-function",
+                "start": 0,
+                "url": "https://t.co/GOWItROHKa"
+              }
+            ]
+          }
+        },
+        "id": "1747704021341683712",
+        "is_identity_verified": false,
+        "location": "昨天 今天 明天",
+        "most_recent_tweet_id": "2125487069317550511",
+        "name": "☕琳妮儿芳沈🍀LinearFunction",
+        "pinned_tweet_id": "2107852039086850390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747704021341683712/1770232017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111273421946404864/mL-dxeoE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 248,
+          "following_count": 84,
+          "like_count": 132,
+          "listed_count": 0,
+          "media_count": 118,
+          "tweet_count": 742
+        },
+        "url": "https://t.co/GOWItROHKa",
+        "username": "LinerFunction",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

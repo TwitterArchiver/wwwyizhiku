@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2112182932588712044",
+    "created_at": "2026-10-19T14:03:48.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T15:03:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112182932588712044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1947793687158603778",
+          "start": 3,
+          "username": "zjl66667777"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112182932588712044",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 370
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111501492280782971",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zjl66667777: 你别以为你有多干净，我已经对着你照片和音频扣过了，还意淫过你，你就相当于被我操了你知道吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2112182932588712044",
+        "created_at": "2026-10-19T14:03:48.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:03:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112182932588712044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1947793687158603778",
+              "start": 3,
+              "username": "zjl66667777"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112182932588712044",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 370
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111501492280782971",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zjl66667777: 你别以为你有多干净，我已经对着你照片和音频扣过了，还意淫过你，你就相当于被我操了你知道吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1947793687158603778",
+        "conversation_id": "2111501492280782971",
+        "created_at": "2026-10-17T16:56:00.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:56:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111501492280782971"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111501492280782971",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 205,
+          "impression_count": 87833,
+          "like_count": 4156,
+          "quote_count": 29,
+          "reply_count": 96,
+          "retweet_count": 370
+        },
+        "reply_settings": "everyone",
+        "text": "你别以为你有多干净，我已经对着你照片和音频扣过了，还意淫过你，你就相当于被我操了你知道吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2112182932588712044",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2079565491266531784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 192,
+          "following_count": 121,
+          "like_count": 881,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 844
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-22T22:59:49.000Z",
+        "description": "重生号 | 174 | 大学在读 | 关注我的私信都会回复",
+        "id": "1947793687158603778",
+        "is_identity_verified": false,
+        "location": "有🚪",
+        "most_recent_tweet_id": "2112168444380737614",
+        "name": "念念",
+        "pinned_tweet_id": "2099495921302343827",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1959636379878805504/GFLrcehn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7062,
+          "following_count": 96,
+          "like_count": 4489,
+          "listed_count": 3,
+          "media_count": 129,
+          "tweet_count": 850
+        },
+        "url": "",
+        "username": "zjl66667777",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

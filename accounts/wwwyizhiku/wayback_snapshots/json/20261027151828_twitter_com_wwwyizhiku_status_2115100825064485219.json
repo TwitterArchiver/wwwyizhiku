@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114735074948096000"
+      ],
+      "media_source_tweet_id": [
+        "2114735078953934933"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2115100825064485219",
+    "created_at": "2026-10-27T15:18:28.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T16:18:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115100825064485219"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1009509825540128768",
+          "start": 3,
+          "username": "CanadianKita"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/M4Gxiq1yx9",
+          "end": 64,
+          "expanded_url": "https://x.com/CanadianKita/status/2114735078953934933/photo/1",
+          "media_key": "3_2114735074948096000",
+          "start": 41,
+          "url": "https://t.co/M4Gxiq1yx9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115100825064485219",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2114735074948096000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2579
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114735078953934933",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CanadianKita: gotta stay medicated 🏥 https://t.co/M4Gxiq1yx9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 574,
+        "media_key": "3_2114735074948096000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkMWKhXIAAD4HQ.jpg",
+        "width": 592
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114735074948096000"
+          ],
+          "media_source_tweet_id": [
+            "2114735078953934933"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2115100825064485219",
+        "created_at": "2026-10-27T15:18:28.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T16:18:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115100825064485219"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1009509825540128768",
+              "start": 3,
+              "username": "CanadianKita"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M4Gxiq1yx9",
+              "end": 64,
+              "expanded_url": "https://x.com/CanadianKita/status/2114735078953934933/photo/1",
+              "media_key": "3_2114735074948096000",
+              "start": 41,
+              "url": "https://t.co/M4Gxiq1yx9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115100825064485219",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114735074948096000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2579
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114735078953934933",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CanadianKita: gotta stay medicated 🏥 https://t.co/M4Gxiq1yx9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114735074948096000"
+          ]
+        },
+        "author_id": "1009509825540128768",
+        "conversation_id": "2114735078953934933",
+        "created_at": "2026-10-26T15:05:07.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T16:05:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114735078953934933"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M4Gxiq1yx9",
+              "end": 46,
+              "expanded_url": "https://x.com/CanadianKita/status/2114735078953934933/photo/1",
+              "media_key": "3_2114735074948096000",
+              "start": 23,
+              "url": "https://t.co/M4Gxiq1yx9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114735078953934933",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114735074948096000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 622,
+          "impression_count": 67775,
+          "like_count": 11436,
+          "quote_count": 33,
+          "reply_count": 7,
+          "retweet_count": 2579
+        },
+        "reply_settings": "everyone",
+        "text": "gotta stay medicated 🏥 https://t.co/M4Gxiq1yx9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115100825064485219",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212,
+          "following_count": 141,
+          "like_count": 1332,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1132
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-06-20T18:54:33.000Z",
+        "description": "🇨🇦 Your favorite yuri loving red-haired guitarist from Kessoku Band! | 🇨🇦🏳️‍🌈🏳️‍⚧️#TeamCanada",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 93,
+                "start": 82,
+                "tag": "TeamCanada"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@canadianlex?s…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@canadianlex?si=Ni9kBnDXQqg2t6x9",
+                "start": 0,
+                "url": "https://t.co/lrlOcHr3xF"
+              }
+            ]
+          }
+        },
+        "id": "1009509825540128768",
+        "is_identity_verified": false,
+        "location": "Toronto, Ontario",
+        "most_recent_tweet_id": "2114799314790735991",
+        "name": "Ikuyo Kita | 🇨🇦",
+        "pinned_tweet_id": "2034032102576923018",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1009509825540128768/1788815723",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086494411802673152/H7tzY5Pj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 739,
+          "following_count": 140,
+          "like_count": 9358,
+          "listed_count": 1,
+          "media_count": 1078,
+          "tweet_count": 5854
+        },
+        "url": "https://t.co/lrlOcHr3xF",
+        "username": "CanadianKita",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1560348702857867264",
+          "name": "Zenless Zone Zero"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1197907410582532096",
+          "name": "Roleplaying games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491898252936970260",
+          "name": "Free-to-play games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1541880308336713728",
+          "name": "Action games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1560348702857867264",
+          "name": "Zenless Zone Zero"
+        }
+      }
+    ],
+    "conversation_id": "2116865976012505231",
+    "created_at": "2026-11-01T12:12:32.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T13:12:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116865976012505231"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ZenlessWorld/s…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/ZenlessWorld/status/2116730455500161140",
+          "start": 6,
+          "url": "https://t.co/EOPOOZaYss"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116865976012505231",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116730455500161140",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "感觉有点爱 https://t.co/EOPOOZaYss"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1222,
+        "media_key": "3_2116730438148304896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWAjHlsWMAADMHn.jpg",
+        "width": 1175
+      },
+      {
+        "height": 1315,
+        "media_key": "3_2116730444850855936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWAjH-qXAAAH9Yp.jpg",
+        "width": 1240
+      },
+      {
+        "height": 1331,
+        "media_key": "3_2116730450680926208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWAjIUYW0AApG3J.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898252936970260",
+              "name": "Free-to-play games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          }
+        ],
+        "conversation_id": "2116865976012505231",
+        "created_at": "2026-11-01T12:12:32.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T13:12:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116865976012505231"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ZenlessWorld/s…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/ZenlessWorld/status/2116730455500161140",
+              "start": 6,
+              "url": "https://t.co/EOPOOZaYss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116865976012505231",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116730455500161140",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感觉有点爱 https://t.co/EOPOOZaYss"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116730438148304896",
+            "3_2116730444850855936",
+            "3_2116730450680926208"
+          ]
+        },
+        "author_id": "1671556262679412753",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898252936970260",
+              "name": "Free-to-play games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          }
+        ],
+        "conversation_id": "2116730455500161140",
+        "created_at": "2026-11-01T03:14:02.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T04:14:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116730455500161140"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 58,
+              "start": 42,
+              "tag": "ZenlessZoneZero"
+            },
+            {
+              "end": 66,
+              "start": 59,
+              "tag": "ZZZero"
+            },
+            {
+              "end": 71,
+              "start": 67,
+              "tag": "ZZZ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/d5Y6r8xNHZ",
+              "end": 95,
+              "expanded_url": "https://x.com/ZenlessWorld/status/2116730455500161140/photo/1",
+              "media_key": "3_2116730438148304896",
+              "start": 72,
+              "url": "https://t.co/d5Y6r8xNHZ"
+            },
+            {
+              "display_url": "pic.x.com/d5Y6r8xNHZ",
+              "end": 95,
+              "expanded_url": "https://x.com/ZenlessWorld/status/2116730455500161140/photo/1",
+              "media_key": "3_2116730444850855936",
+              "start": 72,
+              "url": "https://t.co/d5Y6r8xNHZ"
+            },
+            {
+              "display_url": "pic.x.com/d5Y6r8xNHZ",
+              "end": 95,
+              "expanded_url": "https://x.com/ZenlessWorld/status/2116730455500161140/photo/1",
+              "media_key": "3_2116730450680926208",
+              "start": 72,
+              "url": "https://t.co/d5Y6r8xNHZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116730455500161140",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2116730438148304896"
+          },
+          {
+            "media_key": "3_2116730444850855936"
+          },
+          {
+            "media_key": "3_2116730450680926208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1504,
+          "impression_count": 185406,
+          "like_count": 9788,
+          "quote_count": 106,
+          "reply_count": 40,
+          "retweet_count": 595
+        },
+        "reply_settings": "everyone",
+        "text": "Sunbringers Menu Poses\n\nThanks to Seele \n\n#ZenlessZoneZero #ZZZero #ZZZ https://t.co/d5Y6r8xNHZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2116865976012505231",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 245,
+          "following_count": 155,
+          "like_count": 1671,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1271
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-21T16:31:03.000Z",
+        "description": ".𖥔 Fan Page⊹ News, Edits, Lore, Fanarts, and More 𖥔 ݁ ˖ ๋࣭ ⭑˚₊⊹ ࣪ Here you will find everything related to the world of Zenless Zone Zero 𖥔 ݁ ˖ ๋࣭ ˚₊⊹ ࣪🦔",
+        "id": "1671556262679412753",
+        "is_identity_verified": false,
+        "location": "English & Spanish account ",
+        "most_recent_tweet_id": "2116859186495574337",
+        "name": "ZenlessWorld",
+        "pinned_tweet_id": "2116000583698014576",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1671556262679412753/1741415461",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1885544731494457344/4F9VXvlN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 242538,
+          "following_count": 252,
+          "like_count": 12701,
+          "listed_count": 365,
+          "media_count": 10678,
+          "tweet_count": 15725
+        },
+        "url": "",
+        "username": "ZenlessWorld",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

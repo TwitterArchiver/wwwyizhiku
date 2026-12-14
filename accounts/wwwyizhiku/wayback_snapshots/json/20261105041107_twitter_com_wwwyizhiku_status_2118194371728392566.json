@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2118097498640453667",
+    "created_at": "2026-11-05T04:11:07.000Z",
+    "display_text_range": [
+      26,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T05:11:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118194371728392566"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114973531176112128",
+          "start": 0,
+          "username": "Yuki1161_pcpy"
+        },
+        {
+          "end": 25,
+          "id": "2109664797616922624",
+          "start": 15,
+          "username": "konakoaaa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118194371728392566",
+    "in_reply_to_user_id": "2114973531176112128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118097498640453667",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_pcpy @konakoaaa 蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3596,
+        "media_key": "3_2118097476733550592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWT-btRawAAb8T1.jpg",
+        "width": 1839
+      },
+      {
+        "height": 3826,
+        "media_key": "3_2118097488825733120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWT-caUa0AADIRN.jpg",
+        "width": 1841
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2118097498640453667",
+        "created_at": "2026-11-05T04:11:07.000Z",
+        "display_text_range": [
+          26,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T05:11:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118194371728392566"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114973531176112128",
+              "start": 0,
+              "username": "Yuki1161_pcpy"
+            },
+            {
+              "end": 25,
+              "id": "2109664797616922624",
+              "start": 15,
+              "username": "konakoaaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118194371728392566",
+        "in_reply_to_user_id": "2114973531176112128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118097498640453667",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_pcpy @konakoaaa 蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118097476733550592",
+            "3_2118097488825733120"
+          ]
+        },
+        "author_id": "2114973531176112128",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118097498640453667",
+        "created_at": "2026-11-04T21:46:10.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T22:46:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118097498640453667"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uoM1VTHNmW",
+              "end": 106,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2118097498640453667/photo/1",
+              "media_key": "3_2118097476733550592",
+              "start": 83,
+              "url": "https://t.co/uoM1VTHNmW"
+            },
+            {
+              "display_url": "pic.x.com/uoM1VTHNmW",
+              "end": 106,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2118097498640453667/photo/1",
+              "media_key": "3_2118097488825733120",
+              "start": 83,
+              "url": "https://t.co/uoM1VTHNmW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118097498640453667",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118097476733550592"
+          },
+          {
+            "media_key": "3_2118097488825733120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 824,
+          "like_count": 51,
+          "quote_count": 0,
+          "reply_count": 25,
+          "retweet_count": 39
+        },
+        "reply_settings": "everyone",
+        "text": "不幸的，岐哥9世已经无法与您互动，让我们为他默哀八秒钟\n求互关帮转.....巡回、、、、\n转发关注 评论抽5个8.8r  100fo之后开奖\n\n帮助悲惨老实人，请🥺 https://t.co/uoM1VTHNmW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118194371728392566",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 251,
+          "following_count": 164,
+          "like_count": 1930,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1383
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n岐哥10世/爱人 @Cecey33",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "Cecey33"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2118122698429944109",
+        "name": "岐哥¹⁰#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1793828863",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114974933390622720/6_UMDm-w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 9,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-12T15:19:09.000Z",
+        "description": "我喜欢数字8我喜欢你们\n炸玉，2012.8.12，含od自伤及精神病内容，所发的推文不经过大脑思考审查，冒犯到你很抱歉q.q\n爷爷奶奶爸爸妈妈哥哥@shashatsi7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 84,
+                "start": 73,
+                "username": "shashatsi7"
+              }
+            ]
+          }
+        },
+        "id": "2109664797616922624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118157368769003655",
+        "name": "炸玉8！代目",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109664797616922624/1791818428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109665346114424832/62CjYBtO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 415,
+          "following_count": 221,
+          "like_count": 1482,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 707
+        },
+        "url": "",
+        "username": "konakoaaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

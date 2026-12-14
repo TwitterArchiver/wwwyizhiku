@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2118255899915559190",
+    "created_at": "2026-11-05T08:15:36.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T09:15:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118255899915559190"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1421518339403239427",
+          "start": 3,
+          "username": "limabdt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118255899915559190",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2872
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117944190189666411",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @limabdt: 생일이라는 게 괜히 있는 게 아닙니다"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2118255899915559190",
+        "created_at": "2026-11-05T08:15:36.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:15:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118255899915559190"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1421518339403239427",
+              "start": 3,
+              "username": "limabdt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118255899915559190",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2872
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117944190189666411",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @limabdt: 생일이라는 게 괜히 있는 게 아닙니다"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1421518339403239427",
+        "conversation_id": "2117944190189666411",
+        "created_at": "2026-11-04T11:36:59.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T12:36:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117944190189666411"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/9090sibal/stat…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/9090sibal/status/2117876699316809971",
+              "start": 21,
+              "url": "https://t.co/nzjFaxyr8y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117944190189666411",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 168,
+          "impression_count": 113936,
+          "like_count": 4966,
+          "quote_count": 144,
+          "reply_count": 0,
+          "retweet_count": 2872
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117876699316809971",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "생일이라는 게 괜히 있는 게 아닙니다 https://t.co/nzjFaxyr8y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118255899915559190",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 167,
+          "like_count": 1973,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1402
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-31T17:10:53.000Z",
+        "description": "도도넛",
+        "id": "1421518339403239427",
+        "is_identity_verified": false,
+        "location": "대한미소녀협회 도쿄S구 제2지부",
+        "most_recent_tweet_id": "2118254990825603077",
+        "name": "아현",
+        "pinned_tweet_id": "2115446183313498576",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1421518339403239427/1793197162",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117592587204964352/NVxyUMxS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 333,
+          "like_count": 11016,
+          "listed_count": 0,
+          "media_count": 564,
+          "tweet_count": 4609
+        },
+        "url": "",
+        "username": "limabdt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

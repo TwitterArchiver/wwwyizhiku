@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2115519532743672249",
+    "created_at": "2026-10-28T19:02:15.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T20:02:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115519532743672249"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2094562446279426048",
+          "start": 3,
+          "username": "roTlqToRl0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115519532743672249",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 256
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115430760253693990",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @roTlqToRl0: 또 내가 잘못한거지\n또 내가 한심한거지\n또 내가 문제인거지\n또 내가 망친거지\n또 내가 멍청해서 그런거지\n또 내가 이기적이라 그런거지\n또 내가 노력을 안해서 그런거지\n또 내가 병신이라 그런거지\n또 내가 못생겨서 그런거지\n또…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2115519532743672249",
+        "created_at": "2026-10-28T19:02:15.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T20:02:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115519532743672249"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2094562446279426048",
+              "start": 3,
+              "username": "roTlqToRl0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115519532743672249",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 256
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115430760253693990",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @roTlqToRl0: 또 내가 잘못한거지\n또 내가 한심한거지\n또 내가 문제인거지\n또 내가 망친거지\n또 내가 멍청해서 그런거지\n또 내가 이기적이라 그런거지\n또 내가 노력을 안해서 그런거지\n또 내가 병신이라 그런거지\n또 내가 못생겨서 그런거지\n또…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094562446279426048",
+        "conversation_id": "2115430760253693990",
+        "created_at": "2026-10-28T13:09:30.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:09:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115430760253693990"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115430760253693990",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 12264,
+          "like_count": 663,
+          "quote_count": 22,
+          "reply_count": 8,
+          "retweet_count": 256
+        },
+        "reply_settings": "everyone",
+        "text": "또 내가 잘못한거지\n또 내가 한심한거지\n또 내가 문제인거지\n또 내가 망친거지\n또 내가 멍청해서 그런거지\n또 내가 이기적이라 그런거지\n또 내가 노력을 안해서 그런거지\n또 내가 병신이라 그런거지\n또 내가 못생겨서 그런거지\n또 내가 피해망상인거지\n또 내가 예민한거지\n또 다 나 때문이네"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115519532743672249",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 144,
+          "like_count": 1420,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1166
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-31T23:09:46.000Z",
+        "description": "현실도피",
+        "id": "2094562446279426048",
+        "is_identity_verified": false,
+        "location": "개씹쌔끼",
+        "most_recent_tweet_id": "2115430760253693990",
+        "name": "개씹쌔끼",
+        "pinned_tweet_id": "2101695910673777125",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 255,
+          "following_count": 4,
+          "like_count": 1947,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 266
+        },
+        "url": "",
+        "username": "roTlqToRl0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

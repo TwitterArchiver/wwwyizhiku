@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2113814280659427580",
+    "created_at": "2026-10-24T02:06:11.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T03:06:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113814280659427580"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bu83hfffg/stat…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/bu83hfffg/status/2113572299303735555",
+          "start": 7,
+          "url": "https://t.co/X8VaO1kTc1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113814280659427580",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113572299303735555",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "给老子笑得啊 https://t.co/X8VaO1kTc1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113572288205574144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTqzEWaUAApS-G.jpg",
+        "width": 1244
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113572288205672448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTqzEWb0AAOqIx.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113572288201474048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTqzEVbwAA1NG5.jpg",
+        "width": 1259
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113572288205602816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTqzEWawAAhiyg.jpg",
+        "width": 1249
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2113814280659427580",
+        "created_at": "2026-10-24T02:06:11.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T03:06:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113814280659427580"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bu83hfffg/stat…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/bu83hfffg/status/2113572299303735555",
+              "start": 7,
+              "url": "https://t.co/X8VaO1kTc1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113814280659427580",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113572299303735555",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "给老子笑得啊 https://t.co/X8VaO1kTc1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113572288205574144",
+            "3_2113572288205672448",
+            "3_2113572288201474048",
+            "3_2113572288205602816"
+          ]
+        },
+        "author_id": "2113569645815025665",
+        "conversation_id": "2113572299303735555",
+        "created_at": "2026-10-23T10:04:39.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T11:04:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113572299303735555"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 84,
+              "start": 81,
+              "tag": "死妈"
+            },
+            {
+              "end": 88,
+              "start": 85,
+              "tag": "雌竞"
+            },
+            {
+              "end": 92,
+              "start": 89,
+              "tag": "死妈"
+            },
+            {
+              "end": 98,
+              "start": 93,
+              "tag": "死妈母猪"
+            },
+            {
+              "end": 102,
+              "start": 99,
+              "tag": "倒贴"
+            },
+            {
+              "end": 106,
+              "start": 103,
+              "tag": "弱智"
+            },
+            {
+              "end": 110,
+              "start": 107,
+              "tag": "丧志"
+            },
+            {
+              "end": 115,
+              "start": 112,
+              "tag": "爆骂"
+            },
+            {
+              "end": 120,
+              "start": 116,
+              "tag": "女权婊"
+            },
+            {
+              "end": 124,
+              "start": 121,
+              "tag": "送死"
+            },
+            {
+              "end": 128,
+              "start": 125,
+              "tag": "送逼"
+            },
+            {
+              "end": 133,
+              "start": 129,
+              "tag": "死全家"
+            },
+            {
+              "end": 137,
+              "start": 134,
+              "tag": "诅咒"
+            },
+            {
+              "end": 141,
+              "start": 138,
+              "tag": "性奴"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ok2I6EGrEB",
+              "end": 165,
+              "expanded_url": "https://x.com/bu83hfffg/status/2113572299303735555/photo/1",
+              "media_key": "3_2113572288205574144",
+              "start": 142,
+              "url": "https://t.co/ok2I6EGrEB"
+            },
+            {
+              "display_url": "pic.x.com/ok2I6EGrEB",
+              "end": 165,
+              "expanded_url": "https://x.com/bu83hfffg/status/2113572299303735555/photo/1",
+              "media_key": "3_2113572288205672448",
+              "start": 142,
+              "url": "https://t.co/ok2I6EGrEB"
+            },
+            {
+              "display_url": "pic.x.com/ok2I6EGrEB",
+              "end": 165,
+              "expanded_url": "https://x.com/bu83hfffg/status/2113572299303735555/photo/1",
+              "media_key": "3_2113572288201474048",
+              "start": 142,
+              "url": "https://t.co/ok2I6EGrEB"
+            },
+            {
+              "display_url": "pic.x.com/ok2I6EGrEB",
+              "end": 165,
+              "expanded_url": "https://x.com/bu83hfffg/status/2113572299303735555/photo/1",
+              "media_key": "3_2113572288205602816",
+              "start": 142,
+              "url": "https://t.co/ok2I6EGrEB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113572299303735555",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113572288205574144"
+          },
+          {
+            "media_key": "3_2113572288205672448"
+          },
+          {
+            "media_key": "3_2113572288201474048"
+          },
+          {
+            "media_key": "3_2113572288205602816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 14011,
+          "like_count": 46,
+          "quote_count": 14,
+          "reply_count": 72,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "两头傻逼母人就该这样互相撕逼雌竞⋯🤣\n比谁才是最死妈的傻逼母蛆！🖕\n说谁看到中指就会死妈 两头母猪瞬间丧志败北！\n脑子只会想怎么犯残送死送逼倒贴高潮了…...👎\n#死妈 #雌竞 #死妈 #死妈母猪 #倒贴 #弱智 #丧志 \n#爆骂 #女权婊 #送死 #送逼 #死全家 #诅咒 #性奴 https://t.co/ok2I6EGrEB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2113814280659427580",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 126,
+          "like_count": 959,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 896
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T09:55:54.000Z",
+        "description": "死妈➕3597249174🖕\n傻逼死妈母猪死出来发誓自愿成为变态祖宗的人肉广告\n牌，生生世世被祖宗爆耍调教！愿意全家暴毙惨死全家下十八层地狱为祖宗挡灾转运！！！",
+        "id": "2113569645815025665",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113638623149179295",
+        "name": "宇爷",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113570502623342592/S7KePBAB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 1,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 2
+        },
+        "url": "",
+        "username": "bu83hfffg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

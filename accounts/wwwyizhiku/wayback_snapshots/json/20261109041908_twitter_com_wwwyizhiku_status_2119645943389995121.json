@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2119645943389995121",
+    "created_at": "2026-11-09T04:19:08.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T05:19:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119645943389995121"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1942846033769242624",
+          "start": 3,
+          "username": "rainyuuu17"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119645943389995121",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 489
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119404724709679575",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rainyuuu17: “想死”已经不是一种欲望了，而是成为了一种长期以往的状态你们懂吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2119645943389995121",
+        "created_at": "2026-11-09T04:19:08.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T05:19:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119645943389995121"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1942846033769242624",
+              "start": 3,
+              "username": "rainyuuu17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119645943389995121",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 489
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119404724709679575",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rainyuuu17: “想死”已经不是一种欲望了，而是成为了一种长期以往的状态你们懂吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942846033769242624",
+        "conversation_id": "2119404724709679575",
+        "created_at": "2026-11-08T12:20:37.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:20:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119404724709679575"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119404724709679575",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 80,
+          "impression_count": 28656,
+          "like_count": 2621,
+          "quote_count": 5,
+          "reply_count": 35,
+          "retweet_count": 489
+        },
+        "reply_settings": "everyone",
+        "text": "“想死”已经不是一种欲望了，而是成为了一种长期以往的状态你们懂吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2119645943389995121",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 168,
+          "like_count": 2286,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1514
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-09T07:19:33.000Z",
+        "description": "09 摩羯 双性恋\n可以叫我小世/鱼/鱼鱼\n\n一个低精力人类。",
+        "id": "1942846033769242624",
+        "is_identity_verified": false,
+        "location": "文明绿色健康上网心理脆弱不要骚扰我",
+        "most_recent_tweet_id": "2119443408205013396",
+        "name": "世界是为你才变的吗",
+        "pinned_tweet_id": "2106412966627393747",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942846033769242624/1791307064",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110036794117070848/dYQNbSjW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 458,
+          "following_count": 200,
+          "like_count": 5069,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 284
+        },
+        "url": "",
+        "username": "rainyuuu17",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

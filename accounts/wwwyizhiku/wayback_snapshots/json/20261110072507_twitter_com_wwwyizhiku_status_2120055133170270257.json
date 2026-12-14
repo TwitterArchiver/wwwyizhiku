@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2120055133170270257",
+    "created_at": "2026-11-10T07:25:07.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T08:25:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120055133170270257"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1921304531964723200",
+          "start": 3,
+          "username": "AmeYukiiiiii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120055133170270257",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119976349276512472",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AmeYukiiiiii: 直率一点叫滥用，含蓄一点叫偶滴，乡土一点叫嗑药，可爱一点叫oo，普通一点叫od，老外一点叫overdose，放荡一点叫吸毒，科学一点叫药物过量，风趣一点叫上劲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2120055133170270257",
+        "created_at": "2026-11-10T07:25:07.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T08:25:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120055133170270257"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1921304531964723200",
+              "start": 3,
+              "username": "AmeYukiiiiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120055133170270257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119976349276512472",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AmeYukiiiiii: 直率一点叫滥用，含蓄一点叫偶滴，乡土一点叫嗑药，可爱一点叫oo，普通一点叫od，老外一点叫overdose，放荡一点叫吸毒，科学一点叫药物过量，风趣一点叫上劲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1921304531964723200",
+        "conversation_id": "2119976349276512472",
+        "created_at": "2026-11-10T02:12:03.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T03:12:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119976349276512472"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ysn42231385235…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/ysn42231385235/status/2119771171352899894",
+              "start": 80,
+              "url": "https://t.co/fyOU7ZuUC7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119976349276512472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1438,
+          "like_count": 49,
+          "quote_count": 5,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119771171352899894",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "直率一点叫滥用，含蓄一点叫偶滴，乡土一点叫嗑药，可爱一点叫oo，普通一点叫od，老外一点叫overdose，放荡一点叫吸毒，科学一点叫药物过量，风趣一点叫上劲 https://t.co/fyOU7ZuUC7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2120055133170270257",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 168,
+          "like_count": 2340,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1535
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-10T20:41:29.000Z",
+        "description": "称呼我为大众化的“小雪”就好。身心女｜泛性恋｜07\n已和双相情感障碍虐恋很多年。\n账号含有药物和自伤内容，我喜欢写药物报告，互动会让我感到被在意……我不是什么好东西，不要给我覆上任何滤镜。\n需要互fo请私信，会回关同类。直fo就是喜欢你\n你可能感兴趣：🚪52/88，分别是墙内账号（开放朋友圈）以及开放小窗",
+        "id": "1921304531964723200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120013667584582131",
+        "name": "我消失不見於信箱之中",
+        "pinned_tweet_id": "1926599420566458768",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1921304531964723200/1786797373",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088605631515340800/uzKyqFbN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 286,
+          "following_count": 91,
+          "like_count": 432,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 508
+        },
+        "url": "",
+        "username": "AmeYukiiiiii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

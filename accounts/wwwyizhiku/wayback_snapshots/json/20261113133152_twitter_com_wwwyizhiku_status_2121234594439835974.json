@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2121072195401023955",
+    "created_at": "2026-11-13T13:31:52.000Z",
+    "display_text_range": [
+      26,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T14:31:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121234594439835974"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1952667954732056577",
+          "start": 0,
+          "username": "TianMian66429"
+        },
+        {
+          "end": 25,
+          "id": "2080738234670403584",
+          "start": 15,
+          "username": "wahh5013c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121234594439835974",
+    "in_reply_to_user_id": "1952667954732056577",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121072195401023955",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TianMian66429 @wahh5013c 生日快乐哦 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1036,
+        "media_key": "3_2121072177520771072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-P6FQXAAA4u2j.jpg",
+        "width": 994
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2121072195401023955",
+        "created_at": "2026-11-13T13:31:52.000Z",
+        "display_text_range": [
+          26,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:31:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121234594439835974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1952667954732056577",
+              "start": 0,
+              "username": "TianMian66429"
+            },
+            {
+              "end": 25,
+              "id": "2080738234670403584",
+              "start": 15,
+              "username": "wahh5013c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121234594439835974",
+        "in_reply_to_user_id": "1952667954732056577",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121072195401023955",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TianMian66429 @wahh5013c 生日快乐哦 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121072177520771072"
+          ]
+        },
+        "author_id": "1952667954732056577",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2121072195401023955",
+        "created_at": "2026-11-13T02:46:33.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T03:46:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121072195401023955"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s4hrMiPjJe",
+              "end": 153,
+              "expanded_url": "https://x.com/TianMian66429/status/2121072195401023955/photo/1",
+              "media_key": "3_2121072177520771072",
+              "start": 130,
+              "url": "https://t.co/s4hrMiPjJe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121072195401023955",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121072177520771072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "+生日抽奖帖呀+ \n马上要30fo了加上也快生日了我也来个抽奖的🥺🥺\n因为家里管的严没办法寄出药药呀🥹😭\n一等奖50r 一个名额呀！💗\n二等奖30r两个名额！🫧\n三等奖10 r三个名额！☺️\n转发关注红心评论即可参与，我也会互fo回去我不太会用grok抽奖W W!到时候情况用grok数字抽奖！15号的晚上19点的时候我会开奖呀！^ V ^ ）丿♡\n我爱你们！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 531,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 22,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "+生日抽奖帖呀+ \n马上要30fo了加上也快生日了我也来个抽奖的🥺🥺\n因为家里管的严没办法寄出药药呀🥹😭\n一等奖50r 一个名额呀！💗\n二等奖30r两个名额！🫧\n三等奖10 r三个名额！☺️\n转发关注红心评论即可参与，我也会互fo回去我不太会用grok抽奖W https://t.co/s4hrMiPjJe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2121234594439835974",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 260,
+          "following_count": 178,
+          "like_count": 2469,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 1614
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-05T09:49:19.000Z",
+        "description": "這裡是透明膠/御神醫 你們可以叫我膠膠or小御呀 歡迎找我玩呀 \n07年坐標深圳🥺🫧\n💊/割／中度抑鬱自行斷藥中\n總之請多多喜歡我吧！",
+        "id": "1952667954732056577",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121104717296095554",
+        "name": "甜面酱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1952667954732056577/1784913084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110612481085521920/L1JNkMl5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 141,
+          "like_count": 1783,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 295
+        },
+        "url": "",
+        "username": "TianMian66429",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-24T19:38:20.000Z",
+        "description": "",
+        "id": "2080738234670403584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121226537282478289",
+        "name": "INn",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097523766066913280/0YurqlN0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124,
+          "following_count": 183,
+          "like_count": 462,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 526
+        },
+        "url": "",
+        "username": "wahh5013c",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

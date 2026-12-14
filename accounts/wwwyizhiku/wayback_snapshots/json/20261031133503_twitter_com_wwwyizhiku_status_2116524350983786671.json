@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116366824409317376"
+      ],
+      "media_source_tweet_id": [
+        "2116394739142684843"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2116524350983786671",
+    "created_at": "2026-10-31T13:35:03.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T14:35:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116524350983786671"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2090127832261210112",
+          "start": 3,
+          "username": "tinselparade"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9JxP8BrAND",
+          "end": 81,
+          "expanded_url": "https://x.com/tinselparade/status/2116394739142684843/video/1",
+          "media_key": "13_2116366824409317376",
+          "start": 58,
+          "url": "https://t.co/9JxP8BrAND"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116524350983786671",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2116366824409317376"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 449
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116394739142684843",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tinselparade: Today is scary Halloweeners 🎃🎃🎃🎃🎃🎃🎃🎃🎃🎃🎃 https://t.co/9JxP8BrAND"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4930,
+        "height": 272,
+        "media_key": "13_2116366824409317376",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116366824409317376/img/kO4l3VoEcjGwZXj-.jpg",
+        "public_metrics": {
+          "view_count": 7968
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116366824409317376/vid/avc1/374x272/DfK7YRnkf9j3x_mi.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116366824409317376/pl/PidsGbVOdAcrRkcb.m3u8?tag=14"
+          }
+        ],
+        "width": 374
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116366824409317376"
+          ],
+          "media_source_tweet_id": [
+            "2116394739142684843"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2116524350983786671",
+        "created_at": "2026-10-31T13:35:03.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T14:35:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116524350983786671"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2090127832261210112",
+              "start": 3,
+              "username": "tinselparade"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9JxP8BrAND",
+              "end": 81,
+              "expanded_url": "https://x.com/tinselparade/status/2116394739142684843/video/1",
+              "media_key": "13_2116366824409317376",
+              "start": 58,
+              "url": "https://t.co/9JxP8BrAND"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116524350983786671",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116366824409317376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 449
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116394739142684843",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tinselparade: Today is scary Halloweeners 🎃🎃🎃🎃🎃🎃🎃🎃🎃🎃🎃 https://t.co/9JxP8BrAND"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116366824409317376"
+          ]
+        },
+        "author_id": "2090127832261210112",
+        "conversation_id": "2116394739142684843",
+        "created_at": "2026-10-31T05:00:01.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T06:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116394739142684843"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9JxP8BrAND",
+              "end": 63,
+              "expanded_url": "https://x.com/tinselparade/status/2116394739142684843/video/1",
+              "media_key": "13_2116366824409317376",
+              "start": 40,
+              "url": "https://t.co/9JxP8BrAND"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116394739142684843",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116366824409317376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 216,
+          "impression_count": 20837,
+          "like_count": 2376,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 449
+        },
+        "reply_settings": "everyone",
+        "text": "Today is scary Halloweeners 🎃🎃🎃🎃🎃🎃🎃🎃🎃🎃🎃 https://t.co/9JxP8BrAND"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2116524350983786671",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 224,
+          "following_count": 148,
+          "like_count": 1584,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1237
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T17:25:50.000Z",
+        "description": "☀️ Casey | He | 21↑ \n🎐 16+ pls ⚠︎ I like collecting and playing toys • 推し活\n🦋 Art + 📸 → @dizzyyokai\n\n💌 Selfshipper\n🪲 I post bugs + bones",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 87,
+                "username": "dizzyyokai"
+              }
+            ]
+          }
+        },
+        "id": "2090127832261210112",
+        "is_identity_verified": false,
+        "location": "Lolibros/TERFS fuck off 🖕🏼",
+        "most_recent_tweet_id": "2116522462351429800",
+        "name": "Casey Gagobear",
+        "pinned_tweet_id": "2113075872223707503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090127832261210112/1792871931",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112907427532165120/GkPpyZD2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 345,
+          "following_count": 1025,
+          "like_count": 9699,
+          "listed_count": 2,
+          "media_count": 374,
+          "tweet_count": 6258
+        },
+        "url": "",
+        "username": "tinselparade",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

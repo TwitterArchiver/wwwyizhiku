@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2118743333489307745",
+    "created_at": "2026-11-06T16:32:29.000Z",
+    "display_text_range": [
+      0,
+      124
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T17:32:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118743333489307745"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/splaaaaashivk9…",
+          "end": 148,
+          "expanded_url": "https://twitter.com/splaaaaashivk9/status/2118682786991309274",
+          "start": 125,
+          "url": "https://t.co/VRYyZl30ik"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118743333489307745",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118682786991309274",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "就是那个医生我神经好痛呀给我开五盒150毫克的那个什么林呀敢给我开加巴喷丁你就死定了我只是神经痛呀医生你说你要报警抓我是什么意思呀药物滥用又是什么意思呀我从农村来医院开一次药不容易呀你赶紧开给我呀顺便再给我拿十盒思诺思过来最好这个挂号费也给我退一下 https://t.co/VRYyZl30ik"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2118743333489307745",
+        "created_at": "2026-11-06T16:32:29.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T17:32:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118743333489307745"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/splaaaaashivk9…",
+              "end": 148,
+              "expanded_url": "https://twitter.com/splaaaaashivk9/status/2118682786991309274",
+              "start": 125,
+              "url": "https://t.co/VRYyZl30ik"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118743333489307745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118682786991309274",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "就是那个医生我神经好痛呀给我开五盒150毫克的那个什么林呀敢给我开加巴喷丁你就死定了我只是神经痛呀医生你说你要报警抓我是什么意思呀药物滥用又是什么意思呀我从农村来医院开一次药不容易呀你赶紧开给我呀顺便再给我拿十盒思诺思过来最好这个挂号费也给我退一下 https://t.co/VRYyZl30ik"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1489486846211936256",
+        "conversation_id": "2118682786991309274",
+        "created_at": "2026-11-06T12:31:54.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T13:31:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118682786991309274"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118682786991309274",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 122,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "就是那个医生我神经好痛呀给我开五盒150毫克的那个什么林呀敢给我开加巴喷丁你就死定了我只是神经痛呀医生你说你要报警抓我是什么意思呀药物滥用又是什么意思呀我从农村来医院开一次药不容易呀你赶紧开给我呀顺便再给我拿十盒思诺思过来最好这个挂号费也给我退一下"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118743333489307745",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 170,
+          "like_count": 2120,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1457
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-04T06:32:02.000Z",
+        "description": "我喜欢：🎵：Low Roar/LockedClub/ElectroPunk/HardDance/Industrial\n动漫和喜欢的Gal都剪到视频号里去了 玩的游戏非常杂欢迎来找我玩～\n如果你是小众b或許在短視頻里刷到过我 LGBTQ友好！！！\n我要重新尝试一些类型（哼哼\n#drugtwt #shtwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 145,
+                "start": 137,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 152,
+                "start": 146,
+                "tag": "shtwt"
+              }
+            ]
+          }
+        },
+        "id": "1489486846211936256",
+        "is_identity_verified": false,
+        "location": "活在真空里欸",
+        "most_recent_tweet_id": "2118698256641511579",
+        "name": "Splaaaaash!",
+        "pinned_tweet_id": "2100582574347444427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1489486846211936256/1775579072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051620660800339968/Ht6ohq57_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 282,
+          "following_count": 511,
+          "like_count": 2489,
+          "listed_count": 0,
+          "media_count": 54,
+          "tweet_count": 553
+        },
+        "url": "",
+        "username": "Splaaaaashivk9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

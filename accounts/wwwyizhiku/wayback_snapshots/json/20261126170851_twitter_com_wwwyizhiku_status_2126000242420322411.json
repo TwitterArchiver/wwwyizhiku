@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2126000242420322411",
+    "created_at": "2026-11-26T17:08:51.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:08:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126000242420322411"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1476425407620476929",
+          "start": 3,
+          "username": "ovoxx36"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126000242420322411",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 902
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125589401166033350",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ovoxx36: 眼睛必须不停地浏览，大拇指不停地刷，要一直往我的大脑里塞东西，一旦有一点缝隙开始想和人生啊目标啊未来啊沾边的事就会躯体化到呕吐发抖心绞痛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2126000242420322411",
+        "created_at": "2026-11-26T17:08:51.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:08:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126000242420322411"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1476425407620476929",
+              "start": 3,
+              "username": "ovoxx36"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126000242420322411",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 902
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125589401166033350",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ovoxx36: 眼睛必须不停地浏览，大拇指不停地刷，要一直往我的大脑里塞东西，一旦有一点缝隙开始想和人生啊目标啊未来啊沾边的事就会躯体化到呕吐发抖心绞痛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476425407620476929",
+        "conversation_id": "2125589401166033350",
+        "created_at": "2026-11-25T13:56:19.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:56:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125589401166033350"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125589401166033350",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 274,
+          "impression_count": 106998,
+          "like_count": 5774,
+          "quote_count": 70,
+          "reply_count": 66,
+          "retweet_count": 902
+        },
+        "reply_settings": "everyone",
+        "text": "眼睛必须不停地浏览，大拇指不停地刷，要一直往我的大脑里塞东西，一旦有一点缝隙开始想和人生啊目标啊未来啊沾边的事就会躯体化到呕吐发抖心绞痛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2126000242420322411",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 204,
+          "like_count": 2746,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 1863
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T05:30:41.000Z",
+        "description": "我是精神病知道了吗？\n我不聊骚，没门槛，纯偷文案的 发偶尔性情发点心里话。\n我是oder 我不保证我说的话的真实性\n随便更",
+        "id": "1476425407620476929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125948367104532829",
+        "name": "肥宅命",
+        "pinned_tweet_id": "2125540984242983324",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476425407620476929/1793147880",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114157178299064320/M7qM5GPi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 115,
+          "following_count": 6,
+          "like_count": 59,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 634
+        },
+        "url": "",
+        "username": "ovoxx36",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

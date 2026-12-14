@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2113354873186202088",
+    "created_at": "2026-10-24T02:02:19.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T03:02:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113813307178242299"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2098823008022671360",
+          "start": 0,
+          "username": "DearDoll_Love"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113813307178242299",
+    "in_reply_to_user_id": "2098823008022671360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113354873186202088",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DearDoll_Love 我肚肚"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113354864243970048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVQlDU-bEAA6rvS.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2113354873186202088",
+        "created_at": "2026-10-24T02:02:19.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T03:02:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113813307178242299"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2098823008022671360",
+              "start": 0,
+              "username": "DearDoll_Love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113813307178242299",
+        "in_reply_to_user_id": "2098823008022671360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113354873186202088",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DearDoll_Love 我肚肚"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113354864243970048"
+          ]
+        },
+        "author_id": "2098823008022671360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113354873186202088",
+        "created_at": "2026-10-22T19:40:40.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T20:40:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113354873186202088"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/34aJXeW0Ik",
+              "end": 61,
+              "expanded_url": "https://x.com/DearDoll_Love/status/2113354873186202088/photo/1",
+              "media_key": "3_2113354864243970048",
+              "start": 38,
+              "url": "https://t.co/34aJXeW0Ik"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113354873186202088",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113354864243970048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 120950,
+          "like_count": 1545,
+          "quote_count": 18,
+          "reply_count": 188,
+          "retweet_count": 51
+        },
+        "reply_settings": "everyone",
+        "text": "你妈个逼的搞个花圈是什么意思啊我要笑死了这他妈比321喷卵还牛逼我要笑死了 https://t.co/34aJXeW0Ik"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2113813307178242299",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 126,
+          "like_count": 958,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 894
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T17:16:59.000Z",
+        "description": "原来我们都如此可爱的存在着\n严格遵守X规则 我是真人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "FreeXOvO.t.me",
+                "end": 23,
+                "expanded_url": "http://FreeXOvO.t.me",
+                "start": 0,
+                "url": "https://t.co/zil6ucftLz"
+              }
+            ]
+          }
+        },
+        "id": "2098823008022671360",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2113712173143019537",
+        "name": "FreeX",
+        "pinned_tweet_id": "2108932950465339868",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098823008022671360/1791781029",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104886438827536384/ikqjGx29_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22178,
+          "following_count": 0,
+          "like_count": 1555,
+          "listed_count": 14,
+          "media_count": 126,
+          "tweet_count": 647
+        },
+        "url": "https://t.co/zil6ucftLz",
+        "username": "DearDoll_Love",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

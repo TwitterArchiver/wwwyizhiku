@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121559900082089984"
+      ],
+      "media_source_tweet_id": [
+        "2121559911314452648"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121606094506295483",
+    "created_at": "2026-11-14T14:08:05.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T15:08:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121606094506295483"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1686939573048446977",
+          "start": 3,
+          "username": "myntx__"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WsdhfFQk67",
+          "end": 36,
+          "expanded_url": "https://x.com/myntx__/status/2121559911314452648/photo/1",
+          "media_key": "3_2121559900082089984",
+          "start": 13,
+          "url": "https://t.co/WsdhfFQk67"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121606094506295483",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2121559900082089984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 173
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121559911314452648",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @myntx__: https://t.co/WsdhfFQk67"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2121559900082089984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFLfRYbMAATtSH.jpg",
+        "width": 2902
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121559900082089984"
+          ],
+          "media_source_tweet_id": [
+            "2121559911314452648"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121606094506295483",
+        "created_at": "2026-11-14T14:08:05.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T15:08:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121606094506295483"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1686939573048446977",
+              "start": 3,
+              "username": "myntx__"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WsdhfFQk67",
+              "end": 36,
+              "expanded_url": "https://x.com/myntx__/status/2121559911314452648/photo/1",
+              "media_key": "3_2121559900082089984",
+              "start": 13,
+              "url": "https://t.co/WsdhfFQk67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121606094506295483",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2121559900082089984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 173
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121559911314452648",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @myntx__: https://t.co/WsdhfFQk67"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121559900082089984"
+          ]
+        },
+        "author_id": "1686939573048446977",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121559911314452648",
+        "created_at": "2026-11-14T11:04:34.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:04:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121559911314452648"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WsdhfFQk67",
+              "end": 23,
+              "expanded_url": "https://x.com/myntx__/status/2121559911314452648/photo/1",
+              "media_key": "3_2121559900082089984",
+              "start": 0,
+              "url": "https://t.co/WsdhfFQk67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121559911314452648",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2121559900082089984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 138,
+          "impression_count": 9994,
+          "like_count": 1357,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 173
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/WsdhfFQk67"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2121606094506295483",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 177,
+          "like_count": 2498,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 1630
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-03T03:20:33.000Z",
+        "description": "myntx(みんてぃくす)です。食べものと女の子、風景などを描きます。ご連絡はメールにて✉️| 『ILLUSTRATION2026』掲載|Insta▶︎myntx__",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/myntx",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/myntx",
+                "start": 0,
+                "url": "https://t.co/Uhj3nrSFRB"
+              }
+            ]
+          }
+        },
+        "id": "1686939573048446977",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2121569971075719572",
+        "name": "myntx:COMITIA158【L55b】",
+        "pinned_tweet_id": "2113578701782921625",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1686939573048446977/1783264262",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950694251508948992/a2tzW0T3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30102,
+          "following_count": 114,
+          "like_count": 1461,
+          "listed_count": 168,
+          "media_count": 132,
+          "tweet_count": 438
+        },
+        "url": "https://t.co/Uhj3nrSFRB",
+        "username": "myntx__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,591 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118505095818035200"
+      ],
+      "media_source_tweet_id": [
+        "2118505135265734910"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1138142402802143232",
+          "name": "Jang Wonyoung"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "id": "1138142402802143232",
+          "name": "Jang Wonyoung"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1138142402802143232",
+          "name": "Jang Wonyoung"
+        }
+      }
+    ],
+    "conversation_id": "2118526138133914069",
+    "created_at": "2026-11-06T02:09:26.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T03:09:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118526138133914069"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1782096708966436864",
+          "start": 3,
+          "username": "wonyoungdollz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/r67z61Btcp",
+          "end": 63,
+          "expanded_url": "https://x.com/wonyoungdollz/status/2118505135265734910/video/1",
+          "media_key": "13_2118505095818035200",
+          "start": 40,
+          "url": "https://t.co/r67z61Btcp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118526138133914069",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2118505095818035200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 74
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118505135265734910",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wonyoungdollz: Precious Wonyoung 🫶🏻 https://t.co/r67z61Btcp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5283,
+        "height": 1920,
+        "media_key": "13_2118505095818035200",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118505095818035200/img/kL_L5alLpQwxaYdf.jpg",
+        "public_metrics": {
+          "view_count": 919
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118505095818035200/vid/avc1/720x1280/d1LVlSQK5d9mHE1a.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118505095818035200/vid/avc1/320x568/ypq1iTPW9oTDt2X7.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118505095818035200/vid/avc1/480x852/6vY_LECvz5s1pFpD.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118505095818035200/pl/RUbGO6qgWLuOjEQ3.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118505095818035200/vid/avc1/1080x1920/EPwn_1GRZfn_BHEJ.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118505095818035200"
+          ],
+          "media_source_tweet_id": [
+            "2118505135265734910"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          }
+        ],
+        "conversation_id": "2118526138133914069",
+        "created_at": "2026-11-06T02:09:26.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:09:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118526138133914069"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1782096708966436864",
+              "start": 3,
+              "username": "wonyoungdollz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/r67z61Btcp",
+              "end": 63,
+              "expanded_url": "https://x.com/wonyoungdollz/status/2118505135265734910/video/1",
+              "media_key": "13_2118505095818035200",
+              "start": 40,
+              "url": "https://t.co/r67z61Btcp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118526138133914069",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118505095818035200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 74
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118505135265734910",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wonyoungdollz: Precious Wonyoung 🫶🏻 https://t.co/r67z61Btcp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118505095818035200"
+          ]
+        },
+        "author_id": "1782096708966436864",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          }
+        ],
+        "conversation_id": "2118505135265734910",
+        "created_at": "2026-11-06T00:45:58.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T01:45:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118505135265734910"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r67z61Btcp",
+              "end": 44,
+              "expanded_url": "https://x.com/wonyoungdollz/status/2118505135265734910/video/1",
+              "media_key": "13_2118505095818035200",
+              "start": 21,
+              "url": "https://t.co/r67z61Btcp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118505135265734910",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118505095818035200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 75,
+          "impression_count": 2982,
+          "like_count": 493,
+          "quote_count": 5,
+          "reply_count": 1,
+          "retweet_count": 74
+        },
+        "reply_settings": "everyone",
+        "text": "Precious Wonyoung 🫶🏻 https://t.co/r67z61Btcp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118526138133914069",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 169,
+          "like_count": 2008,
+          "listed_count": 0,
+          "media_count": 99,
+          "tweet_count": 1426
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-21T17:19:12.000Z",
+        "description": "– for IVE's #장원영 🐰. Forever with IVE OT6 🫂💕. Upscaling Pics to 4K 📸. All WY Duos are Love ❤️.",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 16,
+                "start": 12,
+                "tag": "장원영"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/wonyoungdollz",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/wonyoungdollz",
+                "start": 0,
+                "url": "https://t.co/W3nAV6gpPk"
+              }
+            ]
+          }
+        },
+        "id": "1782096708966436864",
+        "is_identity_verified": true,
+        "location": "❌ Don’t use my edited pics",
+        "most_recent_tweet_id": "2118524276324347958",
+        "name": "ᥫ᭡ 🪽",
+        "pinned_tweet_id": "2118520251658780815",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782096708966436864/1793523045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116815588425072641/uEcfFyoz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 55642,
+          "following_count": 200,
+          "like_count": 39285,
+          "listed_count": 225,
+          "media_count": 17417,
+          "tweet_count": 28278
+        },
+        "url": "https://t.co/W3nAV6gpPk",
+        "username": "wonyoungdollz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

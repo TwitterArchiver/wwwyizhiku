@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115781212254220288"
+      ],
+      "media_source_tweet_id": [
+        "2115781231145328977"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2116049743969239542",
+    "created_at": "2026-10-30T06:09:07.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T07:09:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116049743969239542"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1929188955456708608",
+          "start": 3,
+          "username": "GB2c0pC8zC63026"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dpapjrRe17",
+          "end": 52,
+          "expanded_url": "https://x.com/GB2c0pC8zC63026/status/2115781231145328977/video/1",
+          "media_key": "13_2115781212254220288",
+          "start": 29,
+          "url": "https://t.co/dpapjrRe17"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116049743969239542",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2115781212254220288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1782
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115781231145328977",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GB2c0pC8zC63026: 進路これすぎる https://t.co/dpapjrRe17"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14489,
+        "height": 720,
+        "media_key": "13_2115781212254220288",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115781212254220288/img/YDJCzumTW_XO6Qwc.jpg",
+        "public_metrics": {
+          "view_count": 66995
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115781212254220288/vid/avc1/272x270/3hZWh5yjEj3TYzRE.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115781212254220288/vid/avc1/364x360/HEAoc3dWazgVuq3j.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115781212254220288/vid/avc1/728x720/r0euTOwa1GLXU_IV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115781212254220288/pl/RKeSaIwZ3N8xI4qA.m3u8?v=cfc"
+          }
+        ],
+        "width": 728
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115781212254220288"
+          ],
+          "media_source_tweet_id": [
+            "2115781231145328977"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116049743969239542",
+        "created_at": "2026-10-30T06:09:07.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T07:09:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116049743969239542"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1929188955456708608",
+              "start": 3,
+              "username": "GB2c0pC8zC63026"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dpapjrRe17",
+              "end": 52,
+              "expanded_url": "https://x.com/GB2c0pC8zC63026/status/2115781231145328977/video/1",
+              "media_key": "13_2115781212254220288",
+              "start": 29,
+              "url": "https://t.co/dpapjrRe17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116049743969239542",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2115781212254220288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1782
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115781231145328977",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GB2c0pC8zC63026: 進路これすぎる https://t.co/dpapjrRe17"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115781212254220288"
+          ]
+        },
+        "author_id": "1929188955456708608",
+        "conversation_id": "2115781231145328977",
+        "created_at": "2026-10-29T12:22:09.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T13:22:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115781231145328977"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dpapjrRe17",
+              "end": 31,
+              "expanded_url": "https://x.com/GB2c0pC8zC63026/status/2115781231145328977/video/1",
+              "media_key": "13_2115781212254220288",
+              "start": 8,
+              "url": "https://t.co/dpapjrRe17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115781231145328977",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2115781212254220288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 711,
+          "impression_count": 127712,
+          "like_count": 7956,
+          "quote_count": 34,
+          "reply_count": 26,
+          "retweet_count": 1782
+        },
+        "reply_settings": "everyone",
+        "text": "進路これすぎる https://t.co/dpapjrRe17"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2116049743969239542",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 219,
+          "following_count": 146,
+          "like_count": 1520,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 1204
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-01T14:52:09.000Z",
+        "description": "FCに将来乗りたい学生　車、ロータリー、FC好きだけど知識浅いですけどよろしくお願いします。最近は前期に浮気なう\nGC8も同じくらい大好き\n無免くそキッズ\n底辺高2\n東方、ブルアカ初心者、湾岸初心者\nにんじんしりしり",
+        "id": "1929188955456708608",
+        "is_identity_verified": false,
+        "location": "東京県（迫真）",
+        "most_recent_tweet_id": "2116049174336786740",
+        "name": "⑨チルノ GT-Limted",
+        "pinned_tweet_id": "2109646927809990720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929188955456708608/1779814714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098262640107929600/-7SgWGRS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 994,
+          "following_count": 1700,
+          "like_count": 186889,
+          "listed_count": 3,
+          "media_count": 2269,
+          "tweet_count": 28566
+        },
+        "url": "",
+        "username": "GB2c0pC8zC63026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117837492313559198",
+    "created_at": "2026-11-04T04:33:00.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T05:33:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117837492313559198"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1860569530562473984",
+          "start": 3,
+          "username": "X1aoBa10"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117837492313559198",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 156
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117552713944990074",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @X1aoBa10: 和…和绳子表白了，他…他一直吊着我，我脸…我脸一直红红的，感…感觉像是恋爱了，原来幸福真的…真的可以让人喘不过气，心脏也在慢慢放松，从小…从小到大的事都在眼前浮现"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117837492313559198",
+        "created_at": "2026-11-04T04:33:00.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:33:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117837492313559198"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1860569530562473984",
+              "start": 3,
+              "username": "X1aoBa10"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117837492313559198",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 156
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117552713944990074",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @X1aoBa10: 和…和绳子表白了，他…他一直吊着我，我脸…我脸一直红红的，感…感觉像是恋爱了，原来幸福真的…真的可以让人喘不过气，心脏也在慢慢放松，从小…从小到大的事都在眼前浮现"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1860569530562473984",
+        "conversation_id": "2117552713944990074",
+        "created_at": "2026-11-03T09:41:23.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T10:41:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117552713944990074"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117552713944990074",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 73,
+          "impression_count": 49157,
+          "like_count": 1753,
+          "quote_count": 10,
+          "reply_count": 78,
+          "retweet_count": 156
+        },
+        "reply_settings": "everyone",
+        "text": "和…和绳子表白了，他…他一直吊着我，我脸…我脸一直红红的，感…感觉像是恋爱了，原来幸福真的…真的可以让人喘不过气，心脏也在慢慢放松，从小…从小到大的事都在眼前浮现"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117837492313559198",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 163,
+          "like_count": 1835,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 1340
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-24T06:22:19.000Z",
+        "description": "轻焦/中抑/轻精分 每天都累\n可以叫我小白/小h 喜欢喝酒\nhttps://t.co/ttUtaeN6j8\n想到什么说什么 发点碎碎冰🚬\n喜欢钱🚬\n防炸@fake586666",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 76,
+                "username": "fake586666"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/huahhh2",
+                "end": 53,
+                "expanded_url": "https://ngl.link/huahhh2",
+                "start": 30,
+                "url": "https://t.co/ttUtaeN6j8"
+              }
+            ]
+          }
+        },
+        "id": "1860569530562473984",
+        "is_identity_verified": false,
+        "location": "ICE",
+        "most_recent_tweet_id": "2117821029959729648",
+        "name": "Huahh",
+        "pinned_tweet_id": "2116761943029809221",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1860569530562473984/1791810243",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116069822022959104/Y4sR4IMG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 1575,
+          "like_count": 7927,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 1103
+        },
+        "url": "",
+        "username": "X1aoBa10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

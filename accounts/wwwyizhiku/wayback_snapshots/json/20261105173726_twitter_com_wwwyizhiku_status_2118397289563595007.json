@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2118397289563595007",
+    "created_at": "2026-11-05T17:37:26.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T18:37:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118397289563595007"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2118365387645726720",
+          "start": 3,
+          "username": "17sisyphus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118397289563595007",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118383504824422501",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @17sisyphus: 转帖致谢 寻回互fo"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2118397289563595007",
+        "created_at": "2026-11-05T17:37:26.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:37:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118397289563595007"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2118365387645726720",
+              "start": 3,
+              "username": "17sisyphus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118397289563595007",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118383504824422501",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @17sisyphus: 转帖致谢 寻回互fo"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2118365387645726720",
+        "conversation_id": "2118383504824422501",
+        "created_at": "2026-11-05T16:42:39.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T17:42:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118383504824422501"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Numiouoo/statu…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/Numiouoo/status/2118379790227107978",
+              "start": 11,
+              "url": "https://t.co/mv1h3Es3MH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118383504824422501",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 204,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118379790227107978",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "转帖致谢 寻回互fo https://t.co/mv1h3Es3MH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118397289563595007",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 255,
+          "following_count": 169,
+          "like_count": 2003,
+          "listed_count": 0,
+          "media_count": 99,
+          "tweet_count": 1423
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-05T15:36:46.000Z",
+        "description": "无性别enby/trip report/偏爱:@Numiouoo \n药理help/互动互fo/友全部/社交障碍(私信慢回漏回致歉)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 23,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/fanwei_17",
+                "end": 23,
+                "expanded_url": "https://ngl.link/fanwei_17",
+                "start": 0,
+                "url": "https://t.co/3mq0crCVjB"
+              }
+            ]
+          }
+        },
+        "id": "2118365387645726720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118383504824422501",
+        "name": "反冑的Sisyphus",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118365387645726720/1793898836",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118390477552771072/ZquOyXj8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 2,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 2
+        },
+        "url": "https://t.co/3mq0crCVjB",
+        "username": "17sisyphus",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

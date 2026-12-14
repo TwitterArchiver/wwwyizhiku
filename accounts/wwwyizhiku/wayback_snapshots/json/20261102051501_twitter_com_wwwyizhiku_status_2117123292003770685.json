@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116834042737995776"
+      ],
+      "media_source_tweet_id": [
+        "2116834073918476690"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117123292003770685",
+    "created_at": "2026-11-02T05:15:01.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T06:15:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117123292003770685"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1624732902687911937",
+          "start": 3,
+          "username": "tarako_x0x"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ewIJfEQQLY",
+          "end": 50,
+          "expanded_url": "https://x.com/tarako_x0x/status/2116834073918476690/video/1",
+          "media_key": "13_2116834042737995776",
+          "start": 27,
+          "url": "https://t.co/ewIJfEQQLY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117123292003770685",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2116834042737995776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 489
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116834073918476690",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tarako_x0x: 喜多川海夢ちゃん！！ https://t.co/ewIJfEQQLY"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14033,
+        "height": 720,
+        "media_key": "13_2116834042737995776",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116834042737995776/img/hBSD1oMsCFfjOFmg.jpg",
+        "public_metrics": {
+          "view_count": 100377
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116834042737995776/vid/avc1/480x270/4GWcMRQ08TLz2IiB.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116834042737995776/vid/avc1/640x360/_TMQSxM50iR-HzhE.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116834042737995776/vid/avc1/1280x720/P7cU482YxjD_By72.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116834042737995776/pl/nzBQ4s9QjsOI8AzX.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116834042737995776"
+          ],
+          "media_source_tweet_id": [
+            "2116834073918476690"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117123292003770685",
+        "created_at": "2026-11-02T05:15:01.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:15:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117123292003770685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1624732902687911937",
+              "start": 3,
+              "username": "tarako_x0x"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ewIJfEQQLY",
+              "end": 50,
+              "expanded_url": "https://x.com/tarako_x0x/status/2116834073918476690/video/1",
+              "media_key": "13_2116834042737995776",
+              "start": 27,
+              "url": "https://t.co/ewIJfEQQLY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117123292003770685",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2116834042737995776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 489
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116834073918476690",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tarako_x0x: 喜多川海夢ちゃん！！ https://t.co/ewIJfEQQLY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116834042737995776"
+          ]
+        },
+        "author_id": "1624732902687911937",
+        "conversation_id": "2116834073918476690",
+        "created_at": "2026-11-01T10:05:46.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116834073918476690"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ewIJfEQQLY",
+              "end": 34,
+              "expanded_url": "https://x.com/tarako_x0x/status/2116834073918476690/video/1",
+              "media_key": "13_2116834042737995776",
+              "start": 11,
+              "url": "https://t.co/ewIJfEQQLY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116834073918476690",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2116834042737995776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2437,
+          "impression_count": 241586,
+          "like_count": 19041,
+          "quote_count": 30,
+          "reply_count": 20,
+          "retweet_count": 489
+        },
+        "reply_settings": "everyone",
+        "text": "喜多川海夢ちゃん！！ https://t.co/ewIJfEQQLY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117123292003770685",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 248,
+          "following_count": 156,
+          "like_count": 1720,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1290
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-12T11:31:33.000Z",
+        "description": "会える❤︎↝☆@Getplan_09☆\n来店予約はここにDMしてね〜ჱ̒^o̴̶̷̤ ·̫ o̴̶̷̤^) \n.ᐣ@taimaichacha.ᐣ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 7,
+                "username": "Getplan_09"
+              },
+              {
+                "end": 70,
+                "start": 57,
+                "username": "taimaichacha"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/tarako_x0x?stk…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/tarako_x0x?stkn=MWIydWxrMjRmMmMwMg%3D%3D&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/vukr3W2cTa"
+              }
+            ]
+          }
+        },
+        "id": "1624732902687911937",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116834073918476690",
+        "name": "星宮るいちゃ",
+        "pinned_tweet_id": "2115411474009247919",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1624732902687911937/1789310683",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095493796352122880/4H_1lkVo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66176,
+          "following_count": 94,
+          "like_count": 7699,
+          "listed_count": 173,
+          "media_count": 630,
+          "tweet_count": 1823
+        },
+        "url": "https://t.co/vukr3W2cTa",
+        "username": "tarako_x0x",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

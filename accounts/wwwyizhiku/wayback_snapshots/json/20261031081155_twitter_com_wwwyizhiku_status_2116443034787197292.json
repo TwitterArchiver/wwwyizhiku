@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2116443034787197292",
+    "created_at": "2026-10-31T08:11:55.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T09:11:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116443034787197292"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 81,
+          "start": 71,
+          "tag": "sfxmakeup"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1862921668206755840",
+          "start": 3,
+          "username": "monkeyburgereat"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116443034787197292",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 60
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116406393498710423",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @monkeyburgereat: sfx scars made with skin wax for a horror project #sfxmakeup \n\nKind of old, but i really like how dark they used to be…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116406388788187136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV78ZbwWUAAcvTG.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2116443034787197292",
+        "created_at": "2026-10-31T08:11:55.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T09:11:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116443034787197292"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 81,
+              "start": 71,
+              "tag": "sfxmakeup"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1862921668206755840",
+              "start": 3,
+              "username": "monkeyburgereat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116443034787197292",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 60
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116406393498710423",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @monkeyburgereat: sfx scars made with skin wax for a horror project #sfxmakeup \n\nKind of old, but i really like how dark they used to be…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116406388788187136"
+          ]
+        },
+        "author_id": "1862921668206755840",
+        "conversation_id": "2116406393498710423",
+        "created_at": "2026-10-31T05:46:19.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T06:46:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116406393498710423"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 60,
+              "start": 50,
+              "tag": "sfxmakeup"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FvDuDVlqek",
+              "end": 142,
+              "expanded_url": "https://x.com/monkeyburgereat/status/2116406393498710423/photo/1",
+              "media_key": "3_2116406388788187136",
+              "start": 119,
+              "url": "https://t.co/FvDuDVlqek"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116406393498710423",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2116406388788187136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 51,
+          "impression_count": 2295,
+          "like_count": 548,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "sfx scars made with skin wax for a horror project #sfxmakeup \n\nKind of old, but i really like how dark they used to be https://t.co/FvDuDVlqek"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2116443034787197292",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 223,
+          "following_count": 148,
+          "like_count": 1573,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 1226
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-30T18:08:52.000Z",
+        "description": "Hoi\n\n17",
+        "id": "1862921668206755840",
+        "is_identity_verified": false,
+        "location": "Dx an-bp",
+        "most_recent_tweet_id": "2116441785849581714",
+        "name": "monkeyburgereat",
+        "pinned_tweet_id": "2116428142495904125",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1862921668206755840/1792961365",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114458851860692992/BJUzIPu3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 350,
+          "following_count": 197,
+          "like_count": 2848,
+          "listed_count": 1,
+          "media_count": 122,
+          "tweet_count": 1444
+        },
+        "url": "",
+        "username": "monkeyburgereat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

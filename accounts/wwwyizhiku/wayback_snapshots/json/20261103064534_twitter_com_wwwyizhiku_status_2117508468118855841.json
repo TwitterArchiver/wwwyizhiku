@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1846016374000263168"
+      ],
+      "media_source_tweet_id": [
+        "1846016453901705452"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117508468118855841",
+    "created_at": "2026-11-03T06:45:34.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T07:45:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117508468118855841"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1844876088452788230",
+          "start": 3,
+          "username": "cibel9276"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ixMRCfgnkW",
+          "end": 91,
+          "expanded_url": "https://x.com/acervozx/status/1846016453901705452/video/1",
+          "media_key": "7_1846016374000263168",
+          "start": 68,
+          "url": "https://t.co/ixMRCfgnkW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117508468118855841",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "7_1846016374000263168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 913
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117245444120035818",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cibel9276: a sensação de querer morrer mas não querer se matar  https://t.co/ixMRCfgnkW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23866,
+        "height": 720,
+        "media_key": "7_1846016374000263168",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1846016374000263168/pu/img/3m7h6Virkstv3RXh.jpg",
+        "public_metrics": {
+          "view_count": 8311730
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1846016374000263168/pu/vid/avc1/374x270/m0oGUmWoDtyYicKH.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1846016374000263168/pu/vid/avc1/500x360/WIQpgJiwugL5hftL.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1846016374000263168/pu/vid/avc1/1000x720/FHn3c1Ev10-6afjh.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1846016374000263168/pu/pl/y6xOMqPkv-T340I6.m3u8?tag=12&v=8f6"
+          }
+        ],
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1846016374000263168"
+          ],
+          "media_source_tweet_id": [
+            "1846016453901705452"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117508468118855841",
+        "created_at": "2026-11-03T06:45:34.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T07:45:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117508468118855841"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1844876088452788230",
+              "start": 3,
+              "username": "cibel9276"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ixMRCfgnkW",
+              "end": 91,
+              "expanded_url": "https://x.com/acervozx/status/1846016453901705452/video/1",
+              "media_key": "7_1846016374000263168",
+              "start": 68,
+              "url": "https://t.co/ixMRCfgnkW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117508468118855841",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "7_1846016374000263168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 913
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117245444120035818",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cibel9276: a sensação de querer morrer mas não querer se matar  https://t.co/ixMRCfgnkW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1846016374000263168"
+          ],
+          "media_source_tweet_id": [
+            "1846016453901705452"
+          ]
+        },
+        "author_id": "1844876088452788230",
+        "conversation_id": "2117245444120035818",
+        "created_at": "2026-11-02T13:20:25.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T14:20:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117245444120035818"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ixMRCfgnkW",
+              "end": 76,
+              "expanded_url": "https://x.com/acervozx/status/1846016453901705452/video/1",
+              "media_key": "7_1846016374000263168",
+              "start": 53,
+              "url": "https://t.co/ixMRCfgnkW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117245444120035818",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "7_1846016374000263168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 160,
+          "impression_count": 22348,
+          "like_count": 2722,
+          "quote_count": 25,
+          "reply_count": 29,
+          "retweet_count": 913
+        },
+        "reply_settings": "everyone",
+        "text": "a sensação de querer morrer mas não querer se matar  https://t.co/ixMRCfgnkW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1846016374000263168"
+          ]
+        },
+        "author_id": "1739030983804932096",
+        "conversation_id": "1846016453901705452",
+        "created_at": "2024-10-15T02:33:14.000Z",
+        "display_text_range": [
+          0,
+          185
+        ],
+        "edit_controls": {
+          "editable_until": "2024-10-15T03:33:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1846016453901705452"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZgZty2WRIo",
+              "end": 209,
+              "expanded_url": "https://x.com/acervozx/status/1846016453901705452/video/1",
+              "media_key": "7_1846016374000263168",
+              "start": 186,
+              "url": "https://t.co/ZgZty2WRIo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1846016453901705452",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "7_1846016374000263168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3519,
+          "impression_count": 2848603,
+          "like_count": 982,
+          "quote_count": 151,
+          "reply_count": 15,
+          "retweet_count": 113
+        },
+        "reply_settings": "everyone",
+        "text": "A sad asian woman outside in the snow smoking a cigarette then throwing it down and running away\nmulher triste asiática na neve fumando um cigarro e correndo ao som de when the sun hits https://t.co/ZgZty2WRIo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117508468118855841",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 251,
+          "following_count": 161,
+          "like_count": 1790,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 1320
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-11T23:02:40.000Z",
+        "description": "viúva do jacaerys e casada novamente com o John logan e com grace Ivers, namorada do lucas Bergvall, namorada da elle willians e namorada do antonelli 🏎",
+        "id": "1844876088452788230",
+        "is_identity_verified": false,
+        "location": "dragonstone",
+        "most_recent_tweet_id": "2117295262188106126",
+        "name": "maribel antonelli's gf ¹²🇮🇹",
+        "pinned_tweet_id": "2096696740497989786",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1844876088452788230/1785099472",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106873580096978944/PMGREKmg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 101,
+          "like_count": 14730,
+          "listed_count": 0,
+          "media_count": 330,
+          "tweet_count": 8123
+        },
+        "url": "",
+        "username": "cibel9276",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

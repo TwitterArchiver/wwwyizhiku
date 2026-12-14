@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2114664467510214868",
+    "created_at": "2026-10-26T10:24:32.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T11:24:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114664467510214868"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fanwei_17/stat…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/fanwei_17/status/2114640240245915813",
+          "start": 8,
+          "url": "https://t.co/c2oTIJESOA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114664467510214868",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114640240245915813",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "笑死我了呀我操 https://t.co/c2oTIJESOA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1841,
+        "media_key": "3_2114640227226767360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVi2FTOaUAAqbLY.jpg",
+        "width": 1841
+      },
+      {
+        "height": 1001,
+        "media_key": "3_2114640233937682432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVi2FsOawAAWCts.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2114664467510214868",
+        "created_at": "2026-10-26T10:24:32.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:24:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114664467510214868"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fanwei_17/stat…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/fanwei_17/status/2114640240245915813",
+              "start": 8,
+              "url": "https://t.co/c2oTIJESOA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114664467510214868",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114640240245915813",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "笑死我了呀我操 https://t.co/c2oTIJESOA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114640227226767360",
+            "3_2114640233937682432"
+          ]
+        },
+        "author_id": "1638959586140098560",
+        "conversation_id": "2114640240245915813",
+        "created_at": "2026-10-26T08:48:16.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:48:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114640240245915813"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BjDB3KcJMw",
+              "end": 34,
+              "expanded_url": "https://x.com/fanwei_17/status/2114640240245915813/photo/1",
+              "media_key": "3_2114640227226767360",
+              "start": 11,
+              "url": "https://t.co/BjDB3KcJMw"
+            },
+            {
+              "display_url": "pic.x.com/BjDB3KcJMw",
+              "end": 34,
+              "expanded_url": "https://x.com/fanwei_17/status/2114640240245915813/photo/1",
+              "media_key": "3_2114640233937682432",
+              "start": 11,
+              "url": "https://t.co/BjDB3KcJMw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114640240245915813",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114640227226767360"
+          },
+          {
+            "media_key": "3_2114640233937682432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 793,
+          "like_count": 48,
+          "quote_count": 2,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "抱歉 这也许不太礼貌 https://t.co/BjDB3KcJMw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2114664467510214868",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 208,
+          "following_count": 139,
+          "like_count": 1214,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 1088
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-23T17:43:19.000Z",
+        "description": "无性别enby/药理help/互动互fo/偏爱:@Numiouoo/友跨友同友全部/暂勿私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiuyouforwhite",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiuyouforwhite",
+                "start": 0,
+                "url": "https://t.co/70X6nkO8V4"
+              }
+            ]
+          }
+        },
+        "id": "1638959586140098560",
+        "is_identity_verified": false,
+        "location": "Thrillingly pointless",
+        "most_recent_tweet_id": "2114663383303655545",
+        "name": "反胃的Sisyphus",
+        "pinned_tweet_id": "2072788008865243544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1638959586140098560/1777837107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043493826246082560/syYxrkxW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2914,
+          "following_count": 1471,
+          "like_count": 6387,
+          "listed_count": 2,
+          "media_count": 81,
+          "tweet_count": 2992
+        },
+        "url": "https://t.co/70X6nkO8V4",
+        "username": "fanwei_17",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

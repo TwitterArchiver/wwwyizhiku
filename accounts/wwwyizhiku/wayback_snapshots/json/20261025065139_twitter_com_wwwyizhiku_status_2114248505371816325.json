@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114239297247416320",
+        "3_2114239876845764608"
+      ],
+      "media_source_tweet_id": [
+        "2114240131943293383",
+        "2114240131943293383"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2114248505371816325",
+    "created_at": "2026-10-25T06:51:39.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T07:51:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114248505371816325"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1583489058214662144",
+          "start": 3,
+          "username": "dixretsa"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vJ3xx5BFrP",
+          "end": 46,
+          "expanded_url": "https://x.com/dixretsa/status/2114240131943293383/photo/1",
+          "media_key": "3_2114239297247416320",
+          "start": 23,
+          "url": "https://t.co/vJ3xx5BFrP"
+        },
+        {
+          "display_url": "pic.x.com/vJ3xx5BFrP",
+          "end": 46,
+          "expanded_url": "https://x.com/dixretsa/status/2114240131943293383/photo/1",
+          "media_key": "3_2114239876845764608",
+          "start": 23,
+          "url": "https://t.co/vJ3xx5BFrP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114248505371816325",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114239297247416320"
+      },
+      {
+        "media_key": "3_2114239876845764608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114240131943293383",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dixretsa: セイレーン擬人化 https://t.co/vJ3xx5BFrP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3225,
+        "media_key": "3_2114239297247416320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdJcGqakAAGXh4.jpg",
+        "width": 2419
+      },
+      {
+        "height": 3304,
+        "media_key": "3_2114239876845764608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdJ911bgAAdUlc.jpg",
+        "width": 2753
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114239297247416320",
+            "3_2114239876845764608"
+          ],
+          "media_source_tweet_id": [
+            "2114240131943293383",
+            "2114240131943293383"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2114248505371816325",
+        "created_at": "2026-10-25T06:51:39.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T07:51:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114248505371816325"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1583489058214662144",
+              "start": 3,
+              "username": "dixretsa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vJ3xx5BFrP",
+              "end": 46,
+              "expanded_url": "https://x.com/dixretsa/status/2114240131943293383/photo/1",
+              "media_key": "3_2114239297247416320",
+              "start": 23,
+              "url": "https://t.co/vJ3xx5BFrP"
+            },
+            {
+              "display_url": "pic.x.com/vJ3xx5BFrP",
+              "end": 46,
+              "expanded_url": "https://x.com/dixretsa/status/2114240131943293383/photo/1",
+              "media_key": "3_2114239876845764608",
+              "start": 23,
+              "url": "https://t.co/vJ3xx5BFrP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114248505371816325",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114239297247416320"
+          },
+          {
+            "media_key": "3_2114239876845764608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114240131943293383",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dixretsa: セイレーン擬人化 https://t.co/vJ3xx5BFrP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114239297247416320",
+            "3_2114239876845764608"
+          ]
+        },
+        "author_id": "1583489058214662144",
+        "conversation_id": "2114240131943293383",
+        "created_at": "2026-10-25T06:18:22.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T07:18:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114240131943293383"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vJ3xx5BFrP",
+              "end": 32,
+              "expanded_url": "https://x.com/dixretsa/status/2114240131943293383/photo/1",
+              "media_key": "3_2114239297247416320",
+              "start": 9,
+              "url": "https://t.co/vJ3xx5BFrP"
+            },
+            {
+              "display_url": "pic.x.com/vJ3xx5BFrP",
+              "end": 32,
+              "expanded_url": "https://x.com/dixretsa/status/2114240131943293383/photo/1",
+              "media_key": "3_2114239876845764608",
+              "start": 9,
+              "url": "https://t.co/vJ3xx5BFrP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114240131943293383",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114239297247416320"
+          },
+          {
+            "media_key": "3_2114239876845764608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 3544,
+          "like_count": 357,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "セイレーン擬人化 https://t.co/vJ3xx5BFrP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2114248505371816325",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 133,
+          "like_count": 1081,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 987
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-21T16:03:12.000Z",
+        "description": "Illustrator ✉️dixretsa@gmail.com / \nUnauthorized reproduction or redistribution is prohibited.\n無断転載・再配布禁止🚫",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/dixretsa",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/dixretsa",
+                "start": 0,
+                "url": "https://t.co/n2ahqi78Mz"
+              }
+            ]
+          }
+        },
+        "id": "1583489058214662144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114240131943293383",
+        "name": "Dioretsa",
+        "pinned_tweet_id": "2107101271127929313",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1583489058214662144/1791368030",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080642638810841088/WTXOFqFV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101072,
+          "following_count": 144,
+          "like_count": 173,
+          "listed_count": 396,
+          "media_count": 152,
+          "tweet_count": 281
+        },
+        "url": "https://t.co/n2ahqi78Mz",
+        "username": "dixretsa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

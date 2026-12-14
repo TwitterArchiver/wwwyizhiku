@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2127487059170578825",
+    "created_at": "2026-11-30T19:36:56.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T20:36:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127487059170578825"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1677134962024382465",
+          "start": 3,
+          "username": "MphiomegaphiM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127487059170578825",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127417239473438992",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MphiomegaphiM: 啊啊啊我终于到百fo啦谢谢你们呀！！！\n转评赞这条抽一个52！！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2127487059170578825",
+        "created_at": "2026-11-30T19:36:56.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:36:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127487059170578825"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1677134962024382465",
+              "start": 3,
+              "username": "MphiomegaphiM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127487059170578825",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127417239473438992",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MphiomegaphiM: 啊啊啊我终于到百fo啦谢谢你们呀！！！\n转评赞这条抽一个52！！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1677134962024382465",
+        "conversation_id": "2127417239473438992",
+        "created_at": "2026-11-30T14:59:30.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:59:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127417239473438992"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127417239473438992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 347,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "啊啊啊我终于到百fo啦谢谢你们呀！！！\n转评赞这条抽一个52！！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2127487059170578825",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 213,
+          "like_count": 2845,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 1910
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-07T01:59:00.000Z",
+        "description": "我是猫咪#ΦωΦ@Ma0m1pop上一世我被冻结账号，这一世我只想有个安稳的晚年\n080712大一休学中，，💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 8,
+                "username": "Ma0m1pop"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%CF%86%CF%89%C…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%CF%86%CF%89%CF%86/pub",
+                "start": 0,
+                "url": "https://t.co/Y26U8Ah43F"
+              }
+            ]
+          }
+        },
+        "id": "1677134962024382465",
+        "is_identity_verified": false,
+        "location": "第四维度",
+        "most_recent_tweet_id": "2127418973704855665",
+        "name": "猫咪#ΦωΦ",
+        "pinned_tweet_id": "2122409080988069970",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1677134962024382465/1795053902",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121568913641132032/-YOnjYEy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118,
+          "following_count": 131,
+          "like_count": 166,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 166
+        },
+        "url": "https://t.co/Y26U8Ah43F",
+        "username": "MphiomegaphiM",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

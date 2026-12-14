@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125875136582840321"
+      ],
+      "media_source_tweet_id": [
+        "2125875144551981250"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2126176752104099911",
+    "created_at": "2026-11-27T04:50:14.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T05:50:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126176752104099911"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "864260545284681728",
+          "start": 3,
+          "username": "explosionpsycho"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qK1KBCeo6h",
+          "end": 51,
+          "expanded_url": "https://x.com/explosionpsycho/status/2125875144551981250/photo/1",
+          "media_key": "3_2125875136582840321",
+          "start": 28,
+          "url": "https://t.co/qK1KBCeo6h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126176752104099911",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125875136582840321"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 80
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125875144551981250",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @explosionpsycho: 全然進まず… https://t.co/qK1KBCeo6h"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 320,
+        "media_key": "3_2125875136582840321",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCgLGDa8AEkEU4.jpg",
+        "width": 370
+      },
+      {
+        "height": 1376,
+        "media_key": "3_2125875136561926145",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCgLF-b0AEKf2z.jpg",
+        "width": 1841
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125875136582840321"
+          ],
+          "media_source_tweet_id": [
+            "2125875144551981250"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2126176752104099911",
+        "created_at": "2026-11-27T04:50:14.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T05:50:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126176752104099911"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "864260545284681728",
+              "start": 3,
+              "username": "explosionpsycho"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qK1KBCeo6h",
+              "end": 51,
+              "expanded_url": "https://x.com/explosionpsycho/status/2125875144551981250/photo/1",
+              "media_key": "3_2125875136582840321",
+              "start": 28,
+              "url": "https://t.co/qK1KBCeo6h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126176752104099911",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125875136582840321"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 80
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125875144551981250",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @explosionpsycho: 全然進まず… https://t.co/qK1KBCeo6h"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125875136582840321",
+            "3_2125875136561926145"
+          ]
+        },
+        "author_id": "864260545284681728",
+        "conversation_id": "2125875144551981250",
+        "created_at": "2026-11-26T08:51:45.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:51:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125875144551981250"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qK1KBCeo6h",
+              "end": 30,
+              "expanded_url": "https://x.com/explosionpsycho/status/2125875144551981250/photo/1",
+              "media_key": "3_2125875136582840321",
+              "start": 7,
+              "url": "https://t.co/qK1KBCeo6h"
+            },
+            {
+              "display_url": "pic.x.com/qK1KBCeo6h",
+              "end": 30,
+              "expanded_url": "https://x.com/explosionpsycho/status/2125875144551981250/photo/2",
+              "media_key": "3_2125875136561926145",
+              "start": 7,
+              "url": "https://t.co/qK1KBCeo6h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125875144551981250",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125875136582840321"
+          },
+          {
+            "media_key": "3_2125875136561926145"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 7687,
+          "like_count": 735,
+          "quote_count": 2,
+          "reply_count": 13,
+          "retweet_count": 80
+        },
+        "reply_settings": "everyone",
+        "text": "全然進まず… https://t.co/qK1KBCeo6h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2126176752104099911",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 203,
+          "like_count": 2751,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 1867
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-05-15T23:25:46.000Z",
+        "description": "イラストレーターです！オリジナルキャラクター「歯車ハサミ」さんをよく描きます ■お仕事はメール( explosion_psycho@outlook.jp )かDMまで ■描いてもらった絵→ #歯車ハサミ描いたよ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 105,
+                "start": 95,
+                "tag": "歯車ハサミ描いたよ"
+              }
+            ]
+          }
+        },
+        "id": "864260545284681728",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126099433934954665",
+        "name": "爆発電波",
+        "pinned_tweet_id": "2118911735327523047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/864260545284681728/1751276412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118379476937760768/LN0Zy4Ia_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77690,
+          "following_count": 27438,
+          "like_count": 113533,
+          "listed_count": 721,
+          "media_count": 6889,
+          "tweet_count": 36363
+        },
+        "url": "",
+        "username": "explosionpsycho",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

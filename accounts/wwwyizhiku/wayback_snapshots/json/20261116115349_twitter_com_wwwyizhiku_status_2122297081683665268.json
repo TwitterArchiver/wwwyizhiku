@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122297068261875712"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2122297081683665268",
+    "created_at": "2026-11-16T11:53:49.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T12:53:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122297081683665268"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7QtIitN0YY",
+          "end": 44,
+          "expanded_url": "https://x.com/wwwyizhiku/status/2122297081683665268/photo/1",
+          "media_key": "3_2122297068261875712",
+          "start": 21,
+          "url": "https://t.co/7QtIitN0YY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122297081683665268",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122297068261875712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "感觉好舒骚  虽然普瑞巴林只有一盒是满的 https://t.co/7QtIitN0YY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122297068261875712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPp8G2aIAAvVna.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122297068261875712"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2122297081683665268",
+        "created_at": "2026-11-16T11:53:49.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T12:53:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122297081683665268"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7QtIitN0YY",
+              "end": 44,
+              "expanded_url": "https://x.com/wwwyizhiku/status/2122297081683665268/photo/1",
+              "media_key": "3_2122297068261875712",
+              "start": 21,
+              "url": "https://t.co/7QtIitN0YY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122297081683665268",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122297068261875712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感觉好舒骚  虽然普瑞巴林只有一盒是满的 https://t.co/7QtIitN0YY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2122297081683665268",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 267,
+          "following_count": 182,
+          "like_count": 2550,
+          "listed_count": 0,
+          "media_count": 117,
+          "tweet_count": 1687
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2115058952723472569",
+    "created_at": "2026-10-27T12:32:04.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T13:32:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115058952723472569"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2111077091949387776",
+          "start": 3,
+          "username": "bk_MDMA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115058952723472569",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114956551211327967",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bk_MDMA: 我特么是真的佩服蓝神文。有这个意志力干什么都会成功的。蓝神文能不能到我体内住一段时间，瘦到我理想体重再走？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2115058952723472569",
+        "created_at": "2026-10-27T12:32:04.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T13:32:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115058952723472569"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2111077091949387776",
+              "start": 3,
+              "username": "bk_MDMA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115058952723472569",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114956551211327967",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bk_MDMA: 我特么是真的佩服蓝神文。有这个意志力干什么都会成功的。蓝神文能不能到我体内住一段时间，瘦到我理想体重再走？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2111077091949387776",
+        "conversation_id": "2114956551211327967",
+        "created_at": "2026-10-27T05:45:10.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T06:45:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114956551211327967"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114956551211327967",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 381,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我特么是真的佩服蓝神文。有这个意志力干什么都会成功的。蓝神文能不能到我体内住一段时间，瘦到我理想体重再走？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115058952723472569",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212,
+          "following_count": 141,
+          "like_count": 1289,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1126
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-16T12:51:27.000Z",
+        "description": "",
+        "id": "2111077091949387776",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2115058678839853343",
+        "name": "Sakura🍀",
+        "pinned_tweet_id": "2111084908873761008",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111077091949387776/1792156383",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111082623812710400/ihtA8vUm_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 690,
+          "like_count": 91,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 77
+        },
+        "url": "",
+        "username": "bk_MDMA",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

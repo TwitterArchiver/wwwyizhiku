@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2118738817154969784",
+    "created_at": "2026-11-06T16:14:32.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T17:14:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118738817154969784"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1832763086039896064",
+          "start": 3,
+          "username": "NanoCatfish"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118738817154969784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2044407640269439431",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NanoCatfish: 120mg美金刚用药回忆：一次极其糟糕的体验\n\n*是相对较久前所经历的事情，有些地方可能会有点失真。\n\n⚠️美金刚半衰期通常在60至80小时，代谢时间长。120mg为极高剂量，此剂量下极易导致严重后果。\n\n下午约6点左右服用美金刚12t，不久后…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1113,
+        "media_key": "3_2044407634565185536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HF8x6XJawAAE9VN.jpg",
+        "width": 896
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2118738817154969784",
+        "created_at": "2026-11-06T16:14:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T17:14:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118738817154969784"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1832763086039896064",
+              "start": 3,
+              "username": "NanoCatfish"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118738817154969784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2044407640269439431",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NanoCatfish: 120mg美金刚用药回忆：一次极其糟糕的体验\n\n*是相对较久前所经历的事情，有些地方可能会有点失真。\n\n⚠️美金刚半衰期通常在60至80小时，代谢时间长。120mg为极高剂量，此剂量下极易导致严重后果。\n\n下午约6点左右服用美金刚12t，不久后…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2044407634565185536"
+          ]
+        },
+        "author_id": "1832763086039896064",
+        "conversation_id": "2044407640269439431",
+        "created_at": "2026-04-15T13:28:59.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-04-15T14:28:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2044407640269439431"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0uTT0v1HTN",
+              "end": 153,
+              "expanded_url": "https://x.com/caliE694030/status/2044407640269439431/photo/1",
+              "media_key": "3_2044407634565185536",
+              "start": 130,
+              "url": "https://t.co/0uTT0v1HTN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2044407640269439431",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2044407634565185536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "120mg美金刚用药回忆：一次极其糟糕的体验\n\n*是相对较久前所经历的事情，有些地方可能会有点失真。\n\n⚠️美金刚半衰期通常在60至80小时，代谢时间长。120mg为极高剂量，此剂量下极易导致严重后果。\n\n下午约6点左右服用美金刚12t，不久后感到困倦睡下。\n\n半夜有几次醒来，印象较深的大概是次日凌晨2点的一次，感到身体很飘、定位不准，而且还摔了一下。这种身体的飘感躁动，很不自由，我无法决定我要在什么地方停下，无法准确控制自己的活动。\n\n当我睡醒的时候（约次日上午7点左右），我感觉头晕，非常剧烈的头晕，伴随着恶心而来。我找到我的手机，判断是否要硬撑。简单思考后发现硬撑是几乎不可能的，决定前往医院急诊。这种伴随着恶心感的晕实在太难受了，而且我根本无法准确控制我自己。\n\n我对身体的控制、我的认知水平…… 全部出现了很大问题。移动容易撞到东西，打字无法精准选择字词字母，思考能力大幅下降……\n\n在去医院的路上，我吐了好几次。共济失调非常严重，在头晕的状态下，无法自己一个人走路。到医院我被放在移动床上，然后是询问、一系列检查，随后住院治疗。由于距离服药过长，没有进行洗胃，这算好事？\n\n在医院治疗约一天后选择出院。\n\n之后大概过了5天，美金刚造成的精神效果才基本褪去。而且我使用了维生素C和能酸化尿液的食物（酸性的尿液能加速美金刚代谢）。这5天内，几乎是躺着度过的，坐着站着很快会感到头晕。虽然躺着的体感也没有多好，但至少挺安全？而且不敢快走或者跑，很容易撞到或者摔倒。\n\n这大概就是我120mg美金刚的经历。\n\n除了严重的头晕和认知瘫痪，它无法提供任何有价值的体验，甚至会让你丧失与人正常交流的能力。对我而言，美金刚的滥用收益是绝对的负数。永远不会再碰。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 2727,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "120mg美金刚用药回忆：一次极其糟糕的体验\n\n*是相对较久前所经历的事情，有些地方可能会有点失真。\n\n⚠️美金刚半衰期通常在60至80小时，代谢时间长。120mg为极高剂量，此剂量下极易导致严重后果。\n\n下午约6点左右服用美金刚12t，不久后感到困倦睡下。 https://t.co/0uTT0v1HTN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118738817154969784",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 170,
+          "like_count": 2101,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1451
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-08T12:51:34.000Z",
+        "description": "自由、平等、博爱 | 无性别认同 & 泛性恋🏳️‍⚧️🏳️‍🌈 | 多边关系认同\n\n❤️: @smiroyama\nNano π (副账号) : @Nano_Catfish\n\n其它内容正在修复中…",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 46,
+                "username": "smiroyama"
+              },
+              {
+                "end": 85,
+                "start": 72,
+                "username": "Nano_Catfish"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "reddit.com/u/NanoCatfish/…",
+                "end": 23,
+                "expanded_url": "https://www.reddit.com/u/NanoCatfish/s/E8HefyTo5W",
+                "start": 0,
+                "url": "https://t.co/7EkeuW80p7"
+              }
+            ]
+          }
+        },
+        "id": "1832763086039896064",
+        "is_identity_verified": false,
+        "location": "🍀四叶草园🍀",
+        "most_recent_tweet_id": "2118713153957810300",
+        "name": "🍀Nano Catfish🐟🐟🐟",
+        "pinned_tweet_id": "1985858852060070241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1832763086039896064/1765570075",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111275417789497344/0tU15r2__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 427,
+          "following_count": 340,
+          "like_count": 8163,
+          "listed_count": 1,
+          "media_count": 80,
+          "tweet_count": 1989
+        },
+        "url": "https://t.co/7EkeuW80p7",
+        "username": "NanoCatfish",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

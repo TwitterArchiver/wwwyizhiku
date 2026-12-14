@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2130066033021235217",
+    "created_at": "2026-12-07T22:24:51.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T23:24:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130066033021235217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2129982810874425344",
+          "start": 3,
+          "username": "HimenoNanajfl5_"
+        },
+        {
+          "end": 53,
+          "id": "2108201065019789312",
+          "start": 41,
+          "username": "hujisheng05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130066033021235217",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129992193343705116",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HimenoNanajfl5_: 大家好我是菜菜，我又又又坠机了，我的大号@hujisheng05 被恶意冻结 请帮我转转寻回互关 以及我在申诉💖🥹🥹🤲💖\n\n感谢槲寄生老师提供的账号 我依旧夺舍！\n这条转抽两个13.14🧧，一个价值30r的大头（画风见p4），谢谢！！…"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [hujisheng05].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "hujisheng05",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "hujisheng05"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 41024,
+        "height": 720,
+        "media_key": "13_2129992036409643008",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129992036409643008/img/qUEy5scEQ4NY-czx.jpg",
+        "public_metrics": {
+          "view_count": 737
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129992036409643008/vid/avc1/480x270/DmA_a-0yxcAn_aBu.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129992036409643008/vid/avc1/640x360/PERvL_TMdNeKX3qH.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129992036409643008/vid/avc1/1280x720/PaYUFdvBQT4-Vsmx.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129992036409643008/pl/8jNafOdIkbQrVpJ_.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2129992144077328384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9AkeIaEAAaoN8.jpg",
+        "width": 2304
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2129992162377166848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9AliTbcAARJhd.jpg",
+        "width": 1500
+      },
+      {
+        "height": 917,
+        "media_key": "3_2129992176146972672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9AmVmaAAAAtER.jpg",
+        "width": 1023
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2130066033021235217",
+        "created_at": "2026-12-07T22:24:51.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T23:24:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130066033021235217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2129982810874425344",
+              "start": 3,
+              "username": "HimenoNanajfl5_"
+            },
+            {
+              "end": 53,
+              "id": "2108201065019789312",
+              "start": 41,
+              "username": "hujisheng05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130066033021235217",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129992193343705116",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HimenoNanajfl5_: 大家好我是菜菜，我又又又坠机了，我的大号@hujisheng05 被恶意冻结 请帮我转转寻回互关 以及我在申诉💖🥹🥹🤲💖\n\n感谢槲寄生老师提供的账号 我依旧夺舍！\n这条转抽两个13.14🧧，一个价值30r的大头（画风见p4），谢谢！！…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129992036409643008",
+            "3_2129992144077328384",
+            "3_2129992162377166848",
+            "3_2129992176146972672"
+          ]
+        },
+        "author_id": "2129982810874425344",
+        "conversation_id": "2129992193343705116",
+        "created_at": "2026-12-07T17:31:26.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T18:31:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129992193343705116"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 32,
+              "id": "2108201065019789312",
+              "start": 20,
+              "username": "hujisheng05"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/muwfMbM8Qo",
+              "end": 160,
+              "expanded_url": "https://x.com/HimenoNanajfl5_/status/2129992193343705116/video/1",
+              "media_key": "13_2129992036409643008",
+              "start": 137,
+              "url": "https://t.co/muwfMbM8Qo"
+            },
+            {
+              "display_url": "pic.x.com/muwfMbM8Qo",
+              "end": 160,
+              "expanded_url": "https://x.com/HimenoNanajfl5_/status/2129992193343705116/photo/2",
+              "media_key": "3_2129992144077328384",
+              "start": 137,
+              "url": "https://t.co/muwfMbM8Qo"
+            },
+            {
+              "display_url": "pic.x.com/muwfMbM8Qo",
+              "end": 160,
+              "expanded_url": "https://x.com/HimenoNanajfl5_/status/2129992193343705116/photo/3",
+              "media_key": "3_2129992162377166848",
+              "start": 137,
+              "url": "https://t.co/muwfMbM8Qo"
+            },
+            {
+              "display_url": "pic.x.com/muwfMbM8Qo",
+              "end": 160,
+              "expanded_url": "https://x.com/HimenoNanajfl5_/status/2129992193343705116/photo/4",
+              "media_key": "3_2129992176146972672",
+              "start": 137,
+              "url": "https://t.co/muwfMbM8Qo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129992193343705116",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129992036409643008"
+          },
+          {
+            "media_key": "3_2129992144077328384"
+          },
+          {
+            "media_key": "3_2129992162377166848"
+          },
+          {
+            "media_key": "3_2129992176146972672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1336,
+          "like_count": 61,
+          "quote_count": 1,
+          "reply_count": 19,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "大家好我是菜菜，我又又又坠机了，我的大号@hujisheng05 被恶意冻结 请帮我转转寻回互关 以及我在申诉💖🥹🥹🤲💖\n\n感谢槲寄生老师提供的账号 我依旧夺舍！\n这条转抽两个13.14🧧，一个价值30r的大头（画风见p4），谢谢！！\n请助我寻回互关！请祝我申诉成功！！！ https://t.co/muwfMbM8Qo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2130066033021235217",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 222,
+          "like_count": 2966,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 2011
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-07T16:56:18.000Z",
+        "description": "我是菜菜，大号@hujisheng05 坠机申诉中｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜阿普仙人｜感谢相遇感谢认识💖",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 7,
+                "username": "hujisheng05"
+              }
+            ]
+          }
+        },
+        "id": "2129982810874425344",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2130025004452733354",
+        "name": "菜菜警官7.0",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2129982810874425344/1796663456",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129987029102628864/58Bl9aXJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71,
+          "following_count": 38,
+          "like_count": 41,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "HimenoNanajfl5_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

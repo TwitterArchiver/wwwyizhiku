@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113711666886004736",
+        "3_2113711687329107968",
+        "3_2113711701275062272"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2113711713413378552",
+    "created_at": "2026-10-23T19:18:37.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T20:18:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113711713413378552"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/nPpmShfSoz",
+          "end": 42,
+          "expanded_url": "https://x.com/wwwyizhiku/status/2113711713413378552/photo/1",
+          "media_key": "3_2113711666886004736",
+          "start": 19,
+          "url": "https://t.co/nPpmShfSoz"
+        },
+        {
+          "display_url": "pic.x.com/nPpmShfSoz",
+          "end": 42,
+          "expanded_url": "https://x.com/wwwyizhiku/status/2113711713413378552/photo/1",
+          "media_key": "3_2113711687329107968",
+          "start": 19,
+          "url": "https://t.co/nPpmShfSoz"
+        },
+        {
+          "display_url": "pic.x.com/nPpmShfSoz",
+          "end": 42,
+          "expanded_url": "https://x.com/wwwyizhiku/status/2113711713413378552/photo/1",
+          "media_key": "3_2113711701275062272",
+          "start": 19,
+          "url": "https://t.co/nPpmShfSoz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113711713413378552",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113711666886004736"
+      },
+      {
+        "media_key": "3_2113711687329107968"
+      },
+      {
+        "media_key": "3_2113711701275062272"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "老子笑得想死了这个极品s怎么是猫小子 https://t.co/nPpmShfSoz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3217,
+        "media_key": "3_2113711666886004736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVpj-ZW0AAnekK.jpg",
+        "width": 1843
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2113711687329107968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVplKjX0AAAmUI.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2113711701275062272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVpl-gWMAAhveU.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113711666886004736",
+            "3_2113711687329107968",
+            "3_2113711701275062272"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113711713413378552",
+        "created_at": "2026-10-23T19:18:37.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T20:18:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113711713413378552"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nPpmShfSoz",
+              "end": 42,
+              "expanded_url": "https://x.com/wwwyizhiku/status/2113711713413378552/photo/1",
+              "media_key": "3_2113711666886004736",
+              "start": 19,
+              "url": "https://t.co/nPpmShfSoz"
+            },
+            {
+              "display_url": "pic.x.com/nPpmShfSoz",
+              "end": 42,
+              "expanded_url": "https://x.com/wwwyizhiku/status/2113711713413378552/photo/1",
+              "media_key": "3_2113711687329107968",
+              "start": 19,
+              "url": "https://t.co/nPpmShfSoz"
+            },
+            {
+              "display_url": "pic.x.com/nPpmShfSoz",
+              "end": 42,
+              "expanded_url": "https://x.com/wwwyizhiku/status/2113711713413378552/photo/1",
+              "media_key": "3_2113711701275062272",
+              "start": 19,
+              "url": "https://t.co/nPpmShfSoz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113711713413378552",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113711666886004736"
+          },
+          {
+            "media_key": "3_2113711687329107968"
+          },
+          {
+            "media_key": "3_2113711701275062272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "老子笑得想死了这个极品s怎么是猫小子 https://t.co/nPpmShfSoz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2113711713413378552",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 199,
+          "following_count": 126,
+          "like_count": 952,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 891
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

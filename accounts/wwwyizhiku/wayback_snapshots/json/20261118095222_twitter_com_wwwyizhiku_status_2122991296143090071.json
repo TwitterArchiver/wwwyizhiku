@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2122991296143090071",
+    "created_at": "2026-11-18T09:52:22.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T10:52:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122991296143090071"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1947259806009659392",
+          "start": 3,
+          "username": "imat3pain_9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122991296143090071",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 49
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122519115462304070",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @imat3pain_9: 我再说一遍，我没有卖惨发负能量，这只是我的日常"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2122991296143090071",
+        "created_at": "2026-11-18T09:52:22.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:52:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122991296143090071"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1947259806009659392",
+              "start": 3,
+              "username": "imat3pain_9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122991296143090071",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 49
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122519115462304070",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @imat3pain_9: 我再说一遍，我没有卖惨发负能量，这只是我的日常"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1947259806009659392",
+        "conversation_id": "2122519115462304070",
+        "created_at": "2026-11-17T02:36:06.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:36:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122519115462304070"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122519115462304070",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6925,
+          "like_count": 241,
+          "quote_count": 2,
+          "reply_count": 7,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "我再说一遍，我没有卖惨发负能量，这只是我的日常"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2122991296143090071",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 272,
+          "following_count": 192,
+          "like_count": 2634,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 1752
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-21T11:38:25.000Z",
+        "description": "精力低不闲聊 喜欢发牢骚 素质低智商低但是个好人\n我是一个网蛆，我没人陪，我是一个网蛆，我没人倾诉，我是一个网蛆，我没人关心，我是一个网蛆，我没人在乎",
+        "id": "1947259806009659392",
+        "is_identity_verified": false,
+        "location": "熊喵喵",
+        "most_recent_tweet_id": "2122986136935317637",
+        "name": "4evertoyou_8964",
+        "pinned_tweet_id": "2113318479705071663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947259806009659392/1792044180",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112239273596325888/X2AZcQ-t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 730,
+          "following_count": 22,
+          "like_count": 3442,
+          "listed_count": 1,
+          "media_count": 167,
+          "tweet_count": 1702
+        },
+        "url": "",
+        "username": "imat3pain_9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

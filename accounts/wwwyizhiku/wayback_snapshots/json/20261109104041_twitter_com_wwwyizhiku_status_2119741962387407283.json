@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119723007992377345",
+        "3_2119723007983951872"
+      ],
+      "media_source_tweet_id": [
+        "2119723029823705402",
+        "2119723029823705402"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2119741962387407283",
+    "created_at": "2026-11-09T10:40:41.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T11:40:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119741962387407283"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1919090536180600832",
+          "start": 3,
+          "username": "dokigirlluv"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PGAgPY6L1O",
+          "end": 123,
+          "expanded_url": "https://x.com/dokigirlluv/status/2119723029823705402/photo/1",
+          "media_key": "3_2119723007992377345",
+          "start": 100,
+          "url": "https://t.co/PGAgPY6L1O"
+        },
+        {
+          "display_url": "pic.x.com/PGAgPY6L1O",
+          "end": 123,
+          "expanded_url": "https://x.com/dokigirlluv/status/2119723029823705402/photo/1",
+          "media_key": "3_2119723007983951872",
+          "start": 100,
+          "url": "https://t.co/PGAgPY6L1O"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119741962387407283",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119723007992377345"
+      },
+      {
+        "media_key": "3_2119723007983951872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119723029823705402",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dokigirlluv: 我从不乱交 除了和吉他张照片传播出来 我谈过的那几个男友 如果他们因为我感染梅毒了绝对会曝光出来 但是就这个俄罗斯男的感染了梅毒 还怪到我身上 还好我只操过他的屁股 https://t.co/PGAgPY6L1O"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119723007992377345",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrE2FGbsAEnIJL.jpg",
+        "width": 944
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2119723007983951872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrE2FEbIAAJST-.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119723007992377345",
+            "3_2119723007983951872"
+          ],
+          "media_source_tweet_id": [
+            "2119723029823705402",
+            "2119723029823705402"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2119741962387407283",
+        "created_at": "2026-11-09T10:40:41.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:40:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119741962387407283"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1919090536180600832",
+              "start": 3,
+              "username": "dokigirlluv"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PGAgPY6L1O",
+              "end": 123,
+              "expanded_url": "https://x.com/dokigirlluv/status/2119723029823705402/photo/1",
+              "media_key": "3_2119723007992377345",
+              "start": 100,
+              "url": "https://t.co/PGAgPY6L1O"
+            },
+            {
+              "display_url": "pic.x.com/PGAgPY6L1O",
+              "end": 123,
+              "expanded_url": "https://x.com/dokigirlluv/status/2119723029823705402/photo/1",
+              "media_key": "3_2119723007983951872",
+              "start": 100,
+              "url": "https://t.co/PGAgPY6L1O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119741962387407283",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119723007992377345"
+          },
+          {
+            "media_key": "3_2119723007983951872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119723029823705402",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dokigirlluv: 我从不乱交 除了和吉他张照片传播出来 我谈过的那几个男友 如果他们因为我感染梅毒了绝对会曝光出来 但是就这个俄罗斯男的感染了梅毒 还怪到我身上 还好我只操过他的屁股 https://t.co/PGAgPY6L1O"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119723007992377345",
+            "3_2119723007983951872"
+          ]
+        },
+        "author_id": "1919090536180600832",
+        "conversation_id": "2119723029823705402",
+        "created_at": "2026-11-09T09:25:27.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:25:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119723029823705402"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PGAgPY6L1O",
+              "end": 106,
+              "expanded_url": "https://x.com/dokigirlluv/status/2119723029823705402/photo/1",
+              "media_key": "3_2119723007992377345",
+              "start": 83,
+              "url": "https://t.co/PGAgPY6L1O"
+            },
+            {
+              "display_url": "pic.x.com/PGAgPY6L1O",
+              "end": 106,
+              "expanded_url": "https://x.com/dokigirlluv/status/2119723029823705402/photo/1",
+              "media_key": "3_2119723007983951872",
+              "start": 83,
+              "url": "https://t.co/PGAgPY6L1O"
+            },
+            {
+              "display_url": "x.com/ro8gqxegse6683…",
+              "end": 130,
+              "expanded_url": "https://twitter.com/ro8gqxegse66839/status/2119669704646344956",
+              "start": 107,
+              "url": "https://t.co/GOfvr90y8I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119723029823705402",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119723007992377345"
+          },
+          {
+            "media_key": "3_2119723007983951872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1917,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119669704646344956",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我从不乱交 除了和吉他张照片传播出来 我谈过的那几个男友 如果他们因为我感染梅毒了绝对会曝光出来 但是就这个俄罗斯男的感染了梅毒 还怪到我身上 还好我只操过他的屁股 https://t.co/PGAgPY6L1O https://t.co/GOfvr90y8I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2119741962387407283",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 168,
+          "like_count": 2296,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1517
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-04T18:03:42.000Z",
+        "description": "doki girl https://t.co/k2PgJQzyvq\n好友位199 购买请私信我",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/sophiasssophia1",
+                "end": 33,
+                "expanded_url": "https://t.me/sophiasssophia1",
+                "start": 10,
+                "url": "https://t.co/k2PgJQzyvq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/sophia1jia?stk…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/sophia1jia?stkn=MXdyYjB5a3NwaGhraQ%3D%3D&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/oLYXCywCmM"
+              }
+            ]
+          }
+        },
+        "id": "1919090536180600832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119725953249431959",
+        "name": "Sophia",
+        "pinned_tweet_id": "2115478688796188760",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1919090536180600832/1781032386",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114051483079774208/L1yOrcWL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25304,
+          "following_count": 41,
+          "like_count": 2003,
+          "listed_count": 6,
+          "media_count": 281,
+          "tweet_count": 738
+        },
+        "url": "https://t.co/oLYXCywCmM",
+        "username": "dokigirlluv",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

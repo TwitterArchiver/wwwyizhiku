@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2122193725015081367",
+    "created_at": "2026-11-16T05:03:07.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T06:03:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122193725015081367"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1862615992456626177",
+          "start": 3,
+          "username": "lxvrze"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122193725015081367",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1911
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121798298789122404",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lxvrze: les troubles de la mémoire à cause de la dépression ont en parle tres peu mais pitié c horrible"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2122193725015081367",
+        "created_at": "2026-11-16T05:03:07.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T06:03:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122193725015081367"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1862615992456626177",
+              "start": 3,
+              "username": "lxvrze"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122193725015081367",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1911
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121798298789122404",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lxvrze: les troubles de la mémoire à cause de la dépression ont en parle tres peu mais pitié c horrible"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1862615992456626177",
+        "conversation_id": "2121798298789122404",
+        "created_at": "2026-11-15T02:51:50.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:51:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121798298789122404"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121798298789122404",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 648,
+          "impression_count": 183167,
+          "like_count": 12249,
+          "quote_count": 132,
+          "reply_count": 80,
+          "retweet_count": 1911
+        },
+        "reply_settings": "everyone",
+        "text": "les troubles de la mémoire à cause de la dépression ont en parle tres peu mais pitié c horrible"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2122193725015081367",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 181,
+          "like_count": 2541,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 1672
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-29T21:54:07.000Z",
+        "description": "directed by idiots & cortis\nboom\n19y",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "open.spotify.com/track/7mykoq6R…",
+                "end": 23,
+                "expanded_url": "https://open.spotify.com/track/7mykoq6R3BArsSpNDjFQTm?si=niGpKZBtT6---eo2Tc4zRQ&utm_source=copy-link",
+                "start": 0,
+                "url": "https://t.co/RoKggRLGAv"
+              }
+            ]
+          }
+        },
+        "id": "1862615992456626177",
+        "is_identity_verified": false,
+        "location": " habiba ",
+        "most_recent_tweet_id": "2122190332003856533",
+        "name": "lize ⋆˚࿔",
+        "pinned_tweet_id": "2120830535693967844",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1862615992456626177/1793854474",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122172837758631936/1AnBR59u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 404,
+          "following_count": 165,
+          "like_count": 926,
+          "listed_count": 2,
+          "media_count": 127,
+          "tweet_count": 2212
+        },
+        "url": "https://t.co/RoKggRLGAv",
+        "username": "lxvrze",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

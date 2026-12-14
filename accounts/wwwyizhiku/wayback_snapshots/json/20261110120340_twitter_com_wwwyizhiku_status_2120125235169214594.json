@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119976480579125248"
+      ],
+      "media_source_tweet_id": [
+        "2119976487176855922"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2120125235169214594",
+    "created_at": "2026-11-10T12:03:40.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T13:03:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120125235169214594"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 19,
+          "tag": "アザラシ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1936732881591934977",
+          "start": 3,
+          "username": "Hanarabi_0001"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/f3m7WLtwoB",
+          "end": 48,
+          "expanded_url": "https://x.com/Hanarabi_0001/status/2119976487176855922/photo/1",
+          "media_key": "3_2119976480579125248",
+          "start": 25,
+          "url": "https://t.co/f3m7WLtwoB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120125235169214594",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2119976480579125248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4171
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119976487176855922",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Hanarabi_0001: #アザラシ https://t.co/f3m7WLtwoB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119976480579125248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWurYIEaAAAK85j.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119976480579125248"
+          ],
+          "media_source_tweet_id": [
+            "2119976487176855922"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2120125235169214594",
+        "created_at": "2026-11-10T12:03:40.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:03:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120125235169214594"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 19,
+              "tag": "アザラシ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1936732881591934977",
+              "start": 3,
+              "username": "Hanarabi_0001"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/f3m7WLtwoB",
+              "end": 48,
+              "expanded_url": "https://x.com/Hanarabi_0001/status/2119976487176855922/photo/1",
+              "media_key": "3_2119976480579125248",
+              "start": 25,
+              "url": "https://t.co/f3m7WLtwoB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120125235169214594",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2119976480579125248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4171
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119976487176855922",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Hanarabi_0001: #アザラシ https://t.co/f3m7WLtwoB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119976480579125248"
+          ]
+        },
+        "author_id": "1936732881591934977",
+        "conversation_id": "2119976487176855922",
+        "created_at": "2026-11-10T02:12:36.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T03:12:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119976487176855922"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "アザラシ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/f3m7WLtwoB",
+              "end": 29,
+              "expanded_url": "https://x.com/Hanarabi_0001/status/2119976487176855922/photo/1",
+              "media_key": "3_2119976480579125248",
+              "start": 6,
+              "url": "https://t.co/f3m7WLtwoB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119976487176855922",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2119976480579125248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1773,
+          "impression_count": 443206,
+          "like_count": 22234,
+          "quote_count": 165,
+          "reply_count": 8,
+          "retweet_count": 4171
+        },
+        "reply_settings": "everyone",
+        "text": "#アザラシ https://t.co/f3m7WLtwoB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2120125235169214594",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 255,
+          "following_count": 167,
+          "like_count": 2361,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1546
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-22T10:28:04.000Z",
+        "description": "🦭あざらしがいっぱい☀️\nLINEスタンプ🔗https://t.co/JhIutX8Fs4\nご連絡はDMまで✉️",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "line.me/S/sticker/3165…",
+                "end": 45,
+                "expanded_url": "https://line.me/S/sticker/31659427/?lang=ja&utm_source=gnsh_stickerDetail",
+                "start": 22,
+                "url": "https://t.co/JhIutX8Fs4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/hanarabi_accou…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/hanarabi_account?cplk=MXJ6MjZsbXJ3NHkxYQ%3D%3D&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/kPbWvlzfFm"
+              }
+            ]
+          }
+        },
+        "id": "1936732881591934977",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120082828159521167",
+        "name": "ハナラビ",
+        "pinned_tweet_id": "2112863420672520283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1936732881591934977/1791821138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099372877485350913/45FJcaMf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1574,
+          "following_count": 1,
+          "like_count": 277,
+          "listed_count": 7,
+          "media_count": 54,
+          "tweet_count": 66
+        },
+        "url": "https://t.co/kPbWvlzfFm",
+        "username": "Hanarabi_0001",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

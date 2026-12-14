@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2124424361566454070",
+    "created_at": "2026-11-22T08:46:52.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T09:46:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124424361566454070"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1908485213325582337",
+          "start": 3,
+          "username": "jiu061900"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124424361566454070",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124111637989015979",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jiu061900: 早知道不改花刀了 现在留增生了 进厂都没人要我 早知道光od了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2124424361566454070",
+        "created_at": "2026-11-22T08:46:52.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T09:46:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124424361566454070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1908485213325582337",
+              "start": 3,
+              "username": "jiu061900"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124424361566454070",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124111637989015979",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jiu061900: 早知道不改花刀了 现在留增生了 进厂都没人要我 早知道光od了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908485213325582337",
+        "conversation_id": "2124111637989015979",
+        "created_at": "2026-11-21T12:04:13.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:04:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124111637989015979"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124111637989015979",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 10837,
+          "like_count": 261,
+          "quote_count": 1,
+          "reply_count": 17,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "早知道不改花刀了 现在留增生了 进厂都没人要我 早知道光od了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2124424361566454070",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 274,
+          "following_count": 195,
+          "like_count": 2707,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 1816
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T11:41:57.000Z",
+        "description": "查成分互fo喵 只回同类\n非健全 💊🩸infp-t  bsd太宰爱情向梦女、超天酱亲情向梦女 不拒一切  合法用药 遵医嘱 不卖药 没有渠道  TG: https://t.co/jmb8UOcow1 偶尔发梦向♡主页均是稿件",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/jiu0619w",
+                "end": 99,
+                "expanded_url": "http://t.me/jiu0619w",
+                "start": 76,
+                "url": "https://t.co/jmb8UOcow1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiu061900",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiu061900",
+                "start": 0,
+                "url": "https://t.co/7G8XTrbvFX"
+              }
+            ]
+          }
+        },
+        "id": "1908485213325582337",
+        "is_identity_verified": false,
+        "location": "普瑞巴林星球",
+        "most_recent_tweet_id": "2124355818594476302",
+        "name": "鸠",
+        "pinned_tweet_id": "2123841240991224312",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908485213325582337/1793423334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122571373142790144/eVOIMamN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 491,
+          "following_count": 438,
+          "like_count": 2470,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 569
+        },
+        "url": "https://t.co/7G8XTrbvFX",
+        "username": "jiu061900",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

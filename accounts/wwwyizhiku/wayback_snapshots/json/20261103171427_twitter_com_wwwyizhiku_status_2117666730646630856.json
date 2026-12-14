@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117666730646630856",
+    "created_at": "2026-11-03T17:14:27.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T18:14:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117666730646630856"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/seailover_/sta…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/seailover_/status/2117618263223902687",
+          "start": 6,
+          "url": "https://t.co/AmEnuXcSdx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117666730646630856",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117618263223902687",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "aww…. https://t.co/AmEnuXcSdx"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 81548,
+        "height": 1280,
+        "media_key": "13_2117618106650546176",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117618106650546176/img/nWS6k_EEm5skcl1t.jpg",
+        "public_metrics": {
+          "view_count": 3286
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117618106650546176/vid/avc1/320x568/oRdjk0W29IercAJA.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117618106650546176/vid/avc1/480x852/JCgJyWJWYSHBpf46.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117618106650546176/vid/avc1/720x1280/IwXifTxrQjt_er4V.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117618106650546176/pl/nY4klBJiNfXy6AAV.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117666730646630856",
+        "created_at": "2026-11-03T17:14:27.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:14:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117666730646630856"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/seailover_/sta…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/seailover_/status/2117618263223902687",
+              "start": 6,
+              "url": "https://t.co/AmEnuXcSdx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117666730646630856",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117618263223902687",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "aww…. https://t.co/AmEnuXcSdx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117618106650546176"
+          ]
+        },
+        "author_id": "2020883638842204160",
+        "conversation_id": "2117618263223902687",
+        "created_at": "2026-11-03T14:01:52.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T15:01:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117618263223902687"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oHrPqh8xWk",
+              "end": 23,
+              "expanded_url": "https://x.com/SeaILover_/status/2117618263223902687/video/1",
+              "media_key": "13_2117618106650546176",
+              "start": 0,
+              "url": "https://t.co/oHrPqh8xWk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117618263223902687",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2117618106650546176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 185,
+          "impression_count": 9535,
+          "like_count": 1311,
+          "quote_count": 8,
+          "reply_count": 1,
+          "retweet_count": 176
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/oHrPqh8xWk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117666730646630856",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 162,
+          "like_count": 1820,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 1337
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-09T15:33:11.000Z",
+        "description": "Evil mechanophilic pussysexual faggot \nNonsharing @ErikaFrantzve yume\nSelective sharing @Alice_Weidel yume",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 50,
+                "username": "ErikaFrantzve"
+              },
+              {
+                "end": 101,
+                "start": 88,
+                "username": "Alice_Weidel"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sealmaxxxing.straw.page",
+                "end": 23,
+                "expanded_url": "https://sealmaxxxing.straw.page",
+                "start": 0,
+                "url": "https://t.co/woh5KA68wt"
+              }
+            ]
+          }
+        },
+        "id": "2020883638842204160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117634411101557176",
+        "name": "Erika’s Evil Lesbian",
+        "pinned_tweet_id": "2102491248137224429",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020883638842204160/1792880097",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116880133533384704/X5UWFmZy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 382,
+          "following_count": 319,
+          "like_count": 23002,
+          "listed_count": 6,
+          "media_count": 330,
+          "tweet_count": 3513
+        },
+        "url": "https://t.co/woh5KA68wt",
+        "username": "SeaILover_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

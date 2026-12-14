@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117647951128633344"
+      ],
+      "media_source_tweet_id": [
+        "2117647963392778591"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117840038340014382",
+    "created_at": "2026-11-04T04:43:07.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T05:43:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117840038340014382"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1256153213293608961",
+          "start": 3,
+          "username": "NNby123"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GkqxgpeQHf",
+          "end": 42,
+          "expanded_url": "https://x.com/NNby123/status/2117647963392778591/video/1",
+          "media_key": "13_2117647951128633344",
+          "start": 19,
+          "url": "https://t.co/GkqxgpeQHf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117840038340014382",
+    "lang": "in",
+    "media_metadata": [
+      {
+        "media_key": "13_2117647951128633344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2950
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117647963392778591",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NNby123: Usagi https://t.co/GkqxgpeQHf"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10215,
+        "height": 720,
+        "media_key": "13_2117647951128633344",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117647951128633344/img/OHuTCAvWoMiPsmt9.jpg",
+        "public_metrics": {
+          "view_count": 56164
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117647951128633344/vid/avc1/320x320/Rq83IpxVs6yHza8Y.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117647951128633344/vid/avc1/540x540/0Gly2jV_GVQ9nBjX.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117647951128633344/vid/avc1/720x720/n_p6ZzzZ_3M7umi4.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117647951128633344/pl/6w67wa52oeBSOA2U.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117647951128633344"
+          ],
+          "media_source_tweet_id": [
+            "2117647963392778591"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117840038340014382",
+        "created_at": "2026-11-04T04:43:07.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:43:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117840038340014382"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1256153213293608961",
+              "start": 3,
+              "username": "NNby123"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GkqxgpeQHf",
+              "end": 42,
+              "expanded_url": "https://x.com/NNby123/status/2117647963392778591/video/1",
+              "media_key": "13_2117647951128633344",
+              "start": 19,
+              "url": "https://t.co/GkqxgpeQHf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117840038340014382",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "13_2117647951128633344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2950
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117647963392778591",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NNby123: Usagi https://t.co/GkqxgpeQHf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117647951128633344"
+          ]
+        },
+        "author_id": "1256153213293608961",
+        "conversation_id": "2117647963392778591",
+        "created_at": "2026-11-03T15:59:53.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T16:59:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117647963392778591"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GkqxgpeQHf",
+              "end": 29,
+              "expanded_url": "https://x.com/NNby123/status/2117647963392778591/video/1",
+              "media_key": "13_2117647951128633344",
+              "start": 6,
+              "url": "https://t.co/GkqxgpeQHf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117647963392778591",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "13_2117647951128633344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1936,
+          "impression_count": 152845,
+          "like_count": 12700,
+          "quote_count": 57,
+          "reply_count": 12,
+          "retweet_count": 2950
+        },
+        "reply_settings": "everyone",
+        "text": "Usagi https://t.co/GkqxgpeQHf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117840038340014382",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 164,
+          "like_count": 1840,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 1342
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-01T09:27:27.000Z",
+        "description": "🇻🇳/20+/ Multi fandom/ my life my rules/ Block button is free/not reccomend to follow me i got no shit/ im a freaky ass",
+        "id": "1256153213293608961",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117730662707032451",
+        "name": "NNby 👻",
+        "pinned_tweet_id": "1631975200073080832",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1256153213293608961/1791701471",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109175086716694528/pUxK7o8F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2164,
+          "following_count": 498,
+          "like_count": 24440,
+          "listed_count": 2,
+          "media_count": 265,
+          "tweet_count": 12191
+        },
+        "url": "",
+        "username": "NNby123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

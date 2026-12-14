@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2129096687004356646",
+    "created_at": "2026-12-05T06:13:01.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T07:13:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129096687004356646"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1665957501085581313",
+          "start": 3,
+          "username": "zhangjiaming5r"
+        },
+        {
+          "end": 87,
+          "id": "1720665183188922368",
+          "start": 82,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129096687004356646",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 31
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128952974013776180",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zhangjiaming5r: 1000fo预热，一键三连开奖🎁\n一等奖:一盒普瑞巴林\n二等奖:一盒愈美片\n三等奖:三个5r\n点赞转发评论，12.9日开奖，@Grok机器人抽。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2129096687004356646",
+        "created_at": "2026-12-05T06:13:01.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T07:13:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129096687004356646"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1665957501085581313",
+              "start": 3,
+              "username": "zhangjiaming5r"
+            },
+            {
+              "end": 87,
+              "id": "1720665183188922368",
+              "start": 82,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129096687004356646",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128952974013776180",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zhangjiaming5r: 1000fo预热，一键三连开奖🎁\n一等奖:一盒普瑞巴林\n二等奖:一盒愈美片\n三等奖:三个5r\n点赞转发评论，12.9日开奖，@Grok机器人抽。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1665957501085581313",
+        "conversation_id": "2128952974013776180",
+        "created_at": "2026-12-04T20:41:57.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T21:41:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128952974013776180"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 67,
+              "id": "1720665183188922368",
+              "start": 62,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128952974013776180",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 831,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 34,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "1000fo预热，一键三连开奖🎁\n一等奖:一盒普瑞巴林\n二等奖:一盒愈美片\n三等奖:三个5r\n点赞转发评论，12.9日开奖，@Grok机器人抽。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2129096687004356646",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 218,
+          "like_count": 2904,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 1978
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-06T05:43:40.000Z",
+        "description": "欢迎各位好朋友，希望大家不会被骗，互fo回关，没看到私，it's alright",
+        "id": "1665957501085581313",
+        "is_identity_verified": false,
+        "location": "美国",
+        "most_recent_tweet_id": "2129094160732881257",
+        "name": "罗罗诺亚索隆",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1665957501085581313/1795105311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123453503033253888/cWq4JMUB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 934,
+          "following_count": 801,
+          "like_count": 1098,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1445
+        },
+        "url": "",
+        "username": "zhangjiaming5r",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129096703496081649",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9485817,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8362,
+          "media_count": 4134272,
+          "tweet_count": 154690381
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

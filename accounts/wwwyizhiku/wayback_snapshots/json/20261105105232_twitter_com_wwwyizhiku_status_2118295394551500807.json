@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117882883759362048",
+        "13_2117882883729969152"
+      ],
+      "media_source_tweet_id": [
+        "2117882914025414787",
+        "2117882914025414787"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118295394551500807",
+    "created_at": "2026-11-05T10:52:32.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T11:52:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118295394551500807"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1830451553385525248",
+          "start": 3,
+          "username": "ytmgws"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5RD7tGoZdp",
+          "end": 75,
+          "expanded_url": "https://x.com/ytmgws/status/2117882914025414787/video/1",
+          "media_key": "3_2117882883759362048",
+          "start": 52,
+          "url": "https://t.co/5RD7tGoZdp"
+        },
+        {
+          "display_url": "pic.x.com/5RD7tGoZdp",
+          "end": 75,
+          "expanded_url": "https://x.com/ytmgws/status/2117882914025414787/video/1",
+          "media_key": "13_2117882883729969152",
+          "start": 52,
+          "url": "https://t.co/5RD7tGoZdp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118295394551500807",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117882883759362048"
+      },
+      {
+        "media_key": "13_2117882883729969152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 100
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117882914025414787",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ytmgws: 怎么没了一篇了昊昊😭\n妈妈替你保存了，你长大后看\n这美好的回忆可不能就这样没了 https://t.co/5RD7tGoZdp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117882883759362048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQ7QwJbUAAEaRy.jpg",
+        "width": 943
+      },
+      {
+        "duration_ms": 15951,
+        "height": 1280,
+        "media_key": "13_2117882883729969152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117882883729969152/img/jVw8pDtiPc4xHlyO.jpg",
+        "public_metrics": {
+          "view_count": 175053
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117882883729969152/vid/avc1/320x694/Crb5SyVX6iCQh2vL.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117882883729969152/vid/avc1/480x1040/EYEJYViuCGH8UkYp.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117882883729969152/vid/avc1/590x1280/vdQLJR3JlQkf4JLB.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117882883729969152/pl/cgLEyODbhNc7LLHo.m3u8?v=cfc"
+          }
+        ],
+        "width": 590
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117882883759362048",
+            "13_2117882883729969152"
+          ],
+          "media_source_tweet_id": [
+            "2117882914025414787",
+            "2117882914025414787"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118295394551500807",
+        "created_at": "2026-11-05T10:52:32.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T11:52:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118295394551500807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1830451553385525248",
+              "start": 3,
+              "username": "ytmgws"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5RD7tGoZdp",
+              "end": 75,
+              "expanded_url": "https://x.com/ytmgws/status/2117882914025414787/video/1",
+              "media_key": "3_2117882883759362048",
+              "start": 52,
+              "url": "https://t.co/5RD7tGoZdp"
+            },
+            {
+              "display_url": "pic.x.com/5RD7tGoZdp",
+              "end": 75,
+              "expanded_url": "https://x.com/ytmgws/status/2117882914025414787/video/1",
+              "media_key": "13_2117882883729969152",
+              "start": 52,
+              "url": "https://t.co/5RD7tGoZdp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118295394551500807",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117882883759362048"
+          },
+          {
+            "media_key": "13_2117882883729969152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 100
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117882914025414787",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ytmgws: 怎么没了一篇了昊昊😭\n妈妈替你保存了，你长大后看\n这美好的回忆可不能就这样没了 https://t.co/5RD7tGoZdp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117882883759362048",
+            "13_2117882883729969152"
+          ]
+        },
+        "author_id": "1830451553385525248",
+        "conversation_id": "2117882914025414787",
+        "created_at": "2026-11-04T07:33:29.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T08:33:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117882914025414787"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5RD7tGoZdp",
+              "end": 63,
+              "expanded_url": "https://x.com/ytmgws/status/2117882914025414787/video/1",
+              "media_key": "3_2117882883759362048",
+              "start": 40,
+              "url": "https://t.co/5RD7tGoZdp"
+            },
+            {
+              "display_url": "pic.x.com/5RD7tGoZdp",
+              "end": 63,
+              "expanded_url": "https://x.com/ytmgws/status/2117882914025414787/video/1",
+              "media_key": "13_2117882883729969152",
+              "start": 40,
+              "url": "https://t.co/5RD7tGoZdp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117882914025414787",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117882883759362048"
+          },
+          {
+            "media_key": "13_2117882883729969152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 431,
+          "impression_count": 268677,
+          "like_count": 2460,
+          "quote_count": 16,
+          "reply_count": 75,
+          "retweet_count": 100
+        },
+        "reply_settings": "everyone",
+        "text": "怎么没了一篇了昊昊😭\n妈妈替你保存了，你长大后看\n这美好的回忆可不能就这样没了 https://t.co/5RD7tGoZdp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118295394551500807",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 167,
+          "like_count": 1983,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1408
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-02T03:44:04.000Z",
+        "description": "拷打乙太妹\n贴脸必死",
+        "id": "1830451553385525248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118254041608450245",
+        "name": "昊昊说SM是对热烈生命体验的追求",
+        "pinned_tweet_id": "2093223553575649527",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1830451553385525248/1784446692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078745947367219201/RhjqI1yT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 381,
+          "following_count": 42,
+          "like_count": 1993,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 651
+        },
+        "url": "",
+        "username": "ytmgws",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

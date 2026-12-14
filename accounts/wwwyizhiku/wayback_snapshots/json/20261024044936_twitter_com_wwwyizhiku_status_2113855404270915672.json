@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2113855404270915672",
+    "created_at": "2026-10-24T04:49:36.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T05:49:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113855404270915672"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1965007054961291264",
+          "start": 3,
+          "username": "jadeinreality29"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113855404270915672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2848
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113285640054034685",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jadeinreality29: 老母，子宫外的世界好残酷"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2113855404270915672",
+        "created_at": "2026-10-24T04:49:36.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T05:49:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113855404270915672"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1965007054961291264",
+              "start": 3,
+              "username": "jadeinreality29"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113855404270915672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2848
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113285640054034685",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jadeinreality29: 老母，子宫外的世界好残酷"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1965007054961291264",
+        "conversation_id": "2113285640054034685",
+        "created_at": "2026-10-22T15:05:34.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:05:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113285640054034685"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113285640054034685",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 439,
+          "impression_count": 312111,
+          "like_count": 15065,
+          "quote_count": 64,
+          "reply_count": 342,
+          "retweet_count": 2848
+        },
+        "reply_settings": "everyone",
+        "text": "老母，子宫外的世界好残酷"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2113855404270915672",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 199,
+          "following_count": 125,
+          "like_count": 964,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 902
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-08T10:59:35.000Z",
+        "description": "od/ed/lgbt镇魂 我没有双亲你伤害不到我我们只是网友",
+        "id": "1965007054961291264",
+        "is_identity_verified": false,
+        "location": "07",
+        "most_recent_tweet_id": "2113285640054034685",
+        "name": "Jaded_dust",
+        "pinned_tweet_id": "2036017437943144921",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965007054961291264/1775764417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028567578642395136/QkvTu9RP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 186,
+          "like_count": 3339,
+          "listed_count": 1,
+          "media_count": 83,
+          "tweet_count": 887
+        },
+        "url": "",
+        "username": "jadeinreality29",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

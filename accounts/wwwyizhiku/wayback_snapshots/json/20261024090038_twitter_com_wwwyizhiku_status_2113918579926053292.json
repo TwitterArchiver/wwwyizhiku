@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2113913754442141966",
+    "created_at": "2026-10-24T09:00:38.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T10:00:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113918579926053292"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1566598771160793088",
+          "start": 0,
+          "username": "MaruyamaKaeru"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113918579926053292",
+    "in_reply_to_user_id": "1566598771160793088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113916594292457527",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MaruyamaKaeru 买鸡刚美金刚"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2113913754442141966",
+        "created_at": "2026-10-24T09:00:38.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T10:00:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113918579926053292"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1566598771160793088",
+              "start": 0,
+              "username": "MaruyamaKaeru"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113918579926053292",
+        "in_reply_to_user_id": "1566598771160793088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113916594292457527",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MaruyamaKaeru 买鸡刚美金刚"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1566598771160793088",
+        "conversation_id": "2113913754442141966",
+        "created_at": "2026-10-24T08:52:45.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T09:52:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113916594292457527"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2077000098836545536",
+              "start": 0,
+              "username": "wwwyizhiku"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113916594292457527",
+        "in_reply_to_user_id": "2077000098836545536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113913754442141966",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wwwyizhiku 美鸡肝我爱你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2113918579926053292",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 132,
+          "like_count": 997,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 934
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-05T01:27:51.000Z",
+        "description": "🐸蛙/咖啡/She/They 🏳️‍⚧️MtX/酷儿/激素服用中 🍥04年/17年HRT 🧠BPD 👁️OD 🖤神秘neet族 💛邪恶裸体暴露账号@CaffFrog \n💍爱人@shudesu00  😺闺蜜@Tsuki_NekoY 🍁姐妹@aki_yinQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 73,
+                "username": "CaffFrog"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "shudesu00"
+              },
+              {
+                "end": 114,
+                "start": 102,
+                "username": "Tsuki_NekoY"
+              },
+              {
+                "end": 127,
+                "start": 118,
+                "username": "aki_yinQ"
+              }
+            ]
+          }
+        },
+        "id": "1566598771160793088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113916741969494100",
+        "name": "wako",
+        "pinned_tweet_id": "2097047080758091986",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1566598771160793088/1781587517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066753837030060032/0o_5RUn4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 174,
+          "like_count": 5792,
+          "listed_count": 0,
+          "media_count": 286,
+          "tweet_count": 1735
+        },
+        "url": "",
+        "username": "MaruyamaKaeru",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

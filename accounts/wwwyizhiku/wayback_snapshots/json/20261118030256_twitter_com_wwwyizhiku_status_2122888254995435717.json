@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122783999181611008",
+        "3_2122783999190044672"
+      ],
+      "media_source_tweet_id": [
+        "2122784010296500362",
+        "2122784010296500362"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2122888254995435717",
+    "created_at": "2026-11-18T03:02:56.000Z",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T04:02:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122888254995435717"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2122770770111954944",
+          "start": 3,
+          "username": "qinraoRcs"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HNlJjeKKtU",
+          "end": 128,
+          "expanded_url": "https://x.com/qinraoRcs/status/2122784010296500362/photo/1",
+          "media_key": "3_2122783999181611008",
+          "start": 105,
+          "url": "https://t.co/HNlJjeKKtU"
+        },
+        {
+          "display_url": "pic.x.com/HNlJjeKKtU",
+          "end": 128,
+          "expanded_url": "https://x.com/qinraoRcs/status/2122784010296500362/photo/2",
+          "media_key": "3_2122783999190044672",
+          "start": 105,
+          "url": "https://t.co/HNlJjeKKtU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122888254995435717",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122783999181611008"
+      },
+      {
+        "media_key": "3_2122783999190044672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122784010296500362",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qinraoRcs: 我是侵扰 我从地狱回来了\n抽1份dpt 1份iso 1份5.2🧧\n参与条件：评论 转发 fo\n本期讨论内容：平时最爱干的事是什么？\n开奖日期：12月01日\n帮我巡回互关谢谢大家😭 https://t.co/HNlJjeKKtU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122783999181611008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXWkzN4aYAA1pn1.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122783999190044672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXWkzN6bEAAo7__.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122783999181611008",
+            "3_2122783999190044672"
+          ],
+          "media_source_tweet_id": [
+            "2122784010296500362",
+            "2122784010296500362"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2122888254995435717",
+        "created_at": "2026-11-18T03:02:56.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:02:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122888254995435717"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2122770770111954944",
+              "start": 3,
+              "username": "qinraoRcs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HNlJjeKKtU",
+              "end": 128,
+              "expanded_url": "https://x.com/qinraoRcs/status/2122784010296500362/photo/1",
+              "media_key": "3_2122783999181611008",
+              "start": 105,
+              "url": "https://t.co/HNlJjeKKtU"
+            },
+            {
+              "display_url": "pic.x.com/HNlJjeKKtU",
+              "end": 128,
+              "expanded_url": "https://x.com/qinraoRcs/status/2122784010296500362/photo/2",
+              "media_key": "3_2122783999190044672",
+              "start": 105,
+              "url": "https://t.co/HNlJjeKKtU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122888254995435717",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122783999181611008"
+          },
+          {
+            "media_key": "3_2122783999190044672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122784010296500362",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qinraoRcs: 我是侵扰 我从地狱回来了\n抽1份dpt 1份iso 1份5.2🧧\n参与条件：评论 转发 fo\n本期讨论内容：平时最爱干的事是什么？\n开奖日期：12月01日\n帮我巡回互关谢谢大家😭 https://t.co/HNlJjeKKtU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122783999181611008",
+            "3_2122783999190044672"
+          ]
+        },
+        "author_id": "2122770770111954944",
+        "conversation_id": "2122784010296500362",
+        "created_at": "2026-11-17T20:08:42.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T21:08:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122784010296500362"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HNlJjeKKtU",
+              "end": 113,
+              "expanded_url": "https://x.com/qinraoRcs/status/2122784010296500362/photo/1",
+              "media_key": "3_2122783999181611008",
+              "start": 90,
+              "url": "https://t.co/HNlJjeKKtU"
+            },
+            {
+              "display_url": "pic.x.com/HNlJjeKKtU",
+              "end": 113,
+              "expanded_url": "https://x.com/qinraoRcs/status/2122784010296500362/photo/2",
+              "media_key": "3_2122783999190044672",
+              "start": 90,
+              "url": "https://t.co/HNlJjeKKtU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122784010296500362",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122783999181611008"
+          },
+          {
+            "media_key": "3_2122783999190044672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 792,
+          "like_count": 40,
+          "quote_count": 1,
+          "reply_count": 32,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "我是侵扰 我从地狱回来了\n抽1份dpt 1份iso 1份5.2🧧\n参与条件：评论 转发 fo\n本期讨论内容：平时最爱干的事是什么？\n开奖日期：12月01日\n帮我巡回互关谢谢大家😭 https://t.co/HNlJjeKKtU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2122888254995435717",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 271,
+          "following_count": 190,
+          "like_count": 2617,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 1745
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T19:18:15.000Z",
+        "description": "友好所有人😋\n希望大家也对我友好🤤\n09年/17岁/oder/前策划药商/药师/路亚佬/公路佬🥵\n不售卖任何东西",
+        "id": "2122770770111954944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122879828340998325",
+        "name": "侵扰",
+        "pinned_tweet_id": "2122784010296500362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122770770111954944/1794943150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122771441485799424/HrGZ4uOP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 19,
+          "like_count": 5,
+          "listed_count": 1,
+          "media_count": 1,
+          "tweet_count": 5
+        },
+        "url": "",
+        "username": "qinraoRcs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

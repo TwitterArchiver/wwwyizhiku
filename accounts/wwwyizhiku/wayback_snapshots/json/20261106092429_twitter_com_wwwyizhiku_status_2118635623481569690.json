@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118393301007003648"
+      ],
+      "media_source_tweet_id": [
+        "2118393374185291865"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2118635623481569690",
+    "created_at": "2026-11-06T09:24:29.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T10:24:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118635623481569690"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1930659093876023296",
+          "start": 3,
+          "username": "bituiw"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UQf8NZQ9qb",
+          "end": 37,
+          "expanded_url": "https://x.com/bituiw/status/2118393374185291865/photo/1",
+          "media_key": "3_2118393301007003648",
+          "start": 14,
+          "url": "https://t.co/UQf8NZQ9qb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118635623481569690",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2118393301007003648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6302
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118393374185291865",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bituiw: 🐾 https://t.co/UQf8NZQ9qb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1637,
+        "media_key": "3_2118393301007003648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWYLe8kW8AAj4r2.jpg",
+        "width": 1157
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118393301007003648"
+          ],
+          "media_source_tweet_id": [
+            "2118393374185291865"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2118635623481569690",
+        "created_at": "2026-11-06T09:24:29.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T10:24:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118635623481569690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1930659093876023296",
+              "start": 3,
+              "username": "bituiw"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UQf8NZQ9qb",
+              "end": 37,
+              "expanded_url": "https://x.com/bituiw/status/2118393374185291865/photo/1",
+              "media_key": "3_2118393301007003648",
+              "start": 14,
+              "url": "https://t.co/UQf8NZQ9qb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118635623481569690",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2118393301007003648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6302
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118393374185291865",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bituiw: 🐾 https://t.co/UQf8NZQ9qb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118393301007003648"
+          ]
+        },
+        "author_id": "1930659093876023296",
+        "conversation_id": "2118393374185291865",
+        "created_at": "2026-11-05T17:21:52.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:21:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118393374185291865"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UQf8NZQ9qb",
+              "end": 25,
+              "expanded_url": "https://x.com/bituiw/status/2118393374185291865/photo/1",
+              "media_key": "3_2118393301007003648",
+              "start": 2,
+              "url": "https://t.co/UQf8NZQ9qb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118393374185291865",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2118393301007003648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5941,
+          "impression_count": 541390,
+          "like_count": 61301,
+          "quote_count": 162,
+          "reply_count": 155,
+          "retweet_count": 6302
+        },
+        "reply_settings": "everyone",
+        "text": "🐾 https://t.co/UQf8NZQ9qb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118635623481569690",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 170,
+          "like_count": 2032,
+          "listed_count": 0,
+          "media_count": 99,
+          "tweet_count": 1431
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-05T16:13:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "patreon.com/iwbitu",
+                "end": 23,
+                "expanded_url": "https://www.patreon.com/iwbitu",
+                "start": 0,
+                "url": "https://t.co/aCLLf3uoFj"
+              }
+            ]
+          }
+        },
+        "id": "1930659093876023296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118461266830245968",
+        "name": "bituiw",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1930659498466697228/_2ryZTGu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3022,
+          "following_count": 154,
+          "like_count": 2471,
+          "listed_count": 12,
+          "media_count": 28,
+          "tweet_count": 35
+        },
+        "url": "https://t.co/aCLLf3uoFj",
+        "username": "bituiw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

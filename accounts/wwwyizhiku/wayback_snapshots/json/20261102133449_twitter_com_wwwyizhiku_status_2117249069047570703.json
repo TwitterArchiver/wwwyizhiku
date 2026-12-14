@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117249069047570703",
+    "created_at": "2026-11-02T13:34:49.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T14:34:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117249069047570703"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/youuiuiiuo/sta…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/youuiuiiuo/status/2116801456804433937",
+          "start": 2,
+          "url": "https://t.co/2FlbZ5WRCb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117249069047570703",
+    "lang": "art",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116801456804433937",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "🥹 https://t.co/2FlbZ5WRCb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1070,
+        "media_key": "3_2116801451989270528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWBjtI3aAAAYx2A.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117249069047570703",
+        "created_at": "2026-11-02T13:34:49.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T14:34:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117249069047570703"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/youuiuiiuo/sta…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/youuiuiiuo/status/2116801456804433937",
+              "start": 2,
+              "url": "https://t.co/2FlbZ5WRCb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117249069047570703",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116801456804433937",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🥹 https://t.co/2FlbZ5WRCb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116801451989270528"
+          ]
+        },
+        "author_id": "1956750999483457537",
+        "conversation_id": "2116801456804433937",
+        "created_at": "2026-11-01T07:56:10.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:56:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116801456804433937"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2VAIfWPETl",
+              "end": 49,
+              "expanded_url": "https://x.com/youuiuiiuo/status/2116801456804433937/photo/1",
+              "media_key": "3_2116801451989270528",
+              "start": 26,
+              "url": "https://t.co/2VAIfWPETl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116801456804433937",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2116801451989270528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 895,
+          "impression_count": 221598,
+          "like_count": 12874,
+          "quote_count": 466,
+          "reply_count": 1,
+          "retweet_count": 3709
+        },
+        "reply_settings": "everyone",
+        "text": "졸귀열매 1조995억1162만7776개 먹은듯 https://t.co/2VAIfWPETl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117249069047570703",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 157,
+          "like_count": 1743,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1302
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-16T16:12:57.000Z",
+        "description": "일상계🤓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/ggoggogggo?v=1…",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/ggoggogggo?v=1793511346648",
+                "start": 0,
+                "url": "https://t.co/CrwcuQDEVt"
+              }
+            ]
+          }
+        },
+        "id": "1956750999483457537",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117227765670064546",
+        "name": "꼬똥찌",
+        "pinned_tweet_id": "2111087105996960058",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106929429708705792/LigwMEQj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 121,
+          "following_count": 34,
+          "like_count": 340,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 233
+        },
+        "url": "https://t.co/CrwcuQDEVt",
+        "username": "youuiuiiuo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2114550888757080542",
+    "created_at": "2026-10-26T02:53:12.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T03:53:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114550888757080542"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2111299148704366592",
+          "start": 3,
+          "username": "ArabellaRuxy0s"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114550888757080542",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114363484347724120",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ArabellaRuxy0s: 盘点那些生活中很不容易的人\n1.我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2114550888757080542",
+        "created_at": "2026-10-26T02:53:12.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T03:53:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114550888757080542"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2111299148704366592",
+              "start": 3,
+              "username": "ArabellaRuxy0s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114550888757080542",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114363484347724120",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ArabellaRuxy0s: 盘点那些生活中很不容易的人\n1.我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2111299148704366592",
+        "conversation_id": "2114363484347724120",
+        "created_at": "2026-10-25T14:28:32.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T15:28:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114363484347724120"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114363484347724120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2925,
+          "like_count": 119,
+          "quote_count": 3,
+          "reply_count": 34,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "盘点那些生活中很不容易的人\n1.我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2114550888757080542",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 207,
+          "following_count": 138,
+          "like_count": 1179,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 1073
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-17T03:34:46.000Z",
+        "description": "社交孤儿 不约 不聊骚 不卡泡 不拍照",
+        "id": "2111299148704366592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114505400565510319",
+        "name": "布洛芬",
+        "pinned_tweet_id": "2111462418761326928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111299148704366592/1792724899",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111299975623913472/smHlVODI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 232,
+          "following_count": 217,
+          "like_count": 1777,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 490
+        },
+        "url": "",
+        "username": "ArabellaRuxy0s",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

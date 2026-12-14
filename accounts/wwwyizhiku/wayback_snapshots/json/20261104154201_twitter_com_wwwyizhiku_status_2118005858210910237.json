@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2118005858210910237",
+    "created_at": "2026-11-04T15:42:01.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T16:42:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118005858210910237"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zzpvde/status/…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/zzpvde/status/2117925777870401911",
+          "start": 5,
+          "url": "https://t.co/ssvX9RdjQR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118005858210910237",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117925777870401911",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "宝贝呀… https://t.co/ssvX9RdjQR"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1771,
+        "height": 720,
+        "media_key": "13_2117925765614604288",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117925765614604288/img/FN2y36oOea4xwGMz.jpg",
+        "public_metrics": {
+          "view_count": 88
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117925765614604288/vid/avc1/320x320/HtIM655mWXEwUavg.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117925765614604288/vid/avc1/540x540/1lhlKJFhcXuf4cKq.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117925765614604288/vid/avc1/720x720/-oLUe3SOBwuNxEC9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117925765614604288/pl/oVVlZLp9o-ITnsBE.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2118005858210910237",
+        "created_at": "2026-11-04T15:42:01.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T16:42:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118005858210910237"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zzpvde/status/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/zzpvde/status/2117925777870401911",
+              "start": 5,
+              "url": "https://t.co/ssvX9RdjQR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118005858210910237",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117925777870401911",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "宝贝呀… https://t.co/ssvX9RdjQR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117925765614604288"
+          ]
+        },
+        "author_id": "1937034032925245440",
+        "conversation_id": "2117925777870401911",
+        "created_at": "2026-11-04T10:23:49.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T11:23:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117925777870401911"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9SERTtShuk",
+              "end": 36,
+              "expanded_url": "https://x.com/zzpvde/status/2117925777870401911/video/1",
+              "media_key": "13_2117925765614604288",
+              "start": 13,
+              "url": "https://t.co/9SERTtShuk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117925777870401911",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2117925765614604288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 759,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "마음이사르르녹아내려버림 https://t.co/9SERTtShuk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2118005858210910237",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 166,
+          "like_count": 1897,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1374
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-23T06:24:42.000Z",
+        "description": "계속 보다 보면 #보라 만 보일 수도 있으니까요…",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 12,
+                "start": 9,
+                "tag": "보라"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/zzpvde?v=17924…",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/zzpvde?v=1792430312843",
+                "start": 0,
+                "url": "https://t.co/0Tpn21THfl"
+              }
+            ]
+          }
+        },
+        "id": "1937034032925245440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117989746890645754",
+        "name": "Pude..Zz",
+        "pinned_tweet_id": "2113919737076088837",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1937034032925245440/1792390893",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111747919821090816/0A5v4z_s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 217,
+          "following_count": 74,
+          "like_count": 1004,
+          "listed_count": 1,
+          "media_count": 182,
+          "tweet_count": 341
+        },
+        "url": "https://t.co/0Tpn21THfl",
+        "username": "zzpvde",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

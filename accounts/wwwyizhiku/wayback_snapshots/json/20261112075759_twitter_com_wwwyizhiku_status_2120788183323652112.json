@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2120788183323652112",
+    "created_at": "2026-11-12T07:57:59.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T08:57:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120788183323652112"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "622968759",
+          "start": 3,
+          "username": "dreamolly2026"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120788183323652112",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120698775757058146",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dreamolly2026: 我讨厌宣传教育片里面吃谱瑞跟抽大麻一样。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2120788183323652112",
+        "created_at": "2026-11-12T07:57:59.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:57:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120788183323652112"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "622968759",
+              "start": 3,
+              "username": "dreamolly2026"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120788183323652112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120698775757058146",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dreamolly2026: 我讨厌宣传教育片里面吃谱瑞跟抽大麻一样。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "622968759",
+        "conversation_id": "2120698775757058146",
+        "created_at": "2026-11-12T02:02:43.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T03:02:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120698775757058146"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kmossmj/status…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/kmossmj/status/2120211253284987320",
+              "start": 21,
+              "url": "https://t.co/oSWeiciUwG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120698775757058146",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 113,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120211253284987320",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我讨厌宣传教育片里面吃谱瑞跟抽大麻一样。 https://t.co/oSWeiciUwG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2120788183323652112",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 174,
+          "like_count": 2432,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1587
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-06-30T15:09:15.000Z",
+        "description": "",
+        "id": "622968759",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120700195289833982",
+        "name": "蛇飘飘",
+        "pinned_tweet_id": "2118212931276181592",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 279,
+          "following_count": 945,
+          "like_count": 7829,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 3533
+        },
+        "url": "",
+        "username": "dreamolly2026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

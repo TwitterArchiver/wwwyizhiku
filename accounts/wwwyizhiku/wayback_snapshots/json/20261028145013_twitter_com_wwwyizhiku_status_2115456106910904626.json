@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115431731843248128"
+      ],
+      "media_source_tweet_id": [
+        "2115432175214760418"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2115456106910904626",
+    "created_at": "2026-10-28T14:50:13.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T15:50:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115456106910904626"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "396501434",
+          "start": 3,
+          "username": "aranotchi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5Y1w0yhHTd",
+          "end": 58,
+          "expanded_url": "https://x.com/aranotchi/status/2115432175214760418/photo/1",
+          "media_key": "3_2115431731843248128",
+          "start": 35,
+          "url": "https://t.co/5Y1w0yhHTd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115456106910904626",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2115431731843248128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 117
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115432175214760418",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aranotchi: ギャルデカワレとデカうさ\n⚠️ 擬人化 https://t.co/5Y1w0yhHTd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1927,
+        "media_key": "3_2115431731843248128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuF87sbMAAFmpT.jpg",
+        "width": 1500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115431731843248128"
+          ],
+          "media_source_tweet_id": [
+            "2115432175214760418"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2115456106910904626",
+        "created_at": "2026-10-28T14:50:13.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T15:50:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115456106910904626"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "396501434",
+              "start": 3,
+              "username": "aranotchi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5Y1w0yhHTd",
+              "end": 58,
+              "expanded_url": "https://x.com/aranotchi/status/2115432175214760418/photo/1",
+              "media_key": "3_2115431731843248128",
+              "start": 35,
+              "url": "https://t.co/5Y1w0yhHTd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115456106910904626",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115431731843248128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 117
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115432175214760418",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aranotchi: ギャルデカワレとデカうさ\n⚠️ 擬人化 https://t.co/5Y1w0yhHTd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115431731843248128"
+          ]
+        },
+        "author_id": "396501434",
+        "conversation_id": "2115432175214760418",
+        "created_at": "2026-10-28T13:15:08.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:15:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115432175214760418"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5Y1w0yhHTd",
+              "end": 43,
+              "expanded_url": "https://x.com/aranotchi/status/2115432175214760418/photo/1",
+              "media_key": "3_2115431731843248128",
+              "start": 20,
+              "url": "https://t.co/5Y1w0yhHTd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115432175214760418",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115431731843248128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 86,
+          "impression_count": 8568,
+          "like_count": 623,
+          "quote_count": 22,
+          "reply_count": 1,
+          "retweet_count": 117
+        },
+        "reply_settings": "everyone",
+        "text": "ギャルデカワレとデカうさ\n⚠️ 擬人化 https://t.co/5Y1w0yhHTd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2115456106910904626",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 143,
+          "like_count": 1394,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1157
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-23T10:59:29.000Z",
+        "description": "contact: ✉ iamcyhong@gmail.com / 좋아하는걸 그립니다",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/aranotchi",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/aranotchi",
+                "start": 0,
+                "url": "https://t.co/LowkNVC45s"
+              }
+            ]
+          }
+        },
+        "id": "396501434",
+        "is_identity_verified": false,
+        "location": "12월 키요아일랜드 / 12월 서일페 ",
+        "most_recent_tweet_id": "2115446025775427660",
+        "name": "붕붕카낫치",
+        "pinned_tweet_id": "2113255317501055038",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/396501434/1720014639",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1569780620213252096/XsyUnt1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24021,
+          "following_count": 233,
+          "like_count": 3498,
+          "listed_count": 219,
+          "media_count": 1892,
+          "tweet_count": 152446
+        },
+        "url": "https://t.co/LowkNVC45s",
+        "username": "aranotchi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

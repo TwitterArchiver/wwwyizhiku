@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117937922670539216",
+    "created_at": "2026-11-04T11:12:04.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T12:12:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117937922670539216"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/maniaddd8/stat…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/maniaddd8/status/1912464613381111977",
+          "start": 3,
+          "url": "https://t.co/pRcBBjflRs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117937922670539216",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1912464613381111977",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "围观 https://t.co/pRcBBjflRs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_1912464601981075456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GopwbD6XQAAKCmd.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1706,
+        "media_key": "3_1912464601989410816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GopwbD8WcAAeKka.jpg",
+        "width": 1279
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117937922670539216",
+        "created_at": "2026-11-04T11:12:04.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T12:12:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117937922670539216"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/maniaddd8/stat…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/maniaddd8/status/1912464613381111977",
+              "start": 3,
+              "url": "https://t.co/pRcBBjflRs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117937922670539216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1912464613381111977",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "围观 https://t.co/pRcBBjflRs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1912464601981075456",
+            "3_1912464601989410816"
+          ]
+        },
+        "author_id": "1912441071491248128",
+        "community_id": "1788102249186734482",
+        "conversation_id": "1912464613381111977",
+        "created_at": "2025-04-16T11:14:30.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2025-04-16T12:14:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1912464613381111977"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zxiACIJ3au",
+              "end": 40,
+              "expanded_url": "https://x.com/ManiaDDD8/status/1912464613381111977/photo/1",
+              "media_key": "3_1912464601981075456",
+              "start": 17,
+              "url": "https://t.co/zxiACIJ3au"
+            },
+            {
+              "display_url": "pic.x.com/zxiACIJ3au",
+              "end": 40,
+              "expanded_url": "https://x.com/ManiaDDD8/status/1912464613381111977/photo/1",
+              "media_key": "3_1912464601989410816",
+              "start": 17,
+              "url": "https://t.co/zxiACIJ3au"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1912464613381111977",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1912464601981075456"
+          },
+          {
+            "media_key": "3_1912464601989410816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 103,
+          "impression_count": 109822,
+          "like_count": 67,
+          "quote_count": 57,
+          "reply_count": 363,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "东京塔下的调教，找女m长期一起玩 https://t.co/zxiACIJ3au"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117937922670539216",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 165,
+          "like_count": 1870,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1357
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-16T09:41:06.000Z",
+        "description": "188｜30+ ｜Art｜Tech｜Dom. Don‘t Stop Feeling Pain&Eros.",
+        "id": "1912441071491248128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "1912464613381111977",
+        "name": "Mania_D",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1912441213136838656/eto1QVYM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1123,
+          "following_count": 3,
+          "like_count": 0,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "ManiaDDD8",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

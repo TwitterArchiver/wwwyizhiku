@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2120128640688193588",
+    "created_at": "2026-11-11T00:37:59.000Z",
+    "display_text_range": [
+      25,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T01:37:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120315063349411924"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2105316400453787648",
+          "start": 0,
+          "username": "wangyeli146"
+        },
+        {
+          "end": 24,
+          "id": "1732352568867602432",
+          "start": 13,
+          "username": "xiaochaun4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120315063349411924",
+    "in_reply_to_user_id": "2105316400453787648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120128640688193588",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wangyeli146 @xiaochaun4 蹲顿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2120128640688193588",
+        "created_at": "2026-11-11T00:37:59.000Z",
+        "display_text_range": [
+          25,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T01:37:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120315063349411924"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2105316400453787648",
+              "start": 0,
+              "username": "wangyeli146"
+            },
+            {
+              "end": 24,
+              "id": "1732352568867602432",
+              "start": 13,
+              "username": "xiaochaun4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120315063349411924",
+        "in_reply_to_user_id": "2105316400453787648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120128640688193588",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wangyeli146 @xiaochaun4 蹲顿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105316400453787648",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2120128640688193588",
+        "created_at": "2026-11-10T12:17:12.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:17:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120128640688193588"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120128640688193588",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 7013,
+          "like_count": 199,
+          "quote_count": 1,
+          "reply_count": 133,
+          "retweet_count": 118
+        },
+        "reply_settings": "everyone",
+        "text": "马上100fo了入乡随俗我也来个抽奖…\n怕被晶，就不抽什么实物比如字母数字之类的了（）\n一等奖50r，一位，可以自行购买32t字母数字（）\n二等奖30r，两位，可以吃一顿还不错的外卖\n三等奖10r，三位，可以喝一杯古茗？\n转发关注红心评论即可参与，由于我不太会用grok抽奖…到时候视情况用grok或其他工具🥹"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2120315063349411924",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 169,
+          "like_count": 2371,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1556
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T15:19:53.000Z",
+        "description": "明透asu单推人/od/双相+重度焦虑强迫/07大一/hifi发烧友/现代诗/因为太怕疼不敢割手/崩铁/音游萌新/温良\n每一天都很想吃普瑞呜呜呜 欢迎找我玩呀 关注的看到都会互fo…",
+        "id": "2105316400453787648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120176482953936923",
+        "name": "wangyeli（重生版）",
+        "pinned_tweet_id": "2120128640688193588",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105316400453787648/1792687910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105617075486244864/W-nsm9TP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 218,
+          "following_count": 139,
+          "like_count": 557,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 204
+        },
+        "url": "",
+        "username": "wangyeli146",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T10:53:53.000Z",
+        "description": "no",
+        "id": "1732352568867602432",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120208976495403213",
+        "name": "三又",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732352568867602432/1793539312",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116883423436423168/QALUe0AB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79,
+          "following_count": 177,
+          "like_count": 201,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 271
+        },
+        "url": "",
+        "username": "xiaochaun4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

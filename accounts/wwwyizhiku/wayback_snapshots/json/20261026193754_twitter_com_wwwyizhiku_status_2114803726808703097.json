@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2114803726808703097",
+    "created_at": "2026-10-26T19:37:54.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T20:37:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114803726808703097"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2004428432130924544",
+          "start": 3,
+          "username": "t1ntedbl0ssomz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114803726808703097",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4177
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114583935619674453",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @t1ntedbl0ssomz: *paws at you* give me a cigarette \n*paws at you* give me a cigarette \n*paws at you* give me a cigarette \n*paws at you*…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1073,
+        "media_key": "3_2114583929676341248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViC4WgboAASd1j.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2114803726808703097",
+        "created_at": "2026-10-26T19:37:54.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T20:37:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114803726808703097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2004428432130924544",
+              "start": 3,
+              "username": "t1ntedbl0ssomz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114803726808703097",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4177
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114583935619674453",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @t1ntedbl0ssomz: *paws at you* give me a cigarette \n*paws at you* give me a cigarette \n*paws at you* give me a cigarette \n*paws at you*…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114583929676341248"
+          ]
+        },
+        "author_id": "2004428432130924544",
+        "conversation_id": "2114583935619674453",
+        "created_at": "2026-10-26T05:04:31.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:04:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114583935619674453"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mhrHuaqz1W",
+              "end": 302,
+              "expanded_url": "https://x.com/t1ntedbl0ssomz/status/2114583935619674453/photo/1",
+              "media_key": "3_2114583929676341248",
+              "start": 279,
+              "url": "https://t.co/mhrHuaqz1W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114583935619674453",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114583929676341248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1060,
+          "impression_count": 253465,
+          "like_count": 23630,
+          "quote_count": 165,
+          "reply_count": 71,
+          "retweet_count": 4177
+        },
+        "reply_settings": "everyone",
+        "text": "*paws at you* give me a cigarette \n*paws at you* give me a cigarette \n*paws at you* give me a cigarette \n*paws at you* give me a cigarette \n*paws at you* give me a cigarette \n*paws at you* give me a cigarette \n*paws at you* give me a cigarette \n*paws at you* give me a cigarette https://t.co/mhrHuaqz1W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2114803726808703097",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 141,
+          "like_count": 1244,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1102
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-26T05:46:08.000Z",
+        "description": "#shedtwt #988twt #drugtwt\n\npriv: @viviannawkrz\nalt: @onyxb3anS ig: viviyzq",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 8,
+                "start": 0,
+                "tag": "shedtwt"
+              },
+              {
+                "end": 16,
+                "start": 9,
+                "tag": "988twt"
+              },
+              {
+                "end": 25,
+                "start": 17,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 46,
+                "start": 33,
+                "username": "viviannawkrz"
+              },
+              {
+                "end": 62,
+                "start": 52,
+                "username": "onyxb3anS"
+              }
+            ]
+          }
+        },
+        "id": "2004428432130924544",
+        "is_identity_verified": false,
+        "location": "💛🤍💜🖤",
+        "most_recent_tweet_id": "2114797895040045079",
+        "name": "jay🐧",
+        "pinned_tweet_id": "2114124841578307630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2004428432130924544/1792599260",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112940514677071872/XDhAxnqN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 417,
+          "following_count": 472,
+          "like_count": 690,
+          "listed_count": 0,
+          "media_count": 60,
+          "tweet_count": 987
+        },
+        "url": "",
+        "username": "t1ntedbl0ssomz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

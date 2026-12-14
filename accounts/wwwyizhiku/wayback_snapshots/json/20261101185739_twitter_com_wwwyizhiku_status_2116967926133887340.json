@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2116967926133887340",
+    "created_at": "2026-11-01T18:57:39.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T19:57:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116967926133887340"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1955916052925452288",
+          "start": 3,
+          "username": "berrybun_04"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116967926133887340",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116840223690932492",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @berrybun_04: 吃東西前：抑郁症\n吃東西时：香啊造啊\n吃完后：究极无敌爆裂炽阳天穹星河永恒光轨诛仙煞神焚灭终焉残响熔狱废墟风暴末日裁决绝望量子终结虚空熵裂时空焰涡因果递归终焉编码重构维度暗影绝灭永劫深渊混沌终末帝皇终末无尽地狱灵魂焚灭混沌虚空抑郁症发作"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2116967926133887340",
+        "created_at": "2026-11-01T18:57:39.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T19:57:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116967926133887340"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1955916052925452288",
+              "start": 3,
+              "username": "berrybun_04"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116967926133887340",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116840223690932492",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @berrybun_04: 吃東西前：抑郁症\n吃東西时：香啊造啊\n吃完后：究极无敌爆裂炽阳天穹星河永恒光轨诛仙煞神焚灭终焉残响熔狱废墟风暴末日裁决绝望量子终结虚空熵裂时空焰涡因果递归终焉编码重构维度暗影绝灭永劫深渊混沌终末帝皇终末无尽地狱灵魂焚灭混沌虚空抑郁症发作"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1955916052925452288",
+        "conversation_id": "2116840223690932492",
+        "created_at": "2026-11-01T10:30:12.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:30:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116840223690932492"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116840223690932492",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2454,
+          "like_count": 89,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "吃東西前：抑郁症\n吃東西时：香啊造啊\n吃完后：究极无敌爆裂炽阳天穹星河永恒光轨诛仙煞神焚灭终焉残响熔狱废墟风暴末日裁决绝望量子终结虚空熵裂时空焰涡因果递归终焉编码重构维度暗影绝灭永劫深渊混沌终末帝皇终末无尽地狱灵魂焚灭混沌虚空抑郁症发作"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2116967926133887340",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 157,
+          "like_count": 1696,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1281
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-14T08:55:10.000Z",
+        "description": "我好呆萌 好想哭\n另一个我@fadai202202",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 13,
+                "username": "fadai202202"
+              }
+            ]
+          }
+        },
+        "id": "1955916052925452288",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2116932193058701705",
+        "name": "呆呆",
+        "pinned_tweet_id": "2102689485352050965",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1955916052925452288/1776340004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053627084942258176/hlAO1A4E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8329,
+          "following_count": 1,
+          "like_count": 560,
+          "listed_count": 6,
+          "media_count": 154,
+          "tweet_count": 1179
+        },
+        "url": "",
+        "username": "berrybun_04",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

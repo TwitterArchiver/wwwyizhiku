@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2120699186014560339",
+    "created_at": "2026-11-12T08:25:30.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T09:25:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120795107964387535"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2045912708499861504",
+          "start": 0,
+          "username": "bookeebst"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120795107964387535",
+    "in_reply_to_user_id": "2045912708499861504",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120699186014560339",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bookeebst 好天才…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2120699174438215680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW48qcfaoAAT6-s.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2120699186014560339",
+        "created_at": "2026-11-12T08:25:30.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:25:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120795107964387535"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2045912708499861504",
+              "start": 0,
+              "username": "bookeebst"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120795107964387535",
+        "in_reply_to_user_id": "2045912708499861504",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120699186014560339",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bookeebst 好天才…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120699174438215680"
+          ]
+        },
+        "author_id": "2045912708499861504",
+        "conversation_id": "2120699186014560339",
+        "created_at": "2026-11-12T02:04:21.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T03:04:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120699186014560339"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TV2XHoKwAu",
+              "end": 67,
+              "expanded_url": "https://x.com/bookeebst/status/2120699186014560339/photo/1",
+              "media_key": "3_2120699174438215680",
+              "start": 44,
+              "url": "https://t.co/TV2XHoKwAu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120699186014560339",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120699174438215680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 5309,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "在20颗普瑞胶囊里放3颗氯化钡胶囊👁👅👁每天晚上随机抽一次奖，没抽中爽一天，抽中了上天 https://t.co/TV2XHoKwAu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2120795107964387535",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 174,
+          "like_count": 2435,
+          "listed_count": 0,
+          "media_count": 109,
+          "tweet_count": 1589
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-19T17:09:54.000Z",
+        "description": "我的粉丝到1000的话，我会随机送出3盒补子\n一个吃糖的人类🍥🏳️‍⚧️\n重郁 目前初三，父母离婚\n生产日期2012年 长175cm 净含量59kg   爱改花刀，吃药\n\n关注一下呗，秒回的👁👅👁",
+        "id": "2045912708499861504",
+        "is_identity_verified": false,
+        "location": "距你153m",
+        "most_recent_tweet_id": "2120786449004212631",
+        "name": "白买了🏳️‍⚧️🍥（互fo）",
+        "pinned_tweet_id": "2119570642047766585",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045912708499861504/1794302498",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117222452204027904/78FFYY2X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 673,
+          "following_count": 944,
+          "like_count": 3193,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 277
+        },
+        "url": "",
+        "username": "bookeebst",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

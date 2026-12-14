@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2119399463420907716",
+    "created_at": "2026-11-08T11:59:43.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T12:59:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119399463420907716"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1730415242860236800",
+          "start": 3,
+          "username": "giyommigirl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119399463420907716",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2369
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119097134557569248",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @giyommigirl: 뭔가 돈없는 애들은 쪼잔한소비로 돈 탕진하기.. 를 잘하는듯 명품을 산다거나 여행을 가느라 돈이없는게 아니라 배달음식 수시로 시켜먹기.. 싸다는 이유만으로 필요없는 물건 턱턱 사기.. 지각해서 택시타기.. 자잘자잘한 인…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2119399463420907716",
+        "created_at": "2026-11-08T11:59:43.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T12:59:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119399463420907716"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1730415242860236800",
+              "start": 3,
+              "username": "giyommigirl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119399463420907716",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2369
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119097134557569248",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @giyommigirl: 뭔가 돈없는 애들은 쪼잔한소비로 돈 탕진하기.. 를 잘하는듯 명품을 산다거나 여행을 가느라 돈이없는게 아니라 배달음식 수시로 시켜먹기.. 싸다는 이유만으로 필요없는 물건 턱턱 사기.. 지각해서 택시타기.. 자잘자잘한 인…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1730415242860236800",
+        "conversation_id": "2119097134557569248",
+        "created_at": "2026-11-07T15:58:22.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T16:58:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119097134557569248"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119097134557569248",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1958,
+          "impression_count": 751835,
+          "like_count": 11054,
+          "quote_count": 3975,
+          "reply_count": 79,
+          "retweet_count": 2369
+        },
+        "reply_settings": "everyone",
+        "text": "뭔가 돈없는 애들은 쪼잔한소비로 돈 탕진하기.. 를 잘하는듯 명품을 산다거나 여행을 가느라 돈이없는게 아니라 배달음식 수시로 시켜먹기.. 싸다는 이유만으로 필요없는 물건 턱턱 사기.. 지각해서 택시타기.. 자잘자잘한 인형이나 키링 모으기하느라 거지된거라서 본인도 어리둥절한 상태임"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2119399463420907716",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 255,
+          "following_count": 168,
+          "like_count": 2264,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1501
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-01T02:35:30.000Z",
+        "description": "머리부터똥꼬까지종합병원이야",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/giyommigirl",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/giyommigirl",
+                "start": 0,
+                "url": "https://t.co/E8tWdlQnn8"
+              }
+            ]
+          }
+        },
+        "id": "1730415242860236800",
+        "is_identity_verified": false,
+        "location": "🤙돼냥이!!♡",
+        "most_recent_tweet_id": "2119118122020130982",
+        "name": "부랄냥돼머리",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1730415242860236800/1788800475",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018833815016501248/adMnhRhj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7652,
+          "following_count": 1741,
+          "like_count": 38582,
+          "listed_count": 57,
+          "media_count": 1705,
+          "tweet_count": 40999
+        },
+        "url": "https://t.co/E8tWdlQnn8",
+        "username": "giyommigirl",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

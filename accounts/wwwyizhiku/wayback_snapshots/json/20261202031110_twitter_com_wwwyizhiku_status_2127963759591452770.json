@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2127941924208402934",
+    "created_at": "2026-12-02T03:11:10.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T04:11:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127963759591452770"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2125891211542294528",
+          "start": 0,
+          "username": "LindllHalcv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127963759591452770",
+    "in_reply_to_user_id": "2125891211542294528",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127941924208402934",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LindllHalcv 蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2127941924208402934",
+        "created_at": "2026-12-02T03:11:10.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T04:11:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127963759591452770"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2125891211542294528",
+              "start": 0,
+              "username": "LindllHalcv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127963759591452770",
+        "in_reply_to_user_id": "2125891211542294528",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127941924208402934",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LindllHalcv 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2125891211542294528",
+        "conversation_id": "2127941924208402934",
+        "created_at": "2026-12-02T01:44:24.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T02:44:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127941924208402934"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127941924208402934",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 437,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "等不到500fo了，最近事情太多了加上我和小狗最近都有很重要的事情，现在就开个抽奖，即回馈一下支持我和小狗的粉丝也希望转运一下（这条评论参与，非粉重抽）\n一等奖：36.6*1\n二等奖：16.6*2\n三等奖：6.66*3\n我这边取得好结果后再抽小海豹挂件一个（可折现40），16.66*3\n小狗取得好结果的抽奖待定"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2127963759591452770",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 212,
+          "like_count": 2856,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 1920
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-26T09:57:35.000Z",
+        "description": "claude免费用户\n已有gpt plus、gemini pro订阅",
+        "id": "2125891211542294528",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2127942225409818828",
+        "name": "Lindell Hale🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125891211542294528/1795687364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125892058636570624/8-ZjFDrW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 214,
+          "like_count": 28,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 63
+        },
+        "url": "",
+        "username": "LindllHalcv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

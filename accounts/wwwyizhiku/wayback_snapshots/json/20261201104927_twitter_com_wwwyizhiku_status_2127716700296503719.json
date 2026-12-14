@@ -1,0 +1,407 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2127669896242971101",
+    "created_at": "2026-12-01T10:49:27.000Z",
+    "display_text_range": [
+      26,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T11:49:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127716700296503719"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2127645521410211840",
+          "start": 0,
+          "username": "Yuki1161_y33"
+        },
+        {
+          "end": 25,
+          "id": "3013093352",
+          "start": 14,
+          "username": "yuda5_8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127716700296503719",
+    "in_reply_to_user_id": "2127645521410211840",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127669896242971101",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_y33 @yuda5_8964 戒"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 608,
+        "media_key": "3_2127669883186130944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcAfGKbMAA8ij3.jpg",
+        "width": 1035
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2127669896242971101",
+        "created_at": "2026-12-01T10:49:27.000Z",
+        "display_text_range": [
+          26,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:49:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127716700296503719"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2127645521410211840",
+              "start": 0,
+              "username": "Yuki1161_y33"
+            },
+            {
+              "end": 25,
+              "id": "3013093352",
+              "start": 14,
+              "username": "yuda5_8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127716700296503719",
+        "in_reply_to_user_id": "2127645521410211840",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127669896242971101",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_y33 @yuda5_8964 戒"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127669883186130944"
+          ]
+        },
+        "author_id": "2127645521410211840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          }
+        ],
+        "conversation_id": "2127669896242971101",
+        "created_at": "2026-12-01T07:43:28.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T08:43:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127669896242971101"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 73,
+              "start": 70,
+              "tag": "Ai"
+            },
+            {
+              "end": 80,
+              "start": 74,
+              "tag": "Legal"
+            },
+            {
+              "end": 84,
+              "start": 81,
+              "tag": "合法"
+            },
+            {
+              "end": 88,
+              "start": 85,
+              "tag": "합법"
+            }
+          ],
+          "urls": [
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 113,
+              "expanded_url": "https://x.com/i/chat/group_join/g2125561985970630672/s9NMoMHuf3",
+              "images": [
+                {
+                  "height": 1260,
+                  "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=orig",
+                  "width": 2400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 90,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/xs1T4ZBCAp"
+            },
+            {
+              "display_url": "pic.x.com/czxW20BFe0",
+              "end": 137,
+              "expanded_url": "https://x.com/Yuki1161_y33/status/2127669896242971101/photo/1",
+              "media_key": "3_2127669883186130944",
+              "start": 114,
+              "url": "https://t.co/czxW20BFe0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127669896242971101",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127669883186130944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 607,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "11世的的抽奖在12世继续进行  12.6 开奖\n互关+转帖+戒 参与\n\n另外依旧继续出烹饪菠萝，可以DM我了解详情\n或者加入下方↓了解\n\n#Ai #Legal #合法 #합법\n\nhttps://t.co/xs1T4ZBCAp https://t.co/czxW20BFe0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2127716700296503719",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 212,
+          "like_count": 2848,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 1919
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-01T06:08:13.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n@Cecey33Ⅰ🐱💊🩸📷Ⅰ岐哥12世\n低价平壤槟榔需要可以DM我\n@Yuki1161_pain Ⅰ逃生仓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 14,
+                "username": "Cecey33"
+              },
+              {
+                "end": 62,
+                "start": 48,
+                "username": "Yuki1161_pain"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy/clo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy/clo",
+                "start": 0,
+                "url": "https://t.co/lLEGdb0Bxc"
+              }
+            ]
+          }
+        },
+        "id": "2127645521410211840",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2127694188812882015",
+        "name": "岐哥¹²#心宿二",
+        "pinned_tweet_id": "2127669896242971101",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2127645521410211840/1796105603",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127646280767938560/jxWKUyFJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 58,
+          "following_count": 27,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 10
+        },
+        "url": "https://t.co/lLEGdb0Bxc",
+        "username": "Yuki1161_y33",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "防炸@yuda4_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 2,
+                "username": "yuda4_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda214361",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda214361",
+                "start": 0,
+                "url": "https://t.co/yymNQ7KU3H"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "除了空白账号都会回",
+        "most_recent_tweet_id": "2127715937071583639",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2121271562775220277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3013093352/1793588770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 477,
+          "following_count": 422,
+          "like_count": 21019,
+          "listed_count": 0,
+          "media_count": 164,
+          "tweet_count": 2449
+        },
+        "url": "https://t.co/yymNQ7KU3H",
+        "username": "yuda5_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

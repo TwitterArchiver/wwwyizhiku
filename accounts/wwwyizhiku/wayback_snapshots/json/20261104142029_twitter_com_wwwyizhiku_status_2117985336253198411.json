@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117669831507841026"
+      ],
+      "media_source_tweet_id": [
+        "2117669848025276428"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117985336253198411",
+    "created_at": "2026-11-04T14:20:29.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T15:20:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117985336253198411"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1338099651195645952",
+          "start": 3,
+          "username": "park_giraffic"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BlXs4egKNE",
+          "end": 42,
+          "expanded_url": "https://x.com/park_giraffic/status/2117669848025276428/photo/1",
+          "media_key": "3_2117669831507841026",
+          "start": 19,
+          "url": "https://t.co/BlXs4egKNE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117985336253198411",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2117669831507841026"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 157
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117669848025276428",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @park_giraffic: https://t.co/BlXs4egKNE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 424,
+        "media_key": "3_2117669831507841026",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWN5feqWEAIxH_1.png",
+        "width": 636
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117669831507841026"
+          ],
+          "media_source_tweet_id": [
+            "2117669848025276428"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117985336253198411",
+        "created_at": "2026-11-04T14:20:29.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:20:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117985336253198411"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1338099651195645952",
+              "start": 3,
+              "username": "park_giraffic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BlXs4egKNE",
+              "end": 42,
+              "expanded_url": "https://x.com/park_giraffic/status/2117669848025276428/photo/1",
+              "media_key": "3_2117669831507841026",
+              "start": 19,
+              "url": "https://t.co/BlXs4egKNE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117985336253198411",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117669831507841026"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 157
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117669848025276428",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @park_giraffic: https://t.co/BlXs4egKNE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117669831507841026"
+          ]
+        },
+        "author_id": "1338099651195645952",
+        "conversation_id": "2117669848025276428",
+        "created_at": "2026-11-03T17:26:50.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:26:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117669848025276428"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BlXs4egKNE",
+              "end": 23,
+              "expanded_url": "https://x.com/park_giraffic/status/2117669848025276428/photo/1",
+              "media_key": "3_2117669831507841026",
+              "start": 0,
+              "url": "https://t.co/BlXs4egKNE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117669848025276428",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117669831507841026"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 85,
+          "impression_count": 7718,
+          "like_count": 1035,
+          "quote_count": 6,
+          "reply_count": 2,
+          "retweet_count": 157
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/BlXs4egKNE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117985336253198411",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 165,
+          "like_count": 1876,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1362
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-13T12:33:29.000Z",
+        "description": "Life finds a way.",
+        "id": "1338099651195645952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117829604899692668",
+        "name": "Giraffic Park",
+        "pinned_tweet_id": "1888346025552691227",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1338099651195645952/1728326679",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106797860612169728/55gQY6qx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 732,
+          "following_count": 1053,
+          "like_count": 206787,
+          "listed_count": 0,
+          "media_count": 9481,
+          "tweet_count": 23184
+        },
+        "url": "",
+        "username": "park_giraffic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

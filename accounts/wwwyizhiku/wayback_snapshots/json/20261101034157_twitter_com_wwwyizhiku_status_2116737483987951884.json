@@ -1,0 +1,537 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116497138389852161"
+      ],
+      "media_source_tweet_id": [
+        "2116497227686514875"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2116737483987951884",
+    "created_at": "2026-11-01T03:41:57.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T04:41:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116737483987951884"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1466352258694942720",
+          "start": 3,
+          "username": "luvwy04"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SjEyQDXPre",
+          "end": 67,
+          "expanded_url": "https://x.com/want__wy/status/2116497227686514875/video/1",
+          "media_key": "13_2116497138389852161",
+          "start": 44,
+          "url": "https://t.co/SjEyQDXPre"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116737483987951884",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "13_2116497138389852161"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 267
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116497674170249566",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @luvwy04: 이건아니야 되지대장 왔어................. https://t.co/SjEyQDXPre"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6316,
+        "height": 2160,
+        "media_key": "13_2116497138389852161",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116497138389852161/img/izbgy7dsPfbV3ivL.jpg",
+        "public_metrics": {
+          "view_count": 151705
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116497138389852161/vid/avc1/2160x2160/6MiYpzFBfqw94h1G.mp4"
+          },
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116497138389852161/vid/avc1/1080x1080/ZeP4TUEOEzcBB3h2.mp4"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116497138389852161/vid/avc1/320x320/x8L5zMRDPOpnL8Va.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116497138389852161/pl/7S-eqw8tP36410Ec.m3u8"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116497138389852161/vid/avc1/720x720/C_-jqm29LQ4w_soi.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116497138389852161/vid/avc1/540x540/odLxbH4tNGolwj9M.mp4"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116497138389852161"
+          ],
+          "media_source_tweet_id": [
+            "2116497227686514875"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2116737483987951884",
+        "created_at": "2026-11-01T03:41:57.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T04:41:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116737483987951884"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1466352258694942720",
+              "start": 3,
+              "username": "luvwy04"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SjEyQDXPre",
+              "end": 67,
+              "expanded_url": "https://x.com/want__wy/status/2116497227686514875/video/1",
+              "media_key": "13_2116497138389852161",
+              "start": 44,
+              "url": "https://t.co/SjEyQDXPre"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116737483987951884",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2116497138389852161"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 267
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116497674170249566",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @luvwy04: 이건아니야 되지대장 왔어................. https://t.co/SjEyQDXPre"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116497138389852161"
+          ],
+          "media_source_tweet_id": [
+            "2116497227686514875"
+          ]
+        },
+        "author_id": "1466352258694942720",
+        "conversation_id": "2116497674170249566",
+        "created_at": "2026-10-31T11:49:02.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:49:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116497674170249566"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SjEyQDXPre",
+              "end": 54,
+              "expanded_url": "https://x.com/want__wy/status/2116497227686514875/video/1",
+              "media_key": "13_2116497138389852161",
+              "start": 31,
+              "url": "https://t.co/SjEyQDXPre"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116497674170249566",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2116497138389852161"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 115,
+          "impression_count": 22331,
+          "like_count": 1661,
+          "quote_count": 20,
+          "reply_count": 0,
+          "retweet_count": 267
+        },
+        "reply_settings": "following",
+        "text": "이건아니야 되지대장 왔어................. https://t.co/SjEyQDXPre"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116497138389852161"
+          ]
+        },
+        "author_id": "1477664425218048001",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1458459580900335616",
+              "name": "IVE"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1458459580900335616",
+              "name": "IVE"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1138142402802143232",
+              "name": "Jang Wonyoung"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1458459580900335616",
+              "name": "IVE"
+            }
+          }
+        ],
+        "conversation_id": "2116497227686514875",
+        "created_at": "2026-10-31T11:47:16.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:47:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116497227686514875"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 72,
+              "start": 68,
+              "tag": "IVE"
+            },
+            {
+              "end": 77,
+              "start": 73,
+              "tag": "아이브"
+            },
+            {
+              "end": 81,
+              "start": 78,
+              "tag": "원영"
+            },
+            {
+              "end": 86,
+              "start": 82,
+              "tag": "장원영"
+            },
+            {
+              "end": 100,
+              "start": 87,
+              "tag": "JANGWONYOUNG"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 109,
+              "id": "1402183575244468226",
+              "start": 101,
+              "username": "IVE_twt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/huUk3ys78t",
+              "end": 133,
+              "expanded_url": "https://x.com/want__wy/status/2116497227686514875/video/1",
+              "media_key": "13_2116497138389852161",
+              "start": 110,
+              "url": "https://t.co/huUk3ys78t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116497227686514875",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2116497138389852161"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2240,
+          "impression_count": 532996,
+          "like_count": 23025,
+          "quote_count": 934,
+          "reply_count": 0,
+          "retweet_count": 9496
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "261031 ㅠㅠㅠㅠㅠㅠㅠㅠ너ㅠㅠㅠ무ㅜㅠㅠㅠ기ㅠㅠㅠ ㅠㅠㅠ여ㅠㅠㅠㅠㅠㅠ워ㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠ🐽🐽 #IVE #아이브 #원영 #장원영 #JANGWONYOUNG @IVE_twt https://t.co/huUk3ys78t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2116737483987951884",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235,
+          "following_count": 153,
+          "like_count": 1618,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1252
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-02T10:23:24.000Z",
+        "description": "그러니까 저, 우주 끝까지 닿고 싶어요!",
+        "id": "1466352258694942720",
+        "is_identity_verified": false,
+        "location": "장원영",
+        "most_recent_tweet_id": "2116736013704089699",
+        "name": "공",
+        "pinned_tweet_id": "2115808159931789436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1466352258694942720/1737155918",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1840579356185473024/CNFVCAWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48216,
+          "following_count": 237,
+          "like_count": 2829,
+          "listed_count": 203,
+          "media_count": 33636,
+          "tweet_count": 74950
+        },
+        "url": "",
+        "username": "luvwy04",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

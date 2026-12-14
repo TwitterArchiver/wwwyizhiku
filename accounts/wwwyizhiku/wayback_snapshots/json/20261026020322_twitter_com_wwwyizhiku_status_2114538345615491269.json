@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2114538345615491269",
+    "created_at": "2026-10-26T02:03:22.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T03:03:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114538345615491269"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Txapph/status/…",
+          "end": 61,
+          "expanded_url": "https://twitter.com/Txapph/status/2114410396073472135",
+          "start": 38,
+          "url": "https://t.co/rkyuYzTAH4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114538345615491269",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114410396073472135",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "医生，给我开点普瑞巴林，我神经不痛，单纯就想嗑药，你不开我就吊死在你家门口 https://t.co/rkyuYzTAH4"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2114538345615491269",
+        "created_at": "2026-10-26T02:03:22.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T03:03:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114538345615491269"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Txapph/status/…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/Txapph/status/2114410396073472135",
+              "start": 38,
+              "url": "https://t.co/rkyuYzTAH4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114538345615491269",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114410396073472135",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "医生，给我开点普瑞巴林，我神经不痛，单纯就想嗑药，你不开我就吊死在你家门口 https://t.co/rkyuYzTAH4"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2078689511635316737",
+        "conversation_id": "2114410396073472135",
+        "created_at": "2026-10-25T17:34:56.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T18:34:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114410396073472135"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qi06190610/sta…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/qi06190610/status/2114384136114999555",
+              "start": 38,
+              "url": "https://t.co/A9E0hAYBcp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114410396073472135",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 96,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114384136114999555",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "医生，给我开点普瑞巴林，我神经不痛，单纯就想嗑药，你不开我就吊死在你家门口 https://t.co/A9E0hAYBcp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2114538345615491269",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 207,
+          "following_count": 138,
+          "like_count": 1172,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 1071
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-19T03:56:17.000Z",
+        "description": "女 oder 12年 全性别友好🏳️‍🌈🏳️‍⚧️",
+        "id": "2078689511635316737",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114412762759909520",
+        "name": "鮮屍肉餅",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078689511635316737/1784469486",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079968829216829441/ndZpLe4H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 177,
+          "like_count": 1483,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 173
+        },
+        "url": "",
+        "username": "Txapph",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

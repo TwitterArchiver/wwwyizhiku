@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117985982163365934",
+    "created_at": "2026-11-04T14:23:03.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T15:23:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117985982163365934"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/summer_traces/…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/summer_traces/status/2117824513220227387",
+          "start": 18,
+          "url": "https://t.co/lbq3ks15q4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117985982163365934",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117824513220227387",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "假装不知道自己人生完蛋了继续玩手机 https://t.co/lbq3ks15q4"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117985982163365934",
+        "created_at": "2026-11-04T14:23:03.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:23:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117985982163365934"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/summer_traces/…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/summer_traces/status/2117824513220227387",
+              "start": 18,
+              "url": "https://t.co/lbq3ks15q4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117985982163365934",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117824513220227387",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "假装不知道自己人生完蛋了继续玩手机 https://t.co/lbq3ks15q4"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106341570698153984",
+        "conversation_id": "2117824513220227387",
+        "created_at": "2026-11-04T03:41:25.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T04:41:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117824513220227387"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117824513220227387",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 12014,
+          "like_count": 768,
+          "quote_count": 8,
+          "reply_count": 16,
+          "retweet_count": 165
+        },
+        "reply_settings": "everyone",
+        "text": "假装不知道自己人生完蛋了继续玩手机"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117985982163365934",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 165,
+          "like_count": 1877,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1363
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-03T11:26:17.000Z",
+        "description": "不聊骚。不看福。不看屌。不约炮。\n我只是一个脆弱的普通人。本质复制狗。我爱说啥说啥。不要骂我。如果你觉得我冒犯到了你。那我在这里跟你道歉。\n骂我的全家死绝 互fo私信\n觉得我说的不对的那我只能告诉你我只是复制狗别骂我\n我就是个网络乞丐。不扩墙内",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kamisato49272",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kamisato49272",
+                "start": 0,
+                "url": "https://t.co/Izi36XshSf"
+              }
+            ]
+          }
+        },
+        "id": "2106341570698153984",
+        "is_identity_verified": false,
+        "location": "粪坑",
+        "most_recent_tweet_id": "2117967448779726970",
+        "name": "Kamisato",
+        "pinned_tweet_id": "2112431129106256152",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106341570698153984/1793106564",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110083229185380352/4KEjJmwo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 338,
+          "following_count": 232,
+          "like_count": 2369,
+          "listed_count": 1,
+          "media_count": 16,
+          "tweet_count": 395
+        },
+        "url": "https://t.co/Izi36XshSf",
+        "username": "Summer_Traces",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2113857509106889085",
+    "created_at": "2026-10-24T04:57:58.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T05:57:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113857509106889085"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1583039796049739776",
+          "start": 3,
+          "username": "shouri6324"
+        },
+        {
+          "end": 57,
+          "id": "2086283864079806464",
+          "start": 48,
+          "username": "LeLeluax"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113857509106889085",
+    "lang": "tr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 304
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113356152293745096",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shouri6324: Bu hesabın kullanıcısı bulundu.\n@LeLeluax \n\nİsim: 孙笑川Sun Xiaochuan\n\nMemleket: Xinjin Şehri, Sichuan Eyaleti, Çin\n\nTürk arka…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1708,
+        "media_key": "3_2113356145264099328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVQmN5JbAAAeYvl.jpg",
+        "width": 1284
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2113857509106889085",
+        "created_at": "2026-10-24T04:57:58.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T05:57:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113857509106889085"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1583039796049739776",
+              "start": 3,
+              "username": "shouri6324"
+            },
+            {
+              "end": 57,
+              "id": "2086283864079806464",
+              "start": 48,
+              "username": "LeLeluax"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113857509106889085",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 304
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113356152293745096",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shouri6324: Bu hesabın kullanıcısı bulundu.\n@LeLeluax \n\nİsim: 孙笑川Sun Xiaochuan\n\nMemleket: Xinjin Şehri, Sichuan Eyaleti, Çin\n\nTürk arka…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113356145264099328"
+          ]
+        },
+        "author_id": "1583039796049739776",
+        "conversation_id": "2113356152293745096",
+        "created_at": "2026-10-22T19:45:45.000Z",
+        "display_text_range": [
+          0,
+          220
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T20:45:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113356152293745096"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 41,
+              "id": "2086283864079806464",
+              "start": 32,
+              "username": "LeLeluax"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FcHxVFqSMI",
+              "end": 244,
+              "expanded_url": "https://x.com/shouri6324/status/2113356152293745096/photo/1",
+              "media_key": "3_2113356145264099328",
+              "start": 221,
+              "url": "https://t.co/FcHxVFqSMI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113356152293745096",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "3_2113356145264099328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 998,
+          "impression_count": 1452904,
+          "like_count": 8512,
+          "quote_count": 177,
+          "reply_count": 1973,
+          "retweet_count": 304
+        },
+        "reply_settings": "everyone",
+        "text": "Bu hesabın kullanıcısı bulundu.\n@LeLeluax \n\nİsim: 孙笑川Sun Xiaochuan\n\nMemleket: Xinjin Şehri, Sichuan Eyaleti, Çin\n\nTürk arkadaşlar, Çin hükümetine yasadışı olarak VPN kullandığını ve tutuklanacağını şikayet etmeli.\n🫡🇨🇳🤝🇹🇷 https://t.co/FcHxVFqSMI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2113857509106889085",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 199,
+          "following_count": 125,
+          "like_count": 965,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 905
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-20T10:18:08.000Z",
+        "description": "来个不是汉人捐精的螨",
+        "id": "1583039796049739776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113845486323154953",
+        "name": "Shouri6324",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1583039796049739776/1792578453",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583039925829894144/O7Ga9P32_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 209,
+          "following_count": 158,
+          "like_count": 2086,
+          "listed_count": 4,
+          "media_count": 121,
+          "tweet_count": 1658
+        },
+        "url": "",
+        "username": "shouri6324",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T02:52:19.000Z",
+        "description": "HELLOヾ(๑╹ヮ╹๑)ﾉ”\n我的帖子仅仅针对土耳其泛突厥主义与土耳其极右翼，普通土耳其人民请自行屏蔽\n坚持中国共产党领导，拥护中国特色社会主义",
+        "id": "2086283864079806464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113823976955015173",
+        "name": "LeLe",
+        "pinned_tweet_id": "2112195581095682048",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086283864079806464/1792382052",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112030688690188288/czApUm23_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3672,
+          "following_count": 32,
+          "like_count": 344,
+          "listed_count": 9,
+          "media_count": 52,
+          "tweet_count": 298
+        },
+        "url": "",
+        "username": "LeLeluax",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

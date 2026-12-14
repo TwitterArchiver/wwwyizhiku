@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112923470627807232"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2112923492849230195",
+    "created_at": "2026-10-21T15:06:31.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T16:06:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112923492849230195"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/WQOrp2Z9Y5",
+          "end": 66,
+          "expanded_url": "https://x.com/wwwyizhiku/status/2112923492849230195/photo/1",
+          "media_key": "3_2112923470627807232",
+          "start": 43,
+          "url": "https://t.co/WQOrp2Z9Y5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112923492849230195",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112923470627807232"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "乞讨敲碗来的钱总比主动给的钱收的安心 总而言之我好饿有没有天使男孩女孩 我没有发工资 https://t.co/WQOrp2Z9Y5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1037,
+        "media_key": "3_2112923470627807232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKcs6hbIAAvnLU.jpg",
+        "width": 1037
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112923470627807232"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2112923492849230195",
+        "created_at": "2026-10-21T15:06:31.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T16:06:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112923492849230195"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WQOrp2Z9Y5",
+              "end": 66,
+              "expanded_url": "https://x.com/wwwyizhiku/status/2112923492849230195/photo/1",
+              "media_key": "3_2112923470627807232",
+              "start": 43,
+              "url": "https://t.co/WQOrp2Z9Y5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112923492849230195",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112923470627807232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "乞讨敲碗来的钱总比主动给的钱收的安心 总而言之我好饿有没有天使男孩女孩 我没有发工资 https://t.co/WQOrp2Z9Y5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2112923492849230195",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2079565491266531784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 195,
+          "following_count": 124,
+          "like_count": 911,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 870
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

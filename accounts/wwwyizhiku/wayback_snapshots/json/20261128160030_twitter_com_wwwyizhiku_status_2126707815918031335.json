@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2126707815918031335",
+    "created_at": "2026-11-28T16:00:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T17:00:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126707815918031335"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2015404476258201600",
+          "start": 3,
+          "username": "Otaku7331"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126707815918031335",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126591124752191947",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Otaku7331: 中国tcc小子们，我对你们太失望了，你们根本没有用土炸药去学校办盛大的烟花派对，也没有用火棍去学校酣畅淋漓地玩真人CS。你们只知道发一堆很丑的国外人，对着他们发情，然后带上大手子面罩穿上印着骷髅兵的衣服，拿着玩具刀和玩具枪在镜头面前跳着所谓的tcc…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2126707815918031335",
+        "created_at": "2026-11-28T16:00:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T17:00:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126707815918031335"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2015404476258201600",
+              "start": 3,
+              "username": "Otaku7331"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126707815918031335",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126591124752191947",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Otaku7331: 中国tcc小子们，我对你们太失望了，你们根本没有用土炸药去学校办盛大的烟花派对，也没有用火棍去学校酣畅淋漓地玩真人CS。你们只知道发一堆很丑的国外人，对着他们发情，然后带上大手子面罩穿上印着骷髅兵的衣服，拿着玩具刀和玩具枪在镜头面前跳着所谓的tcc…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2015404476258201600",
+        "conversation_id": "2126591124752191947",
+        "created_at": "2026-11-28T08:16:48.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:16:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126591124752191947"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126591124752191947",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 6370,
+          "like_count": 259,
+          "quote_count": 4,
+          "reply_count": 10,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "中国tcc小子们，我对你们太失望了，你们根本没有用土炸药去学校办盛大的烟花派对，也没有用火棍去学校酣畅淋漓地玩真人CS。你们只知道发一堆很丑的国外人，对着他们发情，然后带上大手子面罩穿上印着骷髅兵的衣服，拿着玩具刀和玩具枪在镜头面前跳着所谓的tcc舞蹈"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2126707815918031335",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 279,
+          "following_count": 204,
+          "like_count": 2780,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 1880
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-25T12:41:02.000Z",
+        "description": "承认我没用好难逼自己",
+        "id": "2015404476258201600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126704071495274719",
+        "name": "你为什么见死不救",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2015404476258201600/1773681262",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119838281009647616/jhpd7yKY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 167,
+          "following_count": 221,
+          "like_count": 5001,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 239
+        },
+        "url": "",
+        "username": "Otaku7331",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

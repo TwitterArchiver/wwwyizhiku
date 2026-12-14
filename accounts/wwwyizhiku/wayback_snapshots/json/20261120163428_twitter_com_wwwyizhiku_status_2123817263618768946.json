@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2123817263618768946",
+    "created_at": "2026-11-20T16:34:28.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T17:34:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123817263618768946"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1777559798512259072",
+          "start": 3,
+          "username": "De4tr0yer"
+        },
+        {
+          "end": 32,
+          "id": "2062422985441738752",
+          "start": 21,
+          "username": "lingyuchu_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123817263618768946",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123745316210119114",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @De4tr0yer: 有没有人也在@lingyuchu_ 这里买了药的🥲🥲🥲我不知道这人是被晶了还是跑路了还是重开了。。。我的钱。。。路过的能不能帮忙扩散一下转发抽两个5.2r"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2123817263618768946",
+        "created_at": "2026-11-20T16:34:28.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T17:34:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123817263618768946"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1777559798512259072",
+              "start": 3,
+              "username": "De4tr0yer"
+            },
+            {
+              "end": 32,
+              "id": "2062422985441738752",
+              "start": 21,
+              "username": "lingyuchu_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123817263618768946",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123745316210119114",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @De4tr0yer: 有没有人也在@lingyuchu_ 这里买了药的🥲🥲🥲我不知道这人是被晶了还是跑路了还是重开了。。。我的钱。。。路过的能不能帮忙扩散一下转发抽两个5.2r"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1777559798512259072",
+        "conversation_id": "2123745316210119114",
+        "created_at": "2026-11-20T11:48:35.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T12:48:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123745316210119114"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2062422985441738752",
+              "start": 6,
+              "username": "lingyuchu_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123745316210119114",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 314,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "有没有人也在@lingyuchu_ 这里买了药的🥲🥲🥲我不知道这人是被晶了还是跑路了还是重开了。。。我的钱。。。路过的能不能帮忙扩散一下转发抽两个5.2r"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2123817263618768946",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 274,
+          "following_count": 200,
+          "like_count": 2692,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 1797
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-09T04:51:02.000Z",
+        "description": "小晴｜低含量血图 大部分时间都在发碎碎念｜查成分回fo｜防炸@qhrnksi_u｜想聊骚的可以滚出去了",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 30,
+                "username": "qhrnksi_u"
+              }
+            ]
+          }
+        },
+        "id": "1777559798512259072",
+        "is_identity_verified": false,
+        "location": " ",
+        "most_recent_tweet_id": "2123751028533428548",
+        "name": "在記憶中逝去的你",
+        "pinned_tweet_id": "2120878050703536378",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1777559798512259072/1762138615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121248612797870081/POpy5VOz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 238,
+          "following_count": 222,
+          "like_count": 2593,
+          "listed_count": 2,
+          "media_count": 112,
+          "tweet_count": 1461
+        },
+        "url": "",
+        "username": "De4tr0yer",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-04T06:36:55.000Z",
+        "description": "赎罪之人｜oder｜双相｜🩸｜💊｜lgbt友好\n普瑞愈美停售十二月底开单💖查得严抱歉了\n互fo麻烦私信哟看到会回的🚬爱你们呦\n@lingbai23这是我的tg欢迎找我玩^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 63,
+                "username": "lingbai23"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lingyuchu_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lingyuchu_",
+                "start": 0,
+                "url": "https://t.co/vjgeoQ5qaN"
+              }
+            ]
+          }
+        },
+        "id": "2062422985441738752",
+        "is_identity_verified": false,
+        "location": "巨乳岛",
+        "most_recent_tweet_id": "2121779893453336987",
+        "name": "小澪savior（停售",
+        "pinned_tweet_id": "2121241821204590671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062422985441738752/1792368380",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121272498641874944/YFAqTLvd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 460,
+          "following_count": 77,
+          "like_count": 1206,
+          "listed_count": 0,
+          "media_count": 155,
+          "tweet_count": 996
+        },
+        "url": "https://t.co/vjgeoQ5qaN",
+        "username": "lingyuchu_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

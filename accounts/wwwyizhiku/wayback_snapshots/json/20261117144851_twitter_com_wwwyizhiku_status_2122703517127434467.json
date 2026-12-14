@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2122703517127434467",
+    "created_at": "2026-11-17T14:48:51.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T15:48:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122703517127434467"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qrm8tnxihidnto…",
+          "end": 84,
+          "expanded_url": "https://twitter.com/qrm8tnxihidnto0/status/2122555626337542253",
+          "start": 61,
+          "url": "https://t.co/70ekVbLowr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122703517127434467",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122555626337542253",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我需要一个拥有阿普的抗焦虑，哌甲酯的兴奋与专注，普瑞巴林的社交力提升，噻奈普汀的抗抑郁，苯基吡拉西坦的促智的药每天服用。 https://t.co/70ekVbLowr"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2122703517127434467",
+        "created_at": "2026-11-17T14:48:51.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:48:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122703517127434467"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qrm8tnxihidnto…",
+              "end": 84,
+              "expanded_url": "https://twitter.com/qrm8tnxihidnto0/status/2122555626337542253",
+              "start": 61,
+              "url": "https://t.co/70ekVbLowr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122703517127434467",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122555626337542253",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我需要一个拥有阿普的抗焦虑，哌甲酯的兴奋与专注，普瑞巴林的社交力提升，噻奈普汀的抗抑郁，苯基吡拉西坦的促智的药每天服用。 https://t.co/70ekVbLowr"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1294139978616840192",
+        "conversation_id": "2122555626337542253",
+        "created_at": "2026-11-17T05:01:11.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T06:01:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122555626337542253"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122555626337542253",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 381,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "我需要一个拥有阿普的抗焦虑，哌甲酯的兴奋与专注，普瑞巴林的社交力提升，噻奈普汀的抗抑郁，苯基吡拉西坦的促智的药每天服用。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2122703517127434467",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 271,
+          "following_count": 189,
+          "like_count": 2610,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 1743
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-14T05:13:22.000Z",
+        "description": "20/热爱精神活性物质💊(合理使用均有处方)低浮上 画师/穿孔师⚠️吐黑泥碎碎念乱七八糟/男的骚扰拉黑",
+        "id": "1294139978616840192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122693021879934994",
+        "name": "昕昕",
+        "pinned_tweet_id": "2095010051643916621",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1294139978616840192/1788258844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094735504709500928/f-RdG1ZX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 224,
+          "following_count": 39,
+          "like_count": 485,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 321
+        },
+        "url": "",
+        "username": "QrM8tNxiHiDnTO0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110954951883055104"
+      ],
+      "media_source_tweet_id": [
+        "2110954960519369089"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2111137675432673410",
+    "created_at": "2026-10-16T16:50:19.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T17:50:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111137675432673410"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2103679504656850944",
+          "start": 3,
+          "username": "cigarjerksome"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/67HLPu0rgX",
+          "end": 42,
+          "expanded_url": "https://x.com/cigarjerksome/status/2110954960519369089/photo/1",
+          "media_key": "3_2110954951883055104",
+          "start": 19,
+          "url": "https://t.co/67HLPu0rgX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111137675432673410",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2110954951883055104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 441
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110954960519369089",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cigarjerksome: https://t.co/67HLPu0rgX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 410,
+        "media_key": "3_2110954951883055104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUueWCvXYAAbBet.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110954951883055104"
+          ],
+          "media_source_tweet_id": [
+            "2110954960519369089"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2111137675432673410",
+        "created_at": "2026-10-16T16:50:19.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:50:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111137675432673410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2103679504656850944",
+              "start": 3,
+              "username": "cigarjerksome"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/67HLPu0rgX",
+              "end": 42,
+              "expanded_url": "https://x.com/cigarjerksome/status/2110954960519369089/photo/1",
+              "media_key": "3_2110954951883055104",
+              "start": 19,
+              "url": "https://t.co/67HLPu0rgX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111137675432673410",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2110954951883055104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 441
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110954960519369089",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cigarjerksome: https://t.co/67HLPu0rgX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110954951883055104"
+          ]
+        },
+        "author_id": "2103679504656850944",
+        "conversation_id": "2110954960519369089",
+        "created_at": "2026-10-16T04:44:16.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T05:44:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110954960519369089"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/67HLPu0rgX",
+              "end": 23,
+              "expanded_url": "https://x.com/cigarjerksome/status/2110954960519369089/photo/1",
+              "media_key": "3_2110954951883055104",
+              "start": 0,
+              "url": "https://t.co/67HLPu0rgX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110954960519369089",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2110954951883055104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 104,
+          "impression_count": 14683,
+          "like_count": 1567,
+          "quote_count": 5,
+          "reply_count": 0,
+          "retweet_count": 441
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/67HLPu0rgX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2111137675432673410",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2079565491266531784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191,
+          "following_count": 124,
+          "like_count": 851,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 823
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T02:55:58.000Z",
+        "description": "Vivir solo cuesta vida",
+        "id": "2103679504656850944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111111836951093403",
+        "name": "cigarjerksome",
+        "pinned_tweet_id": "2105090157473067129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103679504656850944/1790967434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108714757851078657/gwkMwlu__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 214,
+          "like_count": 2796,
+          "listed_count": 2,
+          "media_count": 8,
+          "tweet_count": 556
+        },
+        "url": "",
+        "username": "cigarjerksome",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

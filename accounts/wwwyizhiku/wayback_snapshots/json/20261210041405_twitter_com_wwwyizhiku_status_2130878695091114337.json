@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2130634754097889527",
+    "created_at": "2026-12-10T04:14:05.000Z",
+    "display_text_range": [
+      19,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T05:14:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130878695091114337"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2126550646367322112",
+          "start": 0,
+          "username": "t9u2mg"
+        },
+        {
+          "end": 18,
+          "id": "2080738234670403584",
+          "start": 8,
+          "username": "wahh5013c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130878695091114337",
+    "in_reply_to_user_id": "2126550646367322112",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130634754097889527",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@t9u2mg @wahh5013c 蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2130634754097889527",
+        "created_at": "2026-12-10T04:14:05.000Z",
+        "display_text_range": [
+          19,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T05:14:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130878695091114337"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2126550646367322112",
+              "start": 0,
+              "username": "t9u2mg"
+            },
+            {
+              "end": 18,
+              "id": "2080738234670403584",
+              "start": 8,
+              "username": "wahh5013c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130878695091114337",
+        "in_reply_to_user_id": "2126550646367322112",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130634754097889527",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@t9u2mg @wahh5013c 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2126550646367322112",
+        "conversation_id": "2130634754097889527",
+        "created_at": "2026-12-09T12:04:45.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T13:04:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130634754097889527"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130634754097889527",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1226,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 44,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "想寻找一些同类于是开个抽奖\n会查主页成分回\n参与方式：评+转+fo我\n一等奖：20r+苹果糖一份\n二等奖：10r\n三等奖：5.2r\n三等奖两个\n15号开，有没有人来支持一下"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2130878695091114337",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 221,
+          "like_count": 2993,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 2018
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-28T05:37:30.000Z",
+        "description": "那是食物不是爱\n11/依依随意称乎\nles oder 重度双相 adhd治疗中\nlgbt友好 暴食症\n女友@嗜中性酸性胞\n直fo就是喜欢你",
+        "id": "2126550646367322112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130752399375806951",
+        "name": "1001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2126550646367322112/1795844594",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126552466619797504/QKZtnGNQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 262,
+          "like_count": 305,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 166
+        },
+        "url": "",
+        "username": "t9u2mg",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-24T19:38:20.000Z",
+        "description": "门槛50\n提问箱⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/inn85899/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/inn85899/pub",
+                "start": 0,
+                "url": "https://t.co/hAX2HnOKh2"
+              }
+            ]
+          }
+        },
+        "id": "2080738234670403584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130729548061065388",
+        "name": "INn",
+        "pinned_tweet_id": "2126325479905046573",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123887520002007040/BgE2K3rn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 228,
+          "like_count": 741,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 865
+        },
+        "url": "https://t.co/hAX2HnOKh2",
+        "username": "wahh5013c",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

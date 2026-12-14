@@ -1,0 +1,636 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116531839687127040"
+      ],
+      "media_source_tweet_id": [
+        "2116651436956340554"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1560348702857867264",
+          "name": "Zenless Zone Zero"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1197907410582532096",
+          "name": "Roleplaying games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491898252936970260",
+          "name": "Free-to-play games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1541880308336713728",
+          "name": "Action games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1560348702857867264",
+          "name": "Zenless Zone Zero"
+        }
+      }
+    ],
+    "conversation_id": "2116867191781904799",
+    "created_at": "2026-11-01T12:17:22.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T13:17:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116867191781904799"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 22,
+          "start": 17,
+          "tag": "ゼンゼロ"
+        },
+        {
+          "end": 30,
+          "start": 23,
+          "tag": "zzzero"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "368287500",
+          "start": 3,
+          "username": "umasikayade"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dkLefyBcn7",
+          "end": 54,
+          "expanded_url": "https://x.com/umasikayade/status/2116651436956340554/video/1",
+          "media_key": "13_2116531839687127040",
+          "start": 31,
+          "url": "https://t.co/dkLefyBcn7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116867191781904799",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2116531839687127040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1142
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116651436956340554",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @umasikayade: #ゼンゼロ #zzzero https://t.co/dkLefyBcn7"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4166,
+        "height": 1920,
+        "media_key": "13_2116531839687127040",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116531839687127040/img/5sdCRQEMiEMkGuwN.jpg",
+        "public_metrics": {
+          "view_count": 24370
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116531839687127040/vid/avc1/1920x1920/q3n35GI3ro-N1rY8.mp4"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116531839687127040/vid/avc1/320x320/H1JIAlIZO_rZ5_8h.mp4"
+          },
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116531839687127040/vid/avc1/1080x1080/GXi93p1hHPe-U3Wk.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116531839687127040/vid/avc1/540x540/gWD6-BkssSDJdrdT.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116531839687127040/pl/hy-19R0SWvUoWA2b.m3u8"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116531839687127040/vid/avc1/720x720/TivKVrVryXNHatL5.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116531839687127040"
+          ],
+          "media_source_tweet_id": [
+            "2116651436956340554"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898252936970260",
+              "name": "Free-to-play games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          }
+        ],
+        "conversation_id": "2116867191781904799",
+        "created_at": "2026-11-01T12:17:22.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T13:17:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116867191781904799"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 17,
+              "tag": "ゼンゼロ"
+            },
+            {
+              "end": 30,
+              "start": 23,
+              "tag": "zzzero"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "368287500",
+              "start": 3,
+              "username": "umasikayade"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dkLefyBcn7",
+              "end": 54,
+              "expanded_url": "https://x.com/umasikayade/status/2116651436956340554/video/1",
+              "media_key": "13_2116531839687127040",
+              "start": 31,
+              "url": "https://t.co/dkLefyBcn7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116867191781904799",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2116531839687127040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1142
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116651436956340554",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @umasikayade: #ゼンゼロ #zzzero https://t.co/dkLefyBcn7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116531839687127040"
+          ]
+        },
+        "author_id": "368287500",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898252936970260",
+              "name": "Free-to-play games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          }
+        ],
+        "conversation_id": "2116651436956340554",
+        "created_at": "2026-10-31T22:00:02.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T23:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116651436956340554"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "ゼンゼロ"
+            },
+            {
+              "end": 13,
+              "start": 6,
+              "tag": "zzzero"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dkLefyBcn7",
+              "end": 37,
+              "expanded_url": "https://x.com/umasikayade/status/2116651436956340554/video/1",
+              "media_key": "13_2116531839687127040",
+              "start": 14,
+              "url": "https://t.co/dkLefyBcn7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116651436956340554",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2116531839687127040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1274,
+          "impression_count": 57071,
+          "like_count": 9875,
+          "quote_count": 5,
+          "reply_count": 12,
+          "retweet_count": 1142
+        },
+        "reply_settings": "everyone",
+        "text": "#ゼンゼロ #zzzero https://t.co/dkLefyBcn7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2116867191781904799",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 245,
+          "following_count": 155,
+          "like_count": 1676,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1274
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-09-05T11:45:07.000Z",
+        "description": "イラスト ゼンゼロ LOL \nDM or Mail : umasikagp@gmail.com",
+        "id": "368287500",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116847504105030064",
+        "name": "うまさん",
+        "pinned_tweet_id": "2084398916335022373",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/368287500/1776871895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2176193177/2005661_normal.gif",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7895,
+          "following_count": 1511,
+          "like_count": 27535,
+          "listed_count": 43,
+          "media_count": 1649,
+          "tweet_count": 22272
+        },
+        "url": "",
+        "username": "umasikayade",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

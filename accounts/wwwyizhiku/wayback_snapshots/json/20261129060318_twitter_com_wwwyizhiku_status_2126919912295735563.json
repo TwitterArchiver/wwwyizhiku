@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2077000098836545536",
+    "conversation_id": "2126919912295735563",
+    "created_at": "2026-11-29T06:03:18.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T07:03:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126919912295735563"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2102090815082520576",
+          "start": 3,
+          "username": "Xsuan7777777"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126919912295735563",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126849687575826902",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Xsuan7777777: 你割w，可以没呀问题，偶尔宣泄一情下绪也是好的\n​你od，没题问呀，但是宝宝好要好爱自己噢\n​你发裸z，可的以呀，宝宝身材真很的漂亮很看好呀\n你麦片，OK啊可以，挣生点活费贴补自己呀\n​你炫富，操妈你哪来有的钱母杀单走你解不释，最看不起你这炫…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077000098836545536",
+        "conversation_id": "2126919912295735563",
+        "created_at": "2026-11-29T06:03:18.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T07:03:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126919912295735563"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2102090815082520576",
+              "start": 3,
+              "username": "Xsuan7777777"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126919912295735563",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126849687575826902",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Xsuan7777777: 你割w，可以没呀问题，偶尔宣泄一情下绪也是好的\n​你od，没题问呀，但是宝宝好要好爱自己噢\n​你发裸z，可的以呀，宝宝身材真很的漂亮很看好呀\n你麦片，OK啊可以，挣生点活费贴补自己呀\n​你炫富，操妈你哪来有的钱母杀单走你解不释，最看不起你这炫…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102090815082520576",
+        "conversation_id": "2126849687575826902",
+        "created_at": "2026-11-29T01:24:15.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T02:24:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126849687575826902"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126849687575826902",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 251,
+          "like_count": 27,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "你割w，可以没呀问题，偶尔宣泄一情下绪也是好的\n​你od，没题问呀，但是宝宝好要好爱自己噢\n​你发裸z，可的以呀，宝宝身材真很的漂亮很看好呀\n你麦片，OK啊可以，挣生点活费贴补自己呀\n​你炫富，操妈你哪来有的钱母杀单走你解不释，最看不起你这炫种的富大婆，赶紧个来富美公国炸人死"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak2",
+                "start": 0,
+                "url": "https://t.co/bLDt1avQKV"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2126919912295735563",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1794912169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 280,
+          "following_count": 204,
+          "like_count": 2797,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 1887
+        },
+        "url": "https://t.co/bLDt1avQKV",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-21T17:41:41.000Z",
+        "description": "前世全封完了 /od区 精神病\n🚪随意",
+        "id": "2102090815082520576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126849687575826902",
+        "name": "酸酸子777",
+        "pinned_tweet_id": "2123904924492968264",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102090815082520576/1791147511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106851410344386560/rx_hCvGd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 827,
+          "following_count": 480,
+          "like_count": 559,
+          "listed_count": 1,
+          "media_count": 46,
+          "tweet_count": 519
+        },
+        "url": "",
+        "username": "Xsuan7777777",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

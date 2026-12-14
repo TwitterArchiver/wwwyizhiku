@@ -1,0 +1,381 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116966752592732160",
+        "3_2116966752580186112",
+        "3_2116966752584445952"
+      ],
+      "media_source_tweet_id": [
+        "2116966761476304983",
+        "2116966761476304983",
+        "2116966761476304983"
+      ]
+    },
+    "author_id": "2077000098836545536",
+    "conversation_id": "2117187351667507266",
+    "created_at": "2026-11-02T09:29:34.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T10:29:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117187351667507266"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1885134120340381697",
+          "start": 3,
+          "username": "alexX79749"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dlcFcaXWji",
+          "end": 94,
+          "expanded_url": "https://x.com/alexX79749/status/2116966761476304983/photo/1",
+          "media_key": "3_2116966752592732160",
+          "start": 71,
+          "url": "https://t.co/dlcFcaXWji"
+        },
+        {
+          "display_url": "pic.x.com/dlcFcaXWji",
+          "end": 94,
+          "expanded_url": "https://x.com/alexX79749/status/2116966761476304983/photo/1",
+          "media_key": "3_2116966752580186112",
+          "start": 71,
+          "url": "https://t.co/dlcFcaXWji"
+        },
+        {
+          "display_url": "pic.x.com/dlcFcaXWji",
+          "end": 94,
+          "expanded_url": "https://x.com/alexX79749/status/2116966761476304983/photo/1",
+          "media_key": "3_2116966752584445952",
+          "start": 71,
+          "url": "https://t.co/dlcFcaXWji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117187351667507266",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116966752592732160"
+      },
+      {
+        "media_key": "3_2116966752580186112"
+      },
+      {
+        "media_key": "3_2116966752584445952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116966761476304983",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @alexX79749: 药圈疑似跑路药商一名\n留个心眼啊各位，我是看这人在药圈也比较有名的了也有发货记录才相信他的，没想到还是中招了 https://t.co/dlcFcaXWji"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116966752592732160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWD6C5maIAAeVNg.jpg",
+        "width": 947
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116966752580186112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWD6C5jasAABYJj.jpg",
+        "width": 947
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116966752584445952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWD6C5kbsAAMIbh.jpg",
+        "width": 947
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116966752592732160",
+            "3_2116966752580186112",
+            "3_2116966752584445952"
+          ],
+          "media_source_tweet_id": [
+            "2116966761476304983",
+            "2116966761476304983",
+            "2116966761476304983"
+          ]
+        },
+        "author_id": "2077000098836545536",
+        "conversation_id": "2117187351667507266",
+        "created_at": "2026-11-02T09:29:34.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T10:29:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117187351667507266"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1885134120340381697",
+              "start": 3,
+              "username": "alexX79749"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dlcFcaXWji",
+              "end": 94,
+              "expanded_url": "https://x.com/alexX79749/status/2116966761476304983/photo/1",
+              "media_key": "3_2116966752592732160",
+              "start": 71,
+              "url": "https://t.co/dlcFcaXWji"
+            },
+            {
+              "display_url": "pic.x.com/dlcFcaXWji",
+              "end": 94,
+              "expanded_url": "https://x.com/alexX79749/status/2116966761476304983/photo/1",
+              "media_key": "3_2116966752580186112",
+              "start": 71,
+              "url": "https://t.co/dlcFcaXWji"
+            },
+            {
+              "display_url": "pic.x.com/dlcFcaXWji",
+              "end": 94,
+              "expanded_url": "https://x.com/alexX79749/status/2116966761476304983/photo/1",
+              "media_key": "3_2116966752584445952",
+              "start": 71,
+              "url": "https://t.co/dlcFcaXWji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117187351667507266",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116966752592732160"
+          },
+          {
+            "media_key": "3_2116966752580186112"
+          },
+          {
+            "media_key": "3_2116966752584445952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116966761476304983",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @alexX79749: 药圈疑似跑路药商一名\n留个心眼啊各位，我是看这人在药圈也比较有名的了也有发货记录才相信他的，没想到还是中招了 https://t.co/dlcFcaXWji"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116966752592732160",
+            "3_2116966752580186112",
+            "3_2116966752584445952"
+          ]
+        },
+        "author_id": "1885134120340381697",
+        "conversation_id": "2116966761476304983",
+        "created_at": "2026-11-01T18:53:01.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T19:53:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116966761476304983"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dlcFcaXWji",
+              "end": 78,
+              "expanded_url": "https://x.com/alexX79749/status/2116966761476304983/photo/1",
+              "media_key": "3_2116966752592732160",
+              "start": 55,
+              "url": "https://t.co/dlcFcaXWji"
+            },
+            {
+              "display_url": "pic.x.com/dlcFcaXWji",
+              "end": 78,
+              "expanded_url": "https://x.com/alexX79749/status/2116966761476304983/photo/1",
+              "media_key": "3_2116966752580186112",
+              "start": 55,
+              "url": "https://t.co/dlcFcaXWji"
+            },
+            {
+              "display_url": "pic.x.com/dlcFcaXWji",
+              "end": 78,
+              "expanded_url": "https://x.com/alexX79749/status/2116966761476304983/photo/1",
+              "media_key": "3_2116966752584445952",
+              "start": 55,
+              "url": "https://t.co/dlcFcaXWji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116966761476304983",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116966752592732160"
+          },
+          {
+            "media_key": "3_2116966752580186112"
+          },
+          {
+            "media_key": "3_2116966752584445952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2376,
+          "like_count": 40,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "药圈疑似跑路药商一名\n留个心眼啊各位，我是看这人在药圈也比较有名的了也有发货记录才相信他的，没想到还是中招了 https://t.co/dlcFcaXWji"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T12:04:19.000Z",
+        "description": "kk/哭哭 一只海豹 sh/od内容 努力游出贝加尔湖 互关寻回中…",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sealak",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sealak",
+                "start": 0,
+                "url": "https://t.co/mJiD4M1sS9"
+              }
+            ]
+          }
+        },
+        "id": "2077000098836545536",
+        "is_identity_verified": false,
+        "location": "贝加尔湖畔",
+        "most_recent_tweet_id": "2117187351667507266",
+        "name": "爸爸问题儿童",
+        "pinned_tweet_id": "2112483943878463809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077000098836545536/1784030875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105774729491529728/HxwkiHiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 246,
+          "following_count": 156,
+          "like_count": 1725,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1292
+        },
+        "url": "https://t.co/mJiD4M1sS9",
+        "username": "wwwyizhiku",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-31T01:12:59.000Z",
+        "description": "od蛆一只～喜欢打三角洲～互fo看到就回哦",
+        "id": "1885134120340381697",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117081643974627550",
+        "name": "alex X",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1885134120340381697/1779942784",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059855388376436736/Tf_C_Ooa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60,
+          "following_count": 172,
+          "like_count": 188,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 352
+        },
+        "url": "",
+        "username": "alexX79749",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
